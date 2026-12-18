@@ -1,6 +1,6 @@
-# Appsis · web del marketplace
+# Appsis360 · web del marketplace
 
-Web de [appsis.com](https://appsis.com): portada, catálogo de apps, una ficha por app, soporte, privacidad y aviso legal.
+Web de [appsis360.com](https://appsis360.com): portada, catálogo de apps, una ficha por app, soporte, privacidad y aviso legal.
 Es una web estática (HTML + CSS), sin dependencias ni paso de compilación en el servidor.
 
 ## Añadir o cambiar una app
@@ -17,7 +17,7 @@ Workers & Pages → Create → Pages → Connect to Git → este repositorio.
 - Build command: *(vacío)*
 - Build output directory: `/`
 
-Después, en **Custom domains**, añade `appsis.com` y `www.appsis.com`.
+Después, en **Custom domains**, añade `appsis360.com` y `www.appsis360.com`.
 
 ## Antes de publicar
 

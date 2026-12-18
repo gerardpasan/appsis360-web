@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera la web de Appsis a partir de apps.json.
+"""Genera la web de Appsis360 a partir de apps.json.
 
 Uso:  python3 build.py
 Para añadir una app: añádela en apps.json, pon su icono en img/<slug>.png y vuelve a ejecutar.
@@ -8,8 +8,8 @@ Los datos del titular (aviso legal) están en TITULAR, más abajo.
 import json, html, os
 from datetime import date
 
-DOMINIO = "https://appsis.com"
-EMAIL = "soporte@appsis.com"
+DOMINIO = "https://appsis360.com"
+EMAIL = "soporte@appsis360.com"
 # ⚠️ Rellena estos datos antes de publicar (obligatorio por la LSSI en España)
 TITULAR = {
     "nombre": "[NOMBRE Y APELLIDOS O RAZÓN SOCIAL]",
@@ -58,15 +58,15 @@ def page(title, desc, body, depth=0, current="", path=""):
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="">Appsis</a>
+  <a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="">Appsis360</a>
   <nav class="nav" aria-label="Principal">{navh}</nav>
 </div></header>
 <main id="main">
 {body}
 </main>
 <footer><div class="wrap">
-  <div><a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis</a>
-  <p style="margin:10px 0 0">© {YEAR} Appsis · Apps sencillas que resuelven cosas reales.</p></div>
+  <div><a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
+  <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
   <nav aria-label="Legal">
     <a href="{up}soporte.html">Soporte</a><a href="{up}privacidad.html">Privacidad</a>
     <a href="{up}aviso-legal.html">Aviso legal</a><a href="mailto:{EMAIL}">{EMAIL}</a>
@@ -97,9 +97,9 @@ def build_index():
     body = f"""
 <div class="hero"><div class="wrap">
   <h1>Apps sencillas para <em>tu día a día</em>.</h1>
-  <p>Appsis reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
+  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
   <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="soporte.html">Contacto</a></div>
-  <div class="hero-icons" aria-label="Apps de Appsis">{icons}</div>
+  <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
 
 <section id="apps"><div class="wrap">
@@ -111,7 +111,7 @@ def build_index():
 </div></section>
 
 <section class="why"><div class="wrap">
-  <p class="eyebrow">Por qué Appsis</p>
+  <p class="eyebrow">Por qué Appsis360</p>
   <h2>Hechas para usarse, no para complicarte</h2>
   <div class="grid" style="margin-top:28px">
     <div><div class="ico">⚡</div><h3>Al instante</h3><p>Se abren con un enlace y se instalan en el móvil o el ordenador en un minuto.</p></div>
@@ -135,8 +135,8 @@ document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{{
 }}));
 </script>
 """
-    return page("Appsis · Apps sencillas para tu día a día",
-                "Appsis reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
+    return page("Appsis360 · Apps sencillas para tu día a día",
+                "Appsis360 reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
                 body, current="apps")
 
 
@@ -179,7 +179,7 @@ def build_app(a):
   <div class="grid" style="margin-top:20px">{"".join(card(o, '../../') for o in others)}</div>
 </div></section>
 """
-    return page(f"{a['name']} · Appsis", f"{a['name']}: {a['tagline']}", body, depth=2, path=f"apps/{a['slug']}/")
+    return page(f"{a['name']} · Appsis360", f"{a['name']}: {a['tagline']}", body, depth=2, path=f"apps/{a['slug']}/")
 
 
 def build_soporte():
@@ -197,7 +197,7 @@ def build_soporte():
 <h2>Nuestras apps</h2>
 <ul>{rows}</ul>
 </div></section>"""
-    return page("Soporte · Appsis", "Contacto y ayuda para las apps de Appsis.", body, current="soporte", path="soporte.html")
+    return page("Soporte · Appsis360", "Contacto y ayuda para las apps de Appsis360.", body, current="soporte", path="soporte.html")
 
 
 def build_privacidad():
@@ -209,9 +209,9 @@ def build_privacidad():
 <h2>Responsable</h2>
 <p>{TITULAR['nombre']}, NIF {TITULAR['nif']}, con domicilio en {TITULAR['domicilio']}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Esta web</h2>
-<p>appsis.com no usa cookies, analítica ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
+<p>appsis360.com no usa cookies, analítica ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
 <h2>Las apps</h2>
-<p>Las apps de Appsis están diseñadas para guardar la mínima información posible. Así trata los datos cada una:</p>
+<p>Las apps de Appsis360 están diseñadas para guardar la mínima información posible. Así trata los datos cada una:</p>
 <ul>{per_app}</ul>
 <p>Cuando una app usa Supabase, los datos se alojan en servidores de la Unión Europea. Solo se usan para que la función que has activado funcione; no se venden ni se ceden a terceros ni se usan para publicidad.</p>
 <h2>Base legal y conservación</h2>
@@ -219,7 +219,7 @@ def build_privacidad():
 <h2>Tus derechos</h2>
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a <a href="mailto:{EMAIL}">{EMAIL}</a>. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 </div></section>"""
-    return page("Política de privacidad · Appsis", "Cómo tratan tus datos appsis.com y las apps de Appsis.", body, current="privacidad", path="privacidad.html")
+    return page("Política de privacidad · Appsis360", "Cómo tratan tus datos appsis360.com y las apps de Appsis360.", body, current="privacidad", path="privacidad.html")
 
 
 def build_legal():
@@ -227,25 +227,25 @@ def build_legal():
 <h1>Aviso legal</h1>
 <p class="note">Rellena los datos del titular en build.py (TITULAR) antes de publicar.</p>
 <h2>Titular</h2>
-<p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI), se informa de que appsis.com y appsis.app pertenecen a:</p>
+<p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI), se informa de que appsis360.com pertenece a:</p>
 <ul><li>Titular: {TITULAR['nombre']}</li><li>NIF: {TITULAR['nif']}</li><li>Domicilio: {TITULAR['domicilio']}</li><li>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></li></ul>
 <h2>Uso</h2>
 <p>El acceso a esta web y a las apps es gratuito. Quien las usa se compromete a hacerlo de forma lícita y a no dañar su funcionamiento.</p>
 <h2>Propiedad intelectual</h2>
-<p>La marca Appsis, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a su titular. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
+<p>La marca Appsis360, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a su titular. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
 <h2>Responsabilidad</h2>
 <p>Las apps se ofrecen tal cual. Trabajamos para que funcionen bien, pero no podemos garantizar que no haya errores ni interrupciones. Te recomendamos exportar o hacer copia de tus datos de vez en cuando.</p>
 <h2>Legislación</h2>
 <p>Se aplica la legislación española.</p>
 </div></section>"""
-    return page("Aviso legal · Appsis", "Aviso legal de Appsis.", body, path="aviso-legal.html")
+    return page("Aviso legal · Appsis360", "Aviso legal de Appsis360.", body, path="aviso-legal.html")
 
 
 def build_404():
     body = """<section><div class="wrap" style="text-align:center;padding:40px 0">
 <h1 style="font-size:64px;margin:0">404</h1><p class="lead" style="margin:10px auto 28px">Esta página no existe.</p>
-<a class="btn btn-dark" href="/">Volver a Appsis</a></div></section>"""
-    return page("Página no encontrada · Appsis", "Página no encontrada.", body)
+<a class="btn btn-dark" href="/">Volver a Appsis360</a></div></section>"""
+    return page("Página no encontrada · Appsis360", "Página no encontrada.", body)
 
 
 def write(path, content):
