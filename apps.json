@@ -16,11 +16,11 @@
     ]
   },
   {
-    "slug": "torneos",
-    "name": "StatBench360 Torneos",
+    "slug": "cupplan360",
+    "name": "CupPlan360",
     "category": "Fútbol",
     "color": "#0B1A33",
-    "url": "https://torneos.appsis360.com/",
+    "url": "https://cupplan360.appsis360.com/",
     "tagline": "Planifica cada partido del torneo y reparte bien los minutos.",
     "description": "Pensada para torneos de partidos cortos y varios encuentros el mismo día. El cuerpo técnico prepara los planes de juego, sigue el partido en directo y controla que todos los jugadores sumen minutos.",
     "features": [

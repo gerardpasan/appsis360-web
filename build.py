@@ -20,7 +20,7 @@ TITULAR = {
 # Cómo trata los datos cada app (resumen para la política de privacidad).
 DATOS = {
     "statbench360": "Los partidos, la plantilla y el histórico se guardan solo en tu dispositivo. Si activas el modo online de un equipo, esos datos se guardan en un servidor de Supabase en la Unión Europea para compartirlos con tu cuerpo técnico.",
-    "torneos": "La plantilla, los grupos, los partidos y los planes se guardan solo en tu dispositivo. Si activas la parte online para familias, los datos del torneo que decidas publicar se guardan en Supabase.",
+    "cupplan360": "La plantilla, los grupos, los partidos y los planes se guardan solo en tu dispositivo. Si activas la parte online para familias, los datos del torneo que decidas publicar se guardan en Supabase.",
     "pitchplan360": "Los equipos, horarios y semanas se guardan solo en tu dispositivo. Los PDF y los mensajes de WhatsApp los generas y envías tú.",
     "time360": "Los proyectos, las horas y las propuestas se guardan en tu dispositivo. Si activas la sincronización, se guardan también en tu cuenta de Supabase para tenerlos en varios ordenadores.",
     "shoplist360": "Las listas y cestas compartidas se guardan en Supabase para que los miembros de tu grupo las vean. Si activas los avisos, se guarda la suscripción de notificaciones de tu navegador.",
