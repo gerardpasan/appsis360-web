@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://appsis.com/sitemap.xml

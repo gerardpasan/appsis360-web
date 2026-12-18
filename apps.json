@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "statbench360",
+    "name": "StatBench360",
+    "category": "Fútbol",
+    "color": "#002B66",
+    "url": "https://statbench360.appsis.app/",
+    "tagline": "Estadísticas de tus partidos de fútbol, en directo y desde la banda.",
+    "description": "Para entrenadores de Fútbol 11 y Fútbol 8 que quieren llevar el partido al detalle sin papel ni libreta: marcador, goles, asistencias, tarjetas, cambios y minutos de cada jugador, todo desde el móvil.",
+    "features": [
+      "Cronómetro, marcador y registro de goles y tarjetas con un toque",
+      "Cambios en dos toques y planificador de rotaciones con aviso",
+      "Minutos jugados y estadísticas por jugador y temporada",
+      "Cronología editable: todo se recalcula solo",
+      "Funciona sin cobertura y se instala como app"
+    ]
+  },
+  {
+    "slug": "torneos",
+    "name": "StatBench360 Torneos",
+    "category": "Fútbol",
+    "color": "#0B1A33",
+    "url": "https://torneos.appsis.app/",
+    "tagline": "Planifica cada partido del torneo y reparte bien los minutos.",
+    "description": "Pensada para torneos de partidos cortos y varios encuentros el mismo día. El cuerpo técnico prepara los planes de juego, sigue el partido en directo y controla que todos los jugadores sumen minutos.",
+    "features": [
+      "Asistente inicial: modalidad, plantilla, grupos y calendario",
+      "Duración configurable por torneo, fase y partido",
+      "Planes de minutos que se reajustan solos",
+      "Seguimiento en directo con la misma lógica que StatBench360",
+      "Enlace opcional para que las familias sigan el torneo"
+    ]
+  },
+  {
+    "slug": "pitchplan360",
+    "name": "PitchPlan360",
+    "category": "Fútbol",
+    "color": "#0E3A6B",
+    "url": "https://pitchplan360.appsis.app/",
+    "tagline": "El planificador de entrenos de tu club de fútbol base.",
+    "description": "Organiza el uso de los campos durante toda la temporada: define el horario tipo una vez y ajusta cada semana según partidos, festivos o equipos que no entrenan. Comparte el resultado en PDF o por WhatsApp.",
+    "features": [
+      "Horario tipo de temporada por equipo y campo",
+      "Ajustes semana a semana con propuestas automáticas",
+      "Gestión de partidos, festivos y ausencias",
+      "Exportación a PDF y envío por WhatsApp",
+      "Funciona sin conexión"
+    ]
+  },
+  {
+    "slug": "time360",
+    "name": "Time360",
+    "category": "Productividad",
+    "color": "#002B66",
+    "url": "https://time360.appsis.app/",
+    "tagline": "Controla tus horas por proyecto y lo que realmente te cuestan.",
+    "description": "Para profesionales y pequeños equipos que trabajan por proyectos: cuenta el tiempo en tiempo real, planifica con el calendario laboral y prepara propuestas profesionales para tus clientes.",
+    "features": [
+      "Contador por proyecto con un solo toque",
+      "Coste real de cada proyecto según tus tarifas",
+      "Planificación con calendario laboral",
+      "Propuestas para clientes en PDF y PowerPoint",
+      "Se instala en Windows y Mac y sincroniza entre ordenadores"
+    ]
+  },
+  {
+    "slug": "shoplist360",
+    "name": "ShopList360",
+    "category": "Hogar",
+    "color": "#2E6B4F",
+    "url": "https://shoplist360.appsis.app/",
+    "tagline": "La lista de la compra que comparte toda la familia.",
+    "description": "Una lista para la compra de siempre y cestas especiales para regalos, fiestas o viajes. Compártelas con tu grupo, mira quién compra qué y reparte los gastos sin hojas de cálculo.",
+    "features": [
+      "Compra semanal y cestas especiales",
+      "Grupos: familia, piso, amigos…",
+      "Quién lo añadió, quién lo compró y a qué precio",
+      "Reparto de gastos opcional: quién paga a quién",
+      "Funciona sin cobertura y se instala en el móvil"
+    ]
+  },
+  {
+    "slug": "nextstop360",
+    "name": "NextStop360",
+    "category": "Movilidad",
+    "color": "#2457D6",
+    "url": "https://nextstop360.appsis.app/",
+    "tagline": "Muévete por Mallorca en transporte público sin pasarte de parada.",
+    "description": "Te dice cómo llegar en metro, tren o autobús por Mallorca y te avisa con una alarma cuando llegas a tu parada. También puedes compartir tu viaje en directo con quien te espera.",
+    "features": [
+      "Rutas con EMT Palma y TIB (metro, tren y autobús)",
+      "Alarma al acercarte a tu parada",
+      "Viaje en directo para compartir con quien te espera",
+      "Datos de paradas y líneas actualizados cada semana",
+      "Se instala en el móvil como una app"
+    ]
+  }
+]
