@@ -13,7 +13,9 @@
       "Minutos jugados y estadísticas por jugador y temporada",
       "Cronología editable: todo se recalcula solo",
       "Funciona sin cobertura y se instala como app"
-    ]
+    ],
+    "seo_title": "App de estadísticas de fútbol base para entrenadores",
+    "keywords": "fútbol base, estadísticas, minutos jugados, entrenador, fútbol 7, fútbol 8, fútbol 11"
   },
   {
     "slug": "cupplan360",
@@ -29,7 +31,9 @@
       "Planes de minutos que se reajustan solos",
       "Seguimiento en directo con la misma lógica que StatBench360",
       "Enlace opcional para que las familias sigan el torneo"
-    ]
+    ],
+    "seo_title": "App para planificar torneos de fútbol base y repartir minutos",
+    "keywords": "torneo fútbol base, reparto de minutos, planificador de partidos"
   },
   {
     "slug": "pitchplan360",
@@ -45,7 +49,9 @@
       "Gestión de partidos, festivos y ausencias",
       "Exportación a PDF y envío por WhatsApp",
       "Funciona sin conexión"
-    ]
+    ],
+    "seo_title": "Planificador de entrenamientos y campos para clubes de fútbol base",
+    "keywords": "horario entrenamientos, campos de fútbol, club fútbol base, planificador"
   },
   {
     "slug": "time360",
@@ -61,7 +67,9 @@
       "Planificación con calendario laboral",
       "Propuestas para clientes en PDF y PowerPoint",
       "Se instala en Windows y Mac y sincroniza entre ordenadores"
-    ]
+    ],
+    "seo_title": "App de control de horas por proyecto y coste real",
+    "keywords": "control horario, horas por proyecto, freelance, coste de proyecto, propuestas"
   },
   {
     "slug": "shoplist360",
@@ -77,7 +85,9 @@
       "Quién lo añadió, quién lo compró y a qué precio",
       "Reparto de gastos opcional: quién paga a quién",
       "Funciona sin cobertura y se instala en el móvil"
-    ]
+    ],
+    "seo_title": "Lista de la compra compartida en familia con reparto de gastos",
+    "keywords": "lista de la compra compartida, familia, piso compartido, reparto de gastos"
   },
   {
     "slug": "nextstop360",
@@ -93,6 +103,8 @@
       "Viaje en directo para compartir con quien te espera",
       "Datos de paradas y líneas actualizados cada semana",
       "Se instala en el móvil como una app"
-    ]
+    ],
+    "seo_title": "App de transporte público en Mallorca con alarma de parada",
+    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, alarma parada"
   }
 ]

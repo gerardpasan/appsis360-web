@@ -32,7 +32,7 @@ e = html.escape
 YEAR = date.today().year
 
 
-def page(title, desc, body, depth=0, current="", path=""):
+def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og.png"):
     up = "../" * depth
     nav = [("Apps", f"{up}index.html#apps", "apps"), ("Soporte", f"{up}soporte.html", "soporte"),
            ("Privacidad", f"{up}privacidad.html", "privacidad")]
@@ -51,6 +51,11 @@ def page(title, desc, body, depth=0, current="", path=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{DOMINIO}/{path}">
+<meta property="og:image" content="{DOMINIO}/{image}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Appsis360">
+<meta name="twitter:card" content="summary_large_image">
+{'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' if ld else ''}
 <meta name="theme-color" content="#0B1A33">
 <link rel="icon" href="{up}img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{up}styles.css">
@@ -135,9 +140,16 @@ document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{{
 }}));
 </script>
 """
-    return page("Appsis360 · Apps sencillas para tu día a día",
+    return page("Appsis360 · Apps web para fútbol base, productividad, hogar y movilidad",
                 "Appsis360 reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
-                body, current="apps")
+                body, current="apps", ld={
+                    "@context": "https://schema.org", "@graph": [
+                        {"@type": "Organization", "name": "Appsis SL", "alternateName": "Appsis360", "url": DOMINIO + "/",
+                         "logo": DOMINIO + "/img/logo.svg", "email": EMAIL},
+                        {"@type": "WebSite", "name": "Appsis360", "url": DOMINIO + "/", "inLanguage": "es"},
+                        {"@type": "ItemList", "itemListElement": [
+                            {"@type": "ListItem", "position": i + 1, "url": f"{DOMINIO}/apps/{a['slug']}/", "name": a["name"]}
+                            for i, a in enumerate(apps)]}]})
 
 
 def build_app(a):
@@ -179,7 +191,20 @@ def build_app(a):
   <div class="grid" style="margin-top:20px">{"".join(card(o, '../../') for o in others)}</div>
 </div></section>
 """
-    return page(f"{a['name']} · Appsis360", f"{a['name']}: {a['tagline']}", body, depth=2, path=f"apps/{a['slug']}/")
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "SoftwareApplication", "name": a["name"], "url": a["url"], "description": a["description"],
+         "applicationCategory": {"Fútbol": "SportsApplication", "Productividad": "BusinessApplication",
+                                 "Hogar": "LifestyleApplication", "Movilidad": "TravelApplication"}.get(a["category"], "WebApplication"),
+         "operatingSystem": "Web, Android, iOS, Windows, macOS", "inLanguage": "es",
+         "image": f"{DOMINIO}/img/{a['slug']}.png",
+         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+         "publisher": {"@type": "Organization", "name": "Appsis SL", "url": DOMINIO + "/"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
+            {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{DOMINIO}/apps/{a['slug']}/"}]}]}
+    return page(f"{a['name']} · {a['seo_title']} | Appsis360",
+                f"{a['name']}: {a['tagline']} {a['description'][:110].rsplit(' ', 1)[0]}…",
+                body, depth=2, path=f"apps/{a['slug']}/", ld=ld)
 
 
 def build_soporte():
@@ -260,6 +285,6 @@ for a in apps:
     write(f"apps/{a['slug']}/index.html", build_app(a))
 urls = ["", "soporte.html", "privacidad.html", "aviso-legal.html"] + [f"apps/{a['slug']}/" for a in apps]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-      "".join(f"  <url><loc>{DOMINIO}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+      "".join(f"  <url><loc>{DOMINIO}/{u}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")
 print("Web generada:", len(apps), "apps")
