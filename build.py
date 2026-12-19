@@ -10,11 +10,11 @@ from datetime import date
 
 DOMINIO = "https://appsis360.com"
 EMAIL = "soporte@appsis360.com"
-# ⚠️ Rellena estos datos antes de publicar (obligatorio por la LSSI en España)
+# Datos del titular. Añade "nif" y "domicilio" cuando los tengas (la LSSI los exige).
 TITULAR = {
-    "nombre": "[NOMBRE Y APELLIDOS O RAZÓN SOCIAL]",
-    "nif": "[NIF/CIF]",
-    "domicilio": "[DOMICILIO]",
+    "nombre": "Appsis SL",
+    "nif": "",
+    "domicilio": "",
 }
 
 # Cómo trata los datos cada app (resumen para la política de privacidad).
@@ -66,7 +66,7 @@ def page(title, desc, body, depth=0, current="", path=""):
 </main>
 <footer><div class="wrap">
   <div><a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
-  <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
+  <p style="margin:10px 0 0">© {YEAR} Appsis SL · Apps sencillas que resuelven cosas reales.</p></div>
   <nav aria-label="Legal">
     <a href="{up}soporte.html">Soporte</a><a href="{up}privacidad.html">Privacidad</a>
     <a href="{up}aviso-legal.html">Aviso legal</a><a href="mailto:{EMAIL}">{EMAIL}</a>
@@ -205,9 +205,8 @@ def build_privacidad():
     body = f"""<section><div class="wrap doc">
 <h1>Política de privacidad</h1>
 <p>Última actualización: {date.today().strftime('%d/%m/%Y')}</p>
-<p class="note">Borrador. Revísalo antes de publicar y, si tratas datos de menores (por ejemplo, jugadores de fútbol base) o de muchas personas, consúltalo con un profesional.</p>
 <h2>Responsable</h2>
-<p>{TITULAR['nombre']}, NIF {TITULAR['nif']}, con domicilio en {TITULAR['domicilio']}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>{TITULAR['nombre']}{(', NIF ' + TITULAR['nif']) if TITULAR['nif'] else ''}{(', con domicilio en ' + TITULAR['domicilio']) if TITULAR['domicilio'] else ''}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Esta web</h2>
 <p>appsis360.com no usa cookies, analítica ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
 <h2>Las apps</h2>
@@ -225,14 +224,13 @@ def build_privacidad():
 def build_legal():
     body = f"""<section><div class="wrap doc">
 <h1>Aviso legal</h1>
-<p class="note">Rellena los datos del titular en build.py (TITULAR) antes de publicar.</p>
 <h2>Titular</h2>
 <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI), se informa de que appsis360.com pertenece a:</p>
-<ul><li>Titular: {TITULAR['nombre']}</li><li>NIF: {TITULAR['nif']}</li><li>Domicilio: {TITULAR['domicilio']}</li><li>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></li></ul>
+<ul><li>Titular: {TITULAR['nombre']}</li>{('<li>NIF: ' + TITULAR['nif'] + '</li>') if TITULAR['nif'] else ''}{('<li>Domicilio: ' + TITULAR['domicilio'] + '</li>') if TITULAR['domicilio'] else ''}<li>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></li></ul>
 <h2>Uso</h2>
 <p>El acceso a esta web y a las apps es gratuito. Quien las usa se compromete a hacerlo de forma lícita y a no dañar su funcionamiento.</p>
 <h2>Propiedad intelectual</h2>
-<p>La marca Appsis360, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a su titular. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
+<p>La marca Appsis360, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a Appsis SL. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
 <h2>Responsabilidad</h2>
 <p>Las apps se ofrecen tal cual. Trabajamos para que funcionen bien, pero no podemos garantizar que no haya errores ni interrupciones. Te recomendamos exportar o hacer copia de tus datos de vez en cuando.</p>
 <h2>Legislación</h2>
