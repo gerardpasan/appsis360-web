@@ -135,13 +135,7 @@ def build_index():
   <a class="btn btn-dark" href="/ideas">Propón una idea</a>
 </div></section>
 
-<script>
-document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{{
-  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  const f=b.dataset.f;
-  document.querySelectorAll('#catalogo .card').forEach(c=>c.hidden=!(f==='*'||c.dataset.cat===f));
-}}));
-</script>
+<script src="/js/catalogo.js" defer></script>
 """
     return page("Appsis360 · Apps web para fútbol base, productividad, hogar y movilidad",
                 "Appsis360 reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
@@ -292,27 +286,7 @@ def build_ideas():
 </form>
 <div class="note" style="margin-top:28px">Las apps son gratuitas y se mejoran periódicamente según lo que proponen quienes las usan. No ofrecemos soporte ni atención al público, así que no podemos responder a cada mensaje. <a href="/soporte">Más información</a>.</div>
 </div></section>
-<script>
-(function(){{
-  var f=document.getElementById('ideaForm'),m=document.getElementById('fMsg'),b=document.getElementById('fBtn');
-  document.getElementById('fT').value=Date.now();
-  var q=new URLSearchParams(location.search),a=q.get('app');
-  if(a){{var s=document.getElementById('fApp');for(var i=0;i<s.options.length;i++)if(s.options[i].value===a)s.value=a;}}
-  if(q.get('enviado')){{f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';}}
-  if(q.get('error')){{m.textContent='No se ha podido enviar. Revisa los campos e inténtalo de nuevo.';m.className='fmsg err';}}
-  f.addEventListener('submit',function(ev){{
-    ev.preventDefault();
-    if(!f.mensaje.value.trim()||f.mensaje.value.trim().length<10){{m.textContent='Escribe tu propuesta (al menos 10 caracteres).';m.className='fmsg err';f.mensaje.focus();return;}}
-    if(f.email.value&&!f.email.checkValidity()){{m.textContent='Revisa el email o déjalo vacío.';m.className='fmsg err';f.email.focus();return;}}
-    if(!f.acepto.checked){{m.textContent='Marca la casilla de la política de privacidad.';m.className='fmsg err';return;}}
-    b.disabled=true;b.textContent='Enviando…';m.textContent='';m.className='fmsg';
-    fetch('/api/ideas',{{method:'POST',headers:{{'Accept':'application/json'}},body:new FormData(f)}})
-      .then(function(r){{return r.json().then(function(j){{if(!r.ok||!j.ok)throw new Error(j.error||'');}});}})
-      .then(function(){{f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';window.scrollTo(0,0);}})
-      .catch(function(e){{b.disabled=false;b.textContent='Enviar propuesta';m.textContent=e.message||'No se ha podido enviar. Inténtalo de nuevo en un rato.';m.className='fmsg err';}});
-  }});
-}})();
-</script>"""
+<script src="/js/ideas.js" defer></script>"""
     return page("Propón una idea · Appsis360", "Propón mejoras, avisa de fallos o sugiere una app nueva para Appsis360.", body, current="ideas", path="ideas")
 
 

@@ -36,8 +36,19 @@ async function enviarIdea(request, env) {
       ? Response.json(ok ? { ok: true } : { ok: false, error }, { status: ok ? 200 : status || 400 })
       : Response.redirect(new URL(ok ? "/ideas?enviado=1" : "/ideas?error=1", request.url), 303);
 
+  // Límite por persona: 5 envíos por minuto (configurado en wrangler.jsonc → ratelimits)
+  if (env.LIMITE_IDEAS) {
+    const ip = request.headers.get("CF-Connecting-IP") || "desconocida";
+    const { success } = await env.LIMITE_IDEAS.limit({ key: ip });
+    if (!success) return responder(false, "Has enviado varias propuestas seguidas. Espera un minuto.", 429);
+  }
+
   const origen = request.headers.get("Origin");
   if (origen && !ORIGENES.test(origen)) return responder(false, "Origen no permitido.", 403);
+
+  const tipoContenido = request.headers.get("Content-Type") || "";
+  if (!/^(multipart\/form-data|application\/x-www-form-urlencoded)/i.test(tipoContenido)) return responder(false, "Formulario no válido.", 415);
+  if (Number(request.headers.get("Content-Length") || 0) > 20000) return responder(false, "La propuesta es demasiado larga.", 413);
 
   let datos;
   try {
