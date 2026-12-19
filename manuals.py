@@ -1,0 +1,283 @@
+# Manuales de uso de cada app (HTML simple). Se generan en /apps/<slug>/manual/
+# Cada sección: (ancla, título, contenido HTML)
+
+M = {}
+
+M["statbench360"] = {
+"intro": "Todo lo necesario para llevar las estadísticas de tus partidos desde la banda: preparar la convocatoria, anotar en directo y consultar la temporada.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li><b>Abre la app</b> y sigue el asistente: nombre del equipo, categoría y modalidad (Fútbol 11 o Fútbol 8).</li>
+<li><b>Carga tus jugadores.</b> Pulsa «Pegar la lista de jugadores» y pega la lista tal como la tengas (una persona por línea, con dorsal si quieres: <i>9 Juan Pérez</i>). Revisa y elige «Sustituir plantilla».</li>
+<li><b>Termina el asistente</b> con «Empezar a usar la app». Si tienes el PDF del calendario de la federación, puedes cargarlo en ese momento o más tarde.</li>
+</ol>
+<p class="tip">Los jugadores sin dorsal o posición llevan un ⚠. Pulsa el lápiz de cada uno para completarlos antes del partido.</p>"""),
+("antes", "Antes del partido", """
+<ul>
+<li><b>Datos del partido</b> (pantalla Inicio): marca si jugáis como LOCAL o VISITANTE, escribe el rival, la competición, la jornada, la fecha y la duración.</li>
+<li><b>Calendario:</b> carga el PDF de la federación (o pega su texto), elige tu equipo y toca un partido: se rellenan solos rival, jornada, fecha y campo.</li>
+<li><b>Convocatoria:</b> el botón amarillo de la cabecera abre las convocatorias de cada partido. En la pizarra tocas una posición del campo y eliges jugador; también decides banquillo, no convocados y capitán.</li>
+<li><b>Enviar la convocatoria:</b> como imagen por WhatsApp (campo, dorsales, banquillo y capitán) o como texto que otro móvil puede importar.</li>
+<li>Cuando esté lista, pulsa <b>Cargar en el partido</b> y después <b>Iniciar partido</b>.</li>
+</ul>"""),
+("directo", "Durante el partido", """
+<ul>
+<li><b>Cronómetro:</b> Pausar / Reanudar. Sigue contando aunque el móvil se bloquee.</li>
+<li><b>Gol, Tarjeta, Cambio, Nota y Gol del rival:</b> se anotan con el minuto actual. Tras anotar aparece un aviso para añadir la asistencia, editar o deshacer.</li>
+<li><b>Toca a un jugador</b> para abrir su menú: gol, amarilla, roja, cambio o asistencia. Tocar a un suplente lo mete en un cambio.</li>
+<li><b>Vista de campo:</b> muestra a tus titulares según la formación. Activa «Mover jugadores» para recolocarlos.</li>
+<li><b>Cambios previstos</b> (Partido → Más): anota cambios futuros con su minuto y la app te lo recuerda con sonido y vibración. El cambio lo confirmas tú.</li>
+<li><b>Deshacer último</b> revierte el último suceso, y en la Cronología puedes editar o borrar cualquiera: el marcador y las estadísticas se recalculan solos.</li>
+</ul>"""),
+("f8", "Fútbol 8", """
+<ul>
+<li>Se juega por cuartos (2 por parte) con la duración que elijas. «Finalizar cuarto» abre la pausa y desde ahí haces los cambios.</li>
+<li>Cada cuarto en el que un jugador está presente cuenta completo. La app avisa de quién no llega al mínimo de cuartos.</li>
+<li>Durante el cuarto solo se permite el cambio por lesión. El control de faltas por cuarto avisa a la 5.ª.</li>
+</ul>"""),
+("final", "Descanso, final y resumen", """
+<ul>
+<li><b>Ir al descanso</b> y <b>Iniciar 2.ª parte</b>; si te equivocas, puedes volver atrás.</li>
+<li><b>Finalizar y guardar</b> cierra el partido y lo guarda en el histórico.</li>
+<li>En <b>Resumen</b> tienes las estadísticas de cada jugador (minutos, goles, asistencias, tarjetas), el acta en PDF para compartir y la exportación a hoja de cálculo.</li>
+</ul>"""),
+("temporada", "Partidos guardados y temporada", """
+<ul>
+<li><b>Partidos guardados</b> muestra el balance (victorias, empates, derrotas y goles) y cada partido con su cronología.</li>
+<li><b>Temporada:</b> acumulados por jugador con filtro por competición, e informe de temporada en PDF.</li>
+<li><b>Varios equipos:</b> toca el equipo activo en Inicio para cambiar o añadir otro. Cada equipo guarda su plantilla, calendario y partidos por separado.</li>
+</ul>"""),
+("online", "Modo online (opcional)", """
+<p>Sirve para compartir el histórico y las convocatorias del equipo con un código, sin enviar archivos. Se activa en Ajustes y copias → Modo online. El responsable crea el equipo y obtiene un código de edición (entrenadores) y otro de solo lectura (delegados y familias).</p>
+<p class="tip">Quien tenga el código puede ver los datos. Si se filtra, usa «Cambiar códigos». Pide el visto bueno del club: hay datos de menores.</p>"""),
+("datos", "Tus datos y copias", """
+<ul>
+<li>Todo se guarda en tu dispositivo. Si borras los datos del navegador o cambias de móvil, se pierde.</li>
+<li><b>Copia completa</b> (Ajustes y copias) guarda partidos, plantilla y convocatorias en un archivo; <b>Importar copia</b> lo recupera en otro móvil.</li>
+<li>Puedes poner un <b>PIN</b> para abrir la app.</li>
+</ul>"""),
+],
+}
+
+M["cupplan360"] = {
+"intro": "Cómo preparar un torneo, planificar los minutos de cada partido y seguirlo en directo para que todos los jugadores sumen minutos.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li><b>Paso 1 · El torneo:</b> nombre, modalidad (Fútbol 8 o 11), número de partes y minutos de cada una.</li>
+<li><b>Paso 2 · La plantilla:</b> pega la lista de jugadores, uno por línea, con dorsal y posición si quieres (<i>1 Hugo Martín POR</i>). También puedes importarla de StatBench360.</li>
+<li><b>Paso 3 · Tu equipo y el calendario:</b> escribe el nombre de tu equipo y pega el calendario del organizador. Admite el formato habitual: grupo, día y partidos con hora y campo.</li>
+<li>Pulsa <b>Terminar</b>. En Inicio verás el próximo partido y los que quedan por planificar.</li>
+</ol>
+<p class="tip">Ejemplo de calendario:<br><code>Grupo A<br>Sábado 19/12<br>09:00 CD Son Ferrer - CE Andratx (Campo 1)</code></p>"""),
+("planificar", "Planificar los minutos de un partido", """
+<ol class="howto">
+<li>En Inicio pulsa <b>Planificar próximo partido</b> (o toca cualquier partido de la lista).</li>
+<li>Elige la <b>formación</b> y coloca a los titulares. Puedes arrastrar fichas o usar «Mover de posición».</li>
+<li>Toca a un jugador del campo para abrir su ficha y planificar su <b>cambio</b>: quién entra y en qué minuto. Puedes hacer varios cambios en el mismo minuto.</li>
+<li>Si prefieres una propuesta, abre <b>Proponer cambios automáticos</b>, elige «Todos parecido» o «Titulares juegan más» y revisa el resultado.</li>
+<li>Mueve la <b>barra de minutos</b> para ver quién está en el campo en cada momento y cuántos minutos lleva cada uno.</li>
+<li>Pulsa <b>Marcar como planificado</b>.</li>
+</ol>
+<p class="tip">Cada jugador muestra los minutos de hoy y, entre paréntesis, los acumulados en partidos anteriores. Un borde rojo indica quien lleva menos minutos.</p>"""),
+("convocatoria", "Convocatoria para el organizador", """
+<p>Desde el plan, <b>📨 Convocatoria</b> genera titulares, banquillo y capitán con dorsales para enviarla en PDF o por WhatsApp. Al enviarla, el capitán queda fijado (se puede reabrir).</p>"""),
+("directo", "Partido en directo", """
+<ul>
+<li>Pulsa <b>Empezar partido</b>: se activan el cronómetro y los avisos de cada cambio planificado (sonido y vibración, en el minuto o unos minutos antes).</li>
+<li>Los avisos solo recuerdan: cada cambio se confirma con «Confirmar cambio ahora».</li>
+<li>Botones de <b>Gol, Tarjeta, Cambio, Nota y Gol del rival</b>, igual que en StatBench360. La cronología se puede editar y todo se recalcula.</li>
+<li>Al terminar, el <b>acta</b> con las estadísticas por jugador se envía en PDF, texto o CSV.</li>
+</ul>
+<p class="tip">Los avisos suenan con la app abierta y la pantalla encendida.</p>"""),
+("minutos", "Minutos y clasificación", """
+<ul>
+<li>La pestaña <b>Minutos</b> ordena a los jugadores de más a menos minutos en el torneo, con goles, asistencias y tarjetas.</li>
+<li>La pestaña <b>Grupos</b> muestra la clasificación, que se actualiza al finalizar cada partido.</li>
+<li>Si juegas varios partidos el mismo día, la app lo avisa y el plan tiene en cuenta el cansancio.</li>
+</ul>"""),
+("ajustes", "Ajustes útiles", """
+<ul>
+<li><b>Reglas de cambios:</b> ilimitados o máximo de 3, 5, 7 o 9, y si el sustituido puede volver a entrar.</li>
+<li><b>Duración</b> configurable por torneo, por fase y por partido.</li>
+<li><b>Online para familias</b> (opcional): un enlace de solo lectura con resultados y clasificación. Nunca publica jugadores ni minutos.</li>
+<li><b>Invitar al cuerpo técnico</b> (opcional): comparte plantilla, planes y partidos entre los móviles del equipo.</li>
+</ul>"""),
+("datos", "Tus datos", """
+<p>Los datos se guardan en tu dispositivo. Exporta una copia del torneo (.json) de vez en cuando para no perderla y para pasarla a otro móvil.</p>"""),
+],
+}
+
+M["pitchplan360"] = {
+"intro": "Cómo organizar el uso de los campos de tu club durante toda la temporada y ajustarlo cada semana sin rehacer el horario.",
+"sections": [
+("idea", "La idea", """
+<p>PitchPlan360 trabaja con dos niveles:</p>
+<ul>
+<li><b>Horario tipo de la temporada:</b> en qué campo, día y franja entrena cada equipo normalmente.</li>
+<li><b>Semana:</b> cada semana parte del horario tipo y solo cambias lo que sea distinto (partidos, festivos, equipos que no entrenan).</li>
+</ul>
+<p>Al mover un equipo, eliges si el cambio es <b>solo esta semana</b> o <b>a partir de ahora</b>.</p>"""),
+("configurar", "Configurar el club", """
+<ol class="howto">
+<li>En <b>Campos y franjas</b> define tus campos y las franjas horarias de cada día. Cada campo tiene espacios (por ejemplo, un campo de F11 se divide en 4 espacios de F8; un equipo de F11 ocupa 2).</li>
+<li>En <b>Equipos</b> añade los equipos del club, cuántos entrenos hacen por semana y en qué horario pueden entrenar.</li>
+<li>Vuelve a <b>Horario → Horario tipo de la temporada</b> y usa <b>Optimizar</b> o <b>Completar pendientes</b> para que la app proponga una colocación. Después ajusta a mano lo que quieras.</li>
+</ol>"""),
+("horario-tipo", "Editar el horario tipo", """
+<ul>
+<li><b>Arrastra un equipo</b> a otra celda o tócalo para editarlo.</li>
+<li><b>Reoptimizar moviendo lo mínimo</b> recoloca solo lo necesario cuando cambias algo.</li>
+<li><b>Resaltar equipo</b> te ayuda a ver dónde entrena cada uno. Los colores indican la categoría.</li>
+<li>Si la app detecta un problema (por ejemplo, un equipo que entrena dos veces el mismo día), te avisa con «Revisar el horario tipo» y puedes elegir <b>Arreglar</b> o <b>Dejar así</b>.</li>
+</ul>"""),
+("semana", "El trabajo de cada semana", """
+<ol class="howto">
+<li>En <b>Horario → Semana</b>, navega con ‹ › hasta la semana que quieres preparar.</li>
+<li>Añade lo que cambia: <b>+ Partido</b>, <b>+ Festivo</b> o <b>+ No entrena</b>.</li>
+<li>La app recoloca lo afectado y lo marca <b>por revisar</b>. Revisa cada propuesta y confírmala o muévela a mano.</li>
+<li>Arriba ves el resumen: entrenos de la semana, pendientes de decidir, problemas y equipos que no entrenan.</li>
+<li>En <b>Cambios</b> tienes la lista de todo lo que difiere del horario tipo.</li>
+</ol>
+<p class="tip">Usa la vista <b>Día</b>, <b>3 días</b> o <b>Semana</b> según la pantalla, y filtra por equipo para comprobar el horario de uno concreto.</p>"""),
+("compartir", "Compartir el horario", """
+<ul>
+<li><b>PDF</b> genera el horario de la semana listo para imprimir o enviar.</li>
+<li><b>💬 WhatsApp</b> prepara un mensaje con los entrenos y los cambios.</li>
+<li><b>↶ Deshacer</b> revierte el último cambio.</li>
+</ul>"""),
+("datos", "Tus datos y copias", """
+<p>Los datos se guardan en el navegador de cada dispositivo: el móvil y el ordenador tienen datos separados.</p>
+<ul>
+<li><b>Copia de seguridad:</b> Campos y franjas → Copiar datos (JSON). Guarda ese texto.</li>
+<li><b>Pasar a otro dispositivo:</b> pega el texto en Campos y franjas → Importar datos pegados.</li>
+</ul>"""),
+],
+}
+
+M["time360"] = {
+"intro": "Cómo contar tus horas por proyecto, saber lo que te cuesta cada uno y preparar propuestas para tus clientes.",
+"sections": [
+("empezar", "Primeros pasos: el Maestro", """
+<ol class="howto">
+<li><b>Tu nómina y tu jornada:</b> en Maestro pon tu nómina neta y tus horas por semana. La nómina queda oculta; solo verás el coste por hora estimado.</li>
+<li><b>Tu empresa:</b> nombre, contacto y logo. Saldrán en las propuestas, presupuestos e informes.</li>
+<li><b>Crea tus proyectos:</b> nombre y cliente, y pulsa «Crear proyecto». El código se asigna solo.</li>
+</ol>
+<p class="tip">El recorrido inicial se puede repetir desde el Maestro cuando quieras.</p>"""),
+("contador", "Contar el tiempo", """
+<ul>
+<li>En <b>Contador</b>, elige el proyecto y pulsa <b>Iniciar</b>. Te preguntará qué tarea vas a realizar.</li>
+<li>Si olvidaste iniciarlo, cambia «Empezó a las».</li>
+<li>Al cambiar de proyecto se para el contador del anterior.</li>
+<li><b>Café, Pausa, Deporte, Comer u Otros</b> paran el proyecto y cuentan la pausa aparte. <b>Finalizar día</b> lo cierra todo y te da el resumen.</li>
+<li><b>Añadir horas:</b> si no pusiste el contador, añade las horas con inicio y fin o solo la duración.</li>
+</ul>
+<p class="tip">Si no detecta actividad durante un rato, la app te pregunta si sigues trabajando para no contar horas no productivas.</p>"""),
+("planificar", "Planificar y presupuestar", """
+<ul>
+<li>En <b>Planificar</b>, estima un proyecto por total de horas o por fechas con el calendario laboral de tu comunidad autónoma.</li>
+<li>Suma licencias y otros costes y compara después lo planificado con lo real.</li>
+<li><b>Propuesta para el cliente:</b> rellena objetivo, alcance, entregables y beneficios y genera una presentación en PDF o PowerPoint con tu logo y el del cliente.</li>
+</ul>"""),
+("proyectos", "Proyectos e informes", """
+<ul>
+<li>En <b>Proyectos</b> ves las horas reales y el coste de cada proyecto, en curso o cerrados.</li>
+<li><b>Informe</b> muestra tareas, pausas y motivos. Al <b>cerrar</b> un proyecto obtienes su informe final.</li>
+<li>Puedes generar <b>listados de horas en PDF</b>.</li>
+</ul>"""),
+("equipo", "Nube y trabajo en equipo (opcional)", """
+<ul>
+<li>Entra con tu usuario en el Maestro para tener el mismo histórico en cualquier ordenador.</li>
+<li>Con la nube conectada, pulsa <b>Compartir</b> en un proyecto para invitar por email. Las horas de todos se suman y veis el avance global.</li>
+</ul>"""),
+("instalar", "Instalar y actualizar", """
+<p>Time360 se instala en Windows, Mac y en el móvil desde el navegador. Cuando hay una versión nueva, la app te avisa con un botón para actualizar.</p>
+<p class="tip">Haz de vez en cuando una copia de seguridad (Maestro → Descargar copia).</p>"""),
+],
+}
+
+M["shoplist360"] = {
+"intro": "Cómo compartir la lista de la compra con tu familia o tu piso, organizar cestas especiales y repartir los gastos.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Al abrir la app por primera vez escribe <b>tu nombre</b> y el de <b>tu primer grupo</b> (familia, piso, amigos…). Si te han invitado, pulsa el enlace de invitación.</li>
+<li>¿Quieres verla antes? Pulsa <b>Ver un ejemplo antes</b>.</li>
+<li><b>Instálala</b> con el botón de descarga de la cabecera: en el móvil se usa desde la app instalada.</li>
+</ol>"""),
+("cestas", "Cestas", """
+<ul>
+<li><b>+ Nueva cesta:</b> elige <b>Compra semanal</b> (la lista de siempre) o <b>Cesta especial</b> (con fecha y ocasión, como los regalos de Navidad; se cierra al acabar).</li>
+<li>Cada cesta pertenece a un grupo o es <b>Solo yo</b>. Solo las personas de ese grupo la ven.</li>
+<li>Con <b>Hacer copia</b> repites una cesta; en <b>Más…</b> cambias nombre o fecha, cierras o reabres.</li>
+</ul>"""),
+("productos", "Añadir y comprar", """
+<ul>
+<li>Escribe en <b>+ Añadir producto</b> y pulsa Intro. Puedes poner varios separados por comas («leche, pan, huevos») y la cantidad en el texto («2 kg naranjas»).</li>
+<li>Debajo salen los <b>comprados otras veces</b>: tócalos para volver a añadirlos.</li>
+<li><b>Toca comprar:</b> la app aprende cada cuánto compráis cada producto y te sugiere lo que toca.</li>
+<li><b>Dictar:</b> pulsa el micrófono y di lo que necesitas.</li>
+<li>Toca el <b>círculo</b> al comprarlo: pasa a «En el carro» y queda anotado quién y cuándo.</li>
+<li>Toca el nombre de un producto para cambiar cantidad, nota, precio o <b>quién lo compra</b>. El filtro «Lo mío» muestra solo lo que te toca.</li>
+</ul>"""),
+("recetas", "Recetas", """
+<p>En la pestaña <b>Recetas</b> busca un plato, pega el enlace de la receta y pulsa «Leer ingredientes». La app ajusta las cantidades a las personas que digas y desmarca lo que suele haber en casa. Después eliges a qué cesta van.</p>"""),
+("gastos", "Gastos y reparto", """
+<ul>
+<li>Activa «Apuntar precios y repartir gastos» al crear la cesta o en Más….</li>
+<li>Pon el precio al añadir o al tachar. Cuando todo tiene precio, la app calcula <b>quién paga a quién</b>.</li>
+<li>Puedes incluir <b>personas sin app</b> (la abuela, un amigo…) solo para esa cesta.</li>
+<li>En las cestas de <b>Gastos de viaje</b> apuntas gastos en cualquier moneda y la app los pasa a euros con el cambio oficial del BCE.</li>
+</ul>"""),
+("grupos", "Grupos, invitaciones y avisos", """
+<ul>
+<li>En <b>Grupos</b> invitas por WhatsApp o directamente a alguien que conoces, ves los miembros y sales o quitas a alguien.</li>
+<li>La <b>campana</b> muestra los cambios de los demás desde tu última visita, y <b>Actividad</b> guarda todo lo que ha pasado.</li>
+<li><b>Recordatorios:</b> en una cesta, ⏰ Recordar avisa a ti o a todo el grupo el día y la hora que elijas.</li>
+<li><b>Enviar</b> una cesta en PDF o como texto, para quien no tenga la app.</li>
+</ul>"""),
+("datos", "Sin cobertura, varios móviles y copias", """
+<ul>
+<li>Funciona sin conexión: los cambios se envían solos al volver la cobertura.</li>
+<li>En otro móvil, entra con una invitación y elige «Soy …» para seguir siendo la misma persona.</li>
+<li>En Grupos → Copias de seguridad guardas todo en un archivo y lo recuperas.</li>
+</ul>
+<p class="tip">Comparte los enlaces de invitación solo con quien corresponda: quien tenga el enlace puede entrar en ese grupo.</p>"""),
+],
+}
+
+M["nextstop360"] = {
+"intro": "Cómo moverte en autobús, metro o tren por Mallorca sin pasarte de parada y cómo compartir tu viaje con quien te espera.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Abre la app y repasa el recorrido de bienvenida (puedes saltarlo).</li>
+<li>Cuando te lo pida, acepta dos permisos: <b>la ubicación</b>, para saber dónde estás, y <b>las notificaciones</b>, para los avisos.</li>
+<li><b>Instálala</b> en el móvil (botón «Cómo instalarla») para abrirla como una app más.</li>
+</ol>"""),
+("ir", "Ir a un sitio", """
+<ol class="howto">
+<li>En «¿A dónde vas?», escribe un <b>lugar, parada o estación</b>, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…).</li>
+<li>El punto de partida es <b>tu ubicación</b>; puedes cambiarlo.</li>
+<li>La app te recomienda la mejor opción en EMT Palma, TIB, metro o tren, con transbordos si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
+<li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
+</ol>"""),
+("ya-voy", "Ya voy en el bus, metro o tren", """
+<p>Si ya estás dentro, toca <b>Ya voy en el bus, metro o tren</b>, elige tu línea y tu parada y la app solo te avisa al llegar. En el metro, sin GPS, sigue tu viaje con el horario.</p>"""),
+("compartir", "Que sepan que llegas bien", """
+<ul>
+<li>Al activar el aviso, elige a quién avisar (de tu agenda o añadiéndolo a mano).</li>
+<li>Les llega por WhatsApp un enlace para seguirte: ven tu posición en directo y cuánto te falta, y reciben una notificación cuando llegas.</li>
+<li>Podéis escribiros durante el viaje.</li>
+<li>Si te comparten un viaje a ti, ábrelo con «¿Te han compartido un viaje? Ábrelo aquí».</li>
+</ul>"""),
+("consejos", "Consejos", """
+<ul>
+<li>Funciona mejor con la <b>pantalla encendida</b>; si se apaga, te avisa igualmente con una notificación.</li>
+<li>Los datos de paradas y líneas se actualizan cada semana.</li>
+<li>Tu ubicación se usa en tu dispositivo para calcular la ruta y no se guarda. Solo si compartes un viaje se guarda temporalmente para quien lo sigue.</li>
+</ul>"""),
+],
+}

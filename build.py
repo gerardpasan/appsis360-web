@@ -6,6 +6,7 @@ Para añadir una app: añádela en apps.json, pon su icono en img/<slug>.png y v
 Los datos del titular (aviso legal) están en TITULAR, más abajo.
 """
 import json, html, os
+from manuals import M as MANUALES
 from datetime import date
 
 DOMINIO = "https://appsis360.com"
@@ -56,7 +57,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 <meta property="og:site_name" content="Appsis360">
 <meta name="twitter:card" content="summary_large_image">
 {'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' if ld else ''}
-<meta name="theme-color" content="#0B1A33">
+<meta name="theme-color" content="#07080A">
 <link rel="icon" href="{up}img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{up}styles.css">
 </head>
@@ -172,7 +173,7 @@ def build_app(a):
     <a class="crumb" href="/#apps">← Todas las apps · {e(a['category'])}</a>
     <h1>{e(a['name'])}{' <span class="tag beta big">🌱 Beta abierta</span>' if a.get('beta') else ''}</h1>
     <p>{e(a['tagline'])}</p>
-    <a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a>
+    <div class="row"><a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a><a class="btn btn-ghost" href="/apps/{a['slug']}/manual/">Manual de uso</a></div>
   </div>
 </div></div>
 {beta_box(a)}
@@ -222,8 +223,26 @@ def build_app(a):
                 body, depth=2, path=f"apps/{a['slug']}/", ld=ld)
 
 
+def build_manual(a):
+    m = MANUALES[a["slug"]]
+    toc = "".join(f'<a href="#{sid}">{e(tit)}</a>' for sid, tit, _ in m["sections"])
+    secs = "".join(f'<h2 id="{sid}">{e(tit)}</h2>{body}' for sid, tit, body in m["sections"])
+    body = f"""<section><div class="wrap doc">
+<a class="crumb" href="/apps/{a['slug']}/">← {e(a['name'])}</a>
+<h1 style="margin-top:12px">Manual de {e(a['name'])}</h1>
+<p class="lead">{e(m['intro'])}</p>
+<p><a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a></p>
+<nav class="toc" aria-label="Contenido"><b>Contenido</b>{toc}</nav>
+{secs}
+<h2>¿Algo no queda claro?</h2>
+<p>Si echas en falta algo en este manual o en la app, <a href="/ideas?app={a['slug']}">cuéntanoslo</a>. Las mejoras salen de lo que proponen quienes la usan.</p>
+</div></section>"""
+    return page(f"Manual de {a['name']} · Cómo usar {a['name']} | Appsis360",
+                f"Guía de uso de {a['name']}: {m['intro']}", body, depth=3, path=f"apps/{a['slug']}/manual/")
+
+
 def build_soporte():
-    rows = "".join(f'<li><a href="apps/{a["slug"]}/">{e(a["name"])}</a> · <a href="{a["url"]}">abrir</a></li>' for a in apps)
+    rows = "".join(f'<li><a href="/apps/{a["slug"]}/">{e(a["name"])}</a> · <a href="/apps/{a["slug"]}/manual/">manual de uso</a> · <a href="{a["url"]}">abrir</a></li>' for a in apps)
     body = f"""<section><div class="wrap doc">
 <h1>Soporte</h1>
 <p class="lead">Cómo cuidamos las apps y cómo puedes ayudarnos a mejorarlas.</p>
@@ -231,6 +250,8 @@ def build_soporte():
 <p>Las apps de Appsis360 son gratuitas y se ofrecen tal cual. Se van actualizando periódicamente según las necesidades y los problemas que detectan quienes las usan: cada propuesta que llega se lee y ayuda a decidir qué se mejora en las próximas versiones.</p>
 <p><b>No ofrecemos servicio de soporte ni atención al público</b>, y no podemos comprometernos a responder cada mensaje ni a hacerlo en un plazo concreto. Cuando una propuesta necesite aclaración, y nos hayas dejado tu email, puede que te escribamos.</p>
 <p><a class="btn btn-dark" href="/ideas">Propón una idea o avisa de un fallo</a></p>
+<h2>Manuales de uso</h2>
+<p>Cada app tiene su manual con los primeros pasos y todo lo que puedes hacer con ella. Los encontrarás en la lista de abajo y en la ficha de cada app.</p>
 <h2>Si algo no funciona</h2>
 <ul><li>Cierra la app del todo y vuelve a abrirla con conexión: así se carga la última versión.</li><li>Comprueba que usas un navegador actualizado (Chrome, Safari, Edge o Firefox).</li><li>Si el fallo sigue, cuéntalo en el formulario indicando la app, tu dispositivo y qué estabas haciendo.</li></ul>
 <h2>Preguntas frecuentes</h2>
@@ -355,7 +376,8 @@ write("aviso-legal.html", build_legal())
 write("404.html", build_404())
 for a in apps:
     write(f"apps/{a['slug']}/index.html", build_app(a))
-urls = ["", "ideas", "soporte", "privacidad", "aviso-legal"] + [f"apps/{a['slug']}/" for a in apps]
+    write(f"apps/{a['slug']}/manual/index.html", build_manual(a))
+urls = ["", "ideas", "soporte", "privacidad", "aviso-legal"] + [f"apps/{a['slug']}/" for a in apps] + [f"apps/{a['slug']}/manual/" for a in apps]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMINIO}/{u}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")
