@@ -12,9 +12,9 @@ DOMINIO = "https://appsis360.com"
 EMAIL = "soporte@appsis360.com"
 # Datos del titular. Añade "nif" y "domicilio" cuando los tengas (la LSSI los exige).
 TITULAR = {
-    "nombre": "Appsis SL",
-    "nif": "",
-    "domicilio": "",
+    "nombre": "Gerard Pasan Mora",
+    "nif": "43076405G",
+    "domicilio": "España",
 }
 
 # Cómo trata los datos cada app (resumen para la política de privacidad).
@@ -71,7 +71,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 </main>
 <footer><div class="wrap">
   <div><a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
-  <p style="margin:10px 0 0">© {YEAR} Appsis SL · Apps sencillas que resuelven cosas reales.</p></div>
+  <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
   <nav aria-label="Legal">
     <a href="{up}soporte.html">Soporte</a><a href="{up}privacidad.html">Privacidad</a>
     <a href="{up}aviso-legal.html">Aviso legal</a><a href="mailto:{EMAIL}">{EMAIL}</a>
@@ -144,7 +144,7 @@ document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{{
                 "Appsis360 reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
                 body, current="apps", ld={
                     "@context": "https://schema.org", "@graph": [
-                        {"@type": "Organization", "name": "Appsis SL", "alternateName": "Appsis360", "url": DOMINIO + "/",
+                        {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/",
                          "logo": DOMINIO + "/img/logo.svg", "email": EMAIL},
                         {"@type": "WebSite", "name": "Appsis360", "url": DOMINIO + "/", "inLanguage": "es"},
                         {"@type": "ItemList", "itemListElement": [
@@ -198,7 +198,7 @@ def build_app(a):
          "operatingSystem": "Web, Android, iOS, Windows, macOS", "inLanguage": "es",
          "image": f"{DOMINIO}/img/{a['slug']}.png",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-         "publisher": {"@type": "Organization", "name": "Appsis SL", "url": DOMINIO + "/"}},
+         "publisher": {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
             {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{DOMINIO}/apps/{a['slug']}/"}]}]}
@@ -255,7 +255,7 @@ def build_legal():
 <h2>Uso</h2>
 <p>El acceso a esta web y a las apps es gratuito. Quien las usa se compromete a hacerlo de forma lícita y a no dañar su funcionamiento.</p>
 <h2>Propiedad intelectual</h2>
-<p>La marca Appsis360, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a Appsis SL. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
+<p>La marca Appsis360, los nombres de las apps, sus iconos y el diseño de esta web pertenecen a su titular. El código de algunas apps se publica con licencia abierta; en ese caso se aplica la licencia indicada en su repositorio.</p>
 <h2>Responsabilidad</h2>
 <p>Las apps se ofrecen tal cual. Trabajamos para que funcionen bien, pero no podemos garantizar que no haya errores ni interrupciones. Te recomendamos exportar o hacer copia de tus datos de vez en cuando.</p>
 <h2>Legislación</h2>
