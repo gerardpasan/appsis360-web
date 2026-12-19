@@ -34,8 +34,8 @@ YEAR = date.today().year
 
 def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og.png"):
     up = "../" * depth
-    nav = [("Apps", f"{up}index.html#apps", "apps"), ("Soporte", f"{up}soporte.html", "soporte"),
-           ("Privacidad", f"{up}privacidad.html", "privacidad")]
+    nav = [("Apps", "/#apps", "apps"), ("Ideas", "/ideas", "ideas"),
+           ("Soporte", "/soporte", "soporte"), ("Privacidad", "/privacidad", "privacidad")]
     navh = "".join(
         f'<a href="{h}"{" aria-current=page" if k == current else ""}{" class=hide-sm" if k == "privacidad" else ""}>{t}</a>'
         for t, h, k in nav)
@@ -63,18 +63,18 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="">Appsis360</a>
+  <a class="brand" href="/"><img src="{up}img/logo.svg" alt="">Appsis360</a>
   <nav class="nav" aria-label="Principal">{navh}</nav>
 </div></header>
 <main id="main">
 {body}
 </main>
 <footer><div class="wrap">
-  <div><a class="brand" href="{up}index.html"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
+  <div><a class="brand" href="/"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
   <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
   <nav aria-label="Legal">
-    <a href="{up}soporte.html">Soporte</a><a href="{up}privacidad.html">Privacidad</a>
-    <a href="{up}aviso-legal.html">Aviso legal</a><a href="mailto:{EMAIL}">{EMAIL}</a>
+    <a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
+    <a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
   </nav>
 </div></footer>
 </body>
@@ -103,7 +103,7 @@ def build_index():
 <div class="hero"><div class="wrap">
   <h1>Apps sencillas para <em>tu día a día</em>.</h1>
   <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
-  <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="soporte.html">Contacto</a></div>
+  <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="/ideas">Propón una idea</a></div>
   <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
 
@@ -127,9 +127,9 @@ def build_index():
 </div></section>
 
 <section><div class="wrap" style="text-align:center">
-  <h2>¿Tienes una idea o necesitas una app a medida?</h2>
-  <p class="lead" style="margin:0 auto 28px">Cuéntanos qué necesitas y te respondemos.</p>
-  <a class="btn btn-dark" href="mailto:{EMAIL}">Escríbenos</a>
+  <h2>¿Echas algo en falta?</h2>
+  <p class="lead" style="margin:0 auto 28px">Las apps mejoran con lo que proponen quienes las usan. Cuéntanos tu idea o qué podría funcionar mejor.</p>
+  <a class="btn btn-dark" href="/ideas">Propón una idea</a>
 </div></section>
 
 <script>
@@ -160,7 +160,7 @@ def build_app(a):
 <div class="app-hero" style="background:linear-gradient(135deg,{a['color']} 0%,var(--navy) 85%)"><div class="wrap">
   <img src="../../img/{a['slug']}.png" alt="Icono de {e(a['name'])}" width="128" height="128">
   <div>
-    <a class="crumb" href="../../index.html#apps">← Todas las apps · {e(a['category'])}</a>
+    <a class="crumb" href="/#apps">← Todas las apps · {e(a['category'])}</a>
     <h1>{e(a['name'])}</h1>
     <p>{e(a['tagline'])}</p>
     <a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a>
@@ -182,8 +182,8 @@ def build_app(a):
       </ol>
       <p style="margin:14px 0 0"><a class="btn btn-dark" href="{a['url']}">Abrir la app</a></p>
     </div>
-    <div class="panel"><h3>Tus datos</h3><p style="margin:0;color:var(--muted)">{e(DATOS.get(a['slug'], ''))} <a href="../../privacidad.html">Más información</a>.</p></div>
-    <div class="panel"><h3>¿Dudas o sugerencias?</h3><p style="margin:0;color:var(--muted)">Escríbenos a <a href="mailto:{EMAIL}?subject={e(a['name'])}">{EMAIL}</a>.</p></div>
+    <div class="panel"><h3>Tus datos</h3><p style="margin:0;color:var(--muted)">{e(DATOS.get(a['slug'], ''))} <a href="/privacidad">Más información</a>.</p></div>
+    <div class="panel"><h3>¿Una idea para {e(a['name'])}?</h3><p style="margin:0 0 14px;color:var(--muted)">Las mejoras salen de lo que proponen quienes la usan.</p><a class="btn btn-dark" href="/ideas?app={a['slug']}">Propón una mejora</a></div>
   </aside>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
@@ -211,10 +211,13 @@ def build_soporte():
     rows = "".join(f'<li><a href="apps/{a["slug"]}/">{e(a["name"])}</a> · <a href="{a["url"]}">abrir</a></li>' for a in apps)
     body = f"""<section><div class="wrap doc">
 <h1>Soporte</h1>
-<p class="lead">¿Algo no funciona o tienes una sugerencia? Escríbenos y te respondemos lo antes posible.</p>
-<p><a class="btn btn-dark" href="mailto:{EMAIL}">{EMAIL}</a></p>
-<h2>Para ayudarte más rápido, indícanos</h2>
-<ul><li>Qué app usas y su versión (aparece en el pie de la app).</li><li>Tu dispositivo y navegador (por ejemplo, iPhone con Safari o Android con Chrome).</li><li>Qué estabas haciendo y qué ha pasado. Una captura de pantalla ayuda mucho.</li></ul>
+<p class="lead">Cómo cuidamos las apps y cómo puedes ayudarnos a mejorarlas.</p>
+<h2>Cómo funciona</h2>
+<p>Las apps de Appsis360 son gratuitas y se ofrecen tal cual. Se van actualizando periódicamente según las necesidades y los problemas que detectan quienes las usan: cada propuesta que llega se lee y ayuda a decidir qué se mejora en las próximas versiones.</p>
+<p><b>No ofrecemos servicio de soporte ni atención al público</b>, y no podemos comprometernos a responder cada mensaje ni a hacerlo en un plazo concreto. Cuando una propuesta necesite aclaración, y nos hayas dejado tu email, puede que te escribamos.</p>
+<p><a class="btn btn-dark" href="/ideas">Propón una idea o avisa de un fallo</a></p>
+<h2>Si algo no funciona</h2>
+<ul><li>Cierra la app del todo y vuelve a abrirla con conexión: así se carga la última versión.</li><li>Comprueba que usas un navegador actualizado (Chrome, Safari, Edge o Firefox).</li><li>Si el fallo sigue, cuéntalo en el formulario indicando la app, tu dispositivo y qué estabas haciendo.</li></ul>
 <h2>Preguntas frecuentes</h2>
 <p><b>¿Tengo que descargarla de una tienda?</b><br>No. Las apps se abren desde el navegador y se instalan desde él en el móvil o el ordenador.</p>
 <p><b>¿Funcionan sin conexión?</b><br>Sí. Ábrelas una vez con conexión y después funcionan sin cobertura.</p>
@@ -222,7 +225,57 @@ def build_soporte():
 <h2>Nuestras apps</h2>
 <ul>{rows}</ul>
 </div></section>"""
-    return page("Soporte · Appsis360", "Contacto y ayuda para las apps de Appsis360.", body, current="soporte", path="soporte.html")
+    return page("Soporte · Appsis360", "Cómo funcionan las actualizaciones de las apps de Appsis360 y cómo proponer mejoras.", body, current="soporte", path="soporte")
+
+
+def build_ideas():
+    opts = '<option value="general">Appsis360 en general / una app nueva</option>' + "".join(
+        f'<option value="{a["slug"]}">{e(a["name"])}</option>' for a in apps)
+    body = f"""<section><div class="wrap doc">
+<h1>Propón una idea</h1>
+<p class="lead">¿Echas algo en falta, has encontrado un fallo o tienes la idea para una app nueva? Cuéntanoslo. Leemos todas las propuestas y nos ayudan a decidir qué mejorar.</p>
+<form id="ideaForm" class="form" method="post" action="/api/ideas" novalidate>
+  <label><span>Sobre qué app</span><select name="app" id="fApp">{opts}</select></label>
+  <fieldset class="seg"><legend>Tipo</legend>
+    <label><input type="radio" name="tipo" value="idea" checked> Idea o mejora</label>
+    <label><input type="radio" name="tipo" value="fallo"> Algo no funciona</label>
+    <label><input type="radio" name="tipo" value="nueva"> App nueva</label>
+  </fieldset>
+  <label><span>Tu propuesta <span class="req">*</span></span><textarea name="mensaje" rows="7" maxlength="3000" required placeholder="Explícanos qué necesitas o qué ha pasado. Si es un fallo, dinos tu dispositivo y navegador."></textarea></label>
+  <div class="row2">
+    <label><span>Nombre <small>(opcional)</small></span><input name="nombre" maxlength="80" autocomplete="name"></label>
+    <label><span>Email <small>(opcional, por si necesitamos aclarar algo)</small></span><input name="email" type="email" maxlength="120" autocomplete="email"></label>
+  </div>
+  <label class="hp" aria-hidden="true">No rellenar<input name="web" tabindex="-1" autocomplete="off"></label>
+  <input type="hidden" name="t" id="fT">
+  <label class="chk"><input type="checkbox" name="acepto" required><span>He leído la <a href="/privacidad">política de privacidad</a> y acepto que se use lo que envío para valorar la propuesta.</span></label>
+  <button class="btn btn-dark" type="submit" id="fBtn">Enviar propuesta</button>
+  <p class="fmsg" id="fMsg" role="status" aria-live="polite"></p>
+</form>
+<div class="note" style="margin-top:28px">Las apps son gratuitas y se mejoran periódicamente según lo que proponen quienes las usan. No ofrecemos soporte ni atención al público, así que no podemos responder a cada mensaje. <a href="/soporte">Más información</a>.</div>
+</div></section>
+<script>
+(function(){{
+  var f=document.getElementById('ideaForm'),m=document.getElementById('fMsg'),b=document.getElementById('fBtn');
+  document.getElementById('fT').value=Date.now();
+  var q=new URLSearchParams(location.search),a=q.get('app');
+  if(a){{var s=document.getElementById('fApp');for(var i=0;i<s.options.length;i++)if(s.options[i].value===a)s.value=a;}}
+  if(q.get('enviado')){{f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';}}
+  if(q.get('error')){{m.textContent='No se ha podido enviar. Revisa los campos e inténtalo de nuevo.';m.className='fmsg err';}}
+  f.addEventListener('submit',function(ev){{
+    ev.preventDefault();
+    if(!f.mensaje.value.trim()||f.mensaje.value.trim().length<10){{m.textContent='Escribe tu propuesta (al menos 10 caracteres).';m.className='fmsg err';f.mensaje.focus();return;}}
+    if(f.email.value&&!f.email.checkValidity()){{m.textContent='Revisa el email o déjalo vacío.';m.className='fmsg err';f.email.focus();return;}}
+    if(!f.acepto.checked){{m.textContent='Marca la casilla de la política de privacidad.';m.className='fmsg err';return;}}
+    b.disabled=true;b.textContent='Enviando…';m.textContent='';m.className='fmsg';
+    fetch('/api/ideas',{{method:'POST',headers:{{'Accept':'application/json'}},body:new FormData(f)}})
+      .then(function(r){{return r.json().then(function(j){{if(!r.ok||!j.ok)throw new Error(j.error||'');}});}})
+      .then(function(){{f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';window.scrollTo(0,0);}})
+      .catch(function(e){{b.disabled=false;b.textContent='Enviar propuesta';m.textContent=e.message||'No se ha podido enviar. Inténtalo de nuevo en un rato.';m.className='fmsg err';}});
+  }});
+}})();
+</script>"""
+    return page("Propón una idea · Appsis360", "Propón mejoras, avisa de fallos o sugiere una app nueva para Appsis360.", body, current="ideas", path="ideas")
 
 
 def build_privacidad():
@@ -234,6 +287,8 @@ def build_privacidad():
 <p>{TITULAR['nombre']}{(', NIF ' + TITULAR['nif']) if TITULAR['nif'] else ''}{(', con domicilio en ' + TITULAR['domicilio']) if TITULAR['domicilio'] else ''}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Esta web</h2>
 <p>appsis360.com no usa cookies, analítica ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
+<h2>Formulario de ideas</h2>
+<p>Si usas el formulario de <a href="/ideas">propuestas</a>, recibimos lo que escribes y, si los indicas, tu nombre y tu email. Se envía por correo electrónico al titular a través de Cloudflare y se usa solo para valorar la propuesta y, si hace falta, pedirte una aclaración. Se conserva el tiempo necesario para ello. No se usa para enviarte publicidad.</p>
 <h2>Las apps</h2>
 <p>Las apps de Appsis360 están diseñadas para guardar la mínima información posible. Así trata los datos cada una:</p>
 <ul>{per_app}</ul>
@@ -243,7 +298,7 @@ def build_privacidad():
 <h2>Tus derechos</h2>
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a <a href="mailto:{EMAIL}">{EMAIL}</a>. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 </div></section>"""
-    return page("Política de privacidad · Appsis360", "Cómo tratan tus datos appsis360.com y las apps de Appsis360.", body, current="privacidad", path="privacidad.html")
+    return page("Política de privacidad · Appsis360", "Cómo tratan tus datos appsis360.com y las apps de Appsis360.", body, current="privacidad", path="privacidad")
 
 
 def build_legal():
@@ -261,7 +316,7 @@ def build_legal():
 <h2>Legislación</h2>
 <p>Se aplica la legislación española.</p>
 </div></section>"""
-    return page("Aviso legal · Appsis360", "Aviso legal de Appsis360.", body, path="aviso-legal.html")
+    return page("Aviso legal · Appsis360", "Aviso legal de Appsis360.", body, path="aviso-legal")
 
 
 def build_404():
@@ -272,18 +327,20 @@ def build_404():
 
 
 def write(path, content):
+    path = os.path.join("public", path)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     open(path, "w", encoding="utf-8").write(content)
 
 
 write("index.html", build_index())
 write("soporte.html", build_soporte())
+write("ideas.html", build_ideas())
 write("privacidad.html", build_privacidad())
 write("aviso-legal.html", build_legal())
 write("404.html", build_404())
 for a in apps:
     write(f"apps/{a['slug']}/index.html", build_app(a))
-urls = ["", "soporte.html", "privacidad.html", "aviso-legal.html"] + [f"apps/{a['slug']}/" for a in apps]
+urls = ["", "ideas", "soporte", "privacidad", "aviso-legal"] + [f"apps/{a['slug']}/" for a in apps]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMINIO}/{u}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")

@@ -1,0 +1,16 @@
+// Configuración del Worker de appsis360.com (Cloudflare la usa al desplegar desde GitHub).
+{
+  "name": "appsis360-web",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Envío de emails con Email Routing. El destino (tu email) va en el secreto DESTINO.
+  "send_email": [{ "name": "MAIL" }],
+  "vars": { "REMITENTE": "ideas@appsis360.com" },
+  "observability": { "enabled": true }
+}

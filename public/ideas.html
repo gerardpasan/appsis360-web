@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Propón una idea · Appsis360</title>
+<meta name="description" content="Propón mejoras, avisa de fallos o sugiere una app nueva para Appsis360.">
+<link rel="canonical" href="https://appsis360.com/ideas">
+<meta property="og:title" content="Propón una idea · Appsis360">
+<meta property="og:description" content="Propón mejoras, avisa de fallos o sugiere una app nueva para Appsis360.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://appsis360.com/ideas">
+<meta property="og:image" content="https://appsis360.com/img/og.png">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Appsis360">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#0B1A33">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="img/logo.svg" alt="">Appsis360</a>
+  <nav class="nav" aria-label="Principal"><a href="/#apps">Apps</a><a href="/ideas" aria-current=page>Ideas</a><a href="/soporte">Soporte</a><a href="/privacidad" class=hide-sm>Privacidad</a></nav>
+</div></header>
+<main id="main">
+<section><div class="wrap doc">
+<h1>Propón una idea</h1>
+<p class="lead">¿Echas algo en falta, has encontrado un fallo o tienes la idea para una app nueva? Cuéntanoslo. Leemos todas las propuestas y nos ayudan a decidir qué mejorar.</p>
+<form id="ideaForm" class="form" method="post" action="/api/ideas" novalidate>
+  <label><span>Sobre qué app</span><select name="app" id="fApp"><option value="general">Appsis360 en general / una app nueva</option><option value="statbench360">StatBench360</option><option value="cupplan360">CupPlan360</option><option value="pitchplan360">PitchPlan360</option><option value="time360">Time360</option><option value="shoplist360">ShopList360</option><option value="nextstop360">NextStop360</option></select></label>
+  <fieldset class="seg"><legend>Tipo</legend>
+    <label><input type="radio" name="tipo" value="idea" checked> Idea o mejora</label>
+    <label><input type="radio" name="tipo" value="fallo"> Algo no funciona</label>
+    <label><input type="radio" name="tipo" value="nueva"> App nueva</label>
+  </fieldset>
+  <label><span>Tu propuesta <span class="req">*</span></span><textarea name="mensaje" rows="7" maxlength="3000" required placeholder="Explícanos qué necesitas o qué ha pasado. Si es un fallo, dinos tu dispositivo y navegador."></textarea></label>
+  <div class="row2">
+    <label><span>Nombre <small>(opcional)</small></span><input name="nombre" maxlength="80" autocomplete="name"></label>
+    <label><span>Email <small>(opcional, por si necesitamos aclarar algo)</small></span><input name="email" type="email" maxlength="120" autocomplete="email"></label>
+  </div>
+  <label class="hp" aria-hidden="true">No rellenar<input name="web" tabindex="-1" autocomplete="off"></label>
+  <input type="hidden" name="t" id="fT">
+  <label class="chk"><input type="checkbox" name="acepto" required><span>He leído la <a href="/privacidad">política de privacidad</a> y acepto que se use lo que envío para valorar la propuesta.</span></label>
+  <button class="btn btn-dark" type="submit" id="fBtn">Enviar propuesta</button>
+  <p class="fmsg" id="fMsg" role="status" aria-live="polite"></p>
+</form>
+<div class="note" style="margin-top:28px">Las apps son gratuitas y se mejoran periódicamente según lo que proponen quienes las usan. No ofrecemos soporte ni atención al público, así que no podemos responder a cada mensaje. <a href="/soporte">Más información</a>.</div>
+</div></section>
+<script>
+(function(){
+  var f=document.getElementById('ideaForm'),m=document.getElementById('fMsg'),b=document.getElementById('fBtn');
+  document.getElementById('fT').value=Date.now();
+  var q=new URLSearchParams(location.search),a=q.get('app');
+  if(a){var s=document.getElementById('fApp');for(var i=0;i<s.options.length;i++)if(s.options[i].value===a)s.value=a;}
+  if(q.get('enviado')){f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';}
+  if(q.get('error')){m.textContent='No se ha podido enviar. Revisa los campos e inténtalo de nuevo.';m.className='fmsg err';}
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!f.mensaje.value.trim()||f.mensaje.value.trim().length<10){m.textContent='Escribe tu propuesta (al menos 10 caracteres).';m.className='fmsg err';f.mensaje.focus();return;}
+    if(f.email.value&&!f.email.checkValidity()){m.textContent='Revisa el email o déjalo vacío.';m.className='fmsg err';f.email.focus();return;}
+    if(!f.acepto.checked){m.textContent='Marca la casilla de la política de privacidad.';m.className='fmsg err';return;}
+    b.disabled=true;b.textContent='Enviando…';m.textContent='';m.className='fmsg';
+    fetch('/api/ideas',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||'');});})
+      .then(function(){f.innerHTML='<div class="ok"><h2>¡Gracias!</h2><p>Hemos recibido tu propuesta. La leeremos y la tendremos en cuenta para las próximas versiones.</p></div>';window.scrollTo(0,0);})
+      .catch(function(e){b.disabled=false;b.textContent='Enviar propuesta';m.textContent=e.message||'No se ha podido enviar. Inténtalo de nuevo en un rato.';m.className='fmsg err';});
+  });
+})();
+</script>
+</main>
+<footer><div class="wrap">
+  <div><a class="brand" href="/"><img src="img/logo.svg" alt="" width="28" height="28">Appsis360</a>
+  <p style="margin:10px 0 0">© 2026 Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
+  <nav aria-label="Legal">
+    <a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
+    <a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
+  </nav>
+</div></footer>
+</body>
+</html>

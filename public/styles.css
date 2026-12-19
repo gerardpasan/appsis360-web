@@ -95,3 +95,27 @@ footer .brand{color:#fff;font-size:18px}
   section{padding:60px 0}.hero{padding:64px 0 72px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Formulario de ideas */
+.form{display:grid;gap:18px;margin-top:8px}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form small{font-weight:400;color:var(--muted)}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(11,26,51,.12)}
+.form textarea{resize:vertical;min-height:150px}
+.form .seg{border:0;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}
+.form .seg legend{font-weight:600;font-size:15px;margin-bottom:6px}
+.form .seg label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;background:#fff;cursor:pointer}
+.form .seg label:has(input:checked){border-color:var(--navy);background:#EEF2F8}
+.form .seg input{width:auto;margin:0}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:640px){.form .row2{grid-template-columns:1fr}}
+.form .chk{display:flex;grid-template-columns:none;gap:10px;align-items:flex-start;font-weight:400;color:#2D3748}
+.form .chk input{width:20px;height:20px;margin-top:2px;flex:none}
+.form .req{color:#B42318}
+.form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .btn{justify-self:start}
+.form .btn[disabled]{opacity:.6;cursor:wait}
+.fmsg{margin:0;min-height:1.4em}.fmsg.err{color:#B42318;font-weight:600}
+.ok{background:#E8F5EE;border:1px solid #B7E1C8;border-radius:var(--radius);padding:24px}
+.ok h2{margin-top:0}
