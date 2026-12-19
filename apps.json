@@ -15,7 +15,18 @@
       "Funciona sin cobertura y se instala como app"
     ],
     "seo_title": "App de estadísticas de fútbol base para entrenadores",
-    "keywords": "fútbol base, estadísticas, minutos jugados, entrenador, fútbol 7, fútbol 8, fútbol 11"
+    "keywords": "fútbol base, estadísticas, minutos jugados, entrenador, fútbol 7, fútbol 8, fútbol 11",
+    "shots": [
+      {
+        "src": "img/capturas/statbench360-1.webp",
+        "caption": "Partido en directo: marcador, cronómetro y goles, tarjetas o cambios con un toque."
+      },
+      {
+        "src": "img/capturas/statbench360-2.webp",
+        "caption": "Vista de campo con la formación y quién ha marcado cada gol."
+      }
+    ],
+    "beta": false
   },
   {
     "slug": "cupplan360",
@@ -33,7 +44,18 @@
       "Enlace opcional para que las familias sigan el torneo"
     ],
     "seo_title": "App para planificar torneos de fútbol base y repartir minutos",
-    "keywords": "torneo fútbol base, reparto de minutos, planificador de partidos"
+    "keywords": "torneo fútbol base, reparto de minutos, planificador de partidos",
+    "shots": [
+      {
+        "src": "img/capturas/cupplan360-1.webp",
+        "caption": "Todos los partidos del torneo y la clasificación del grupo en una sola pantalla."
+      },
+      {
+        "src": "img/capturas/cupplan360-2.webp",
+        "caption": "Plan de minutos: mueve el minuto y mira quién está en el campo y cuánto lleva cada jugador."
+      }
+    ],
+    "beta": true
   },
   {
     "slug": "pitchplan360",
@@ -51,7 +73,18 @@
       "Funciona sin conexión"
     ],
     "seo_title": "Planificador de entrenamientos y campos para clubes de fútbol base",
-    "keywords": "horario entrenamientos, campos de fútbol, club fútbol base, planificador"
+    "keywords": "horario entrenamientos, campos de fútbol, club fútbol base, planificador",
+    "shots": [
+      {
+        "src": "img/capturas/pitchplan360-1.webp",
+        "caption": "La semana de entrenos por campo y franja horaria, con avisos de lo que falta revisar."
+      },
+      {
+        "src": "img/capturas/pitchplan360-2.webp",
+        "caption": "El horario tipo de la temporada: arrastra equipos entre franjas y la app reorganiza el resto."
+      }
+    ],
+    "beta": true
   },
   {
     "slug": "time360",
@@ -69,7 +102,18 @@
       "Se instala en Windows y Mac y sincroniza entre ordenadores"
     ],
     "seo_title": "App de control de horas por proyecto y coste real",
-    "keywords": "control horario, horas por proyecto, freelance, coste de proyecto, propuestas"
+    "keywords": "control horario, horas por proyecto, freelance, coste de proyecto, propuestas",
+    "shots": [
+      {
+        "src": "img/capturas/time360-1.webp",
+        "caption": "Contador por proyecto con el coste en euros en tiempo real y pausas con un toque."
+      },
+      {
+        "src": "img/capturas/time360-2.webp",
+        "caption": "Horas reales y coste de cada proyecto, listos para informar al cliente."
+      }
+    ],
+    "beta": false
   },
   {
     "slug": "shoplist360",
@@ -87,7 +131,18 @@
       "Funciona sin cobertura y se instala en el móvil"
     ],
     "seo_title": "Lista de la compra compartida en familia con reparto de gastos",
-    "keywords": "lista de la compra compartida, familia, piso compartido, reparto de gastos"
+    "keywords": "lista de la compra compartida, familia, piso compartido, reparto de gastos",
+    "shots": [
+      {
+        "src": "img/capturas/shoplist360-1.webp",
+        "caption": "Tus cestas: la compra semanal compartida y cestas especiales, como los regalos de Navidad."
+      },
+      {
+        "src": "img/capturas/shoplist360-2.webp",
+        "caption": "La lista del grupo: marca lo comprado y vuelve a añadir lo habitual con un toque."
+      }
+    ],
+    "beta": false
   },
   {
     "slug": "nextstop360",
@@ -105,6 +160,17 @@
       "Se instala en el móvil como una app"
     ],
     "seo_title": "App de transporte público en Mallorca con alarma de parada",
-    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, alarma parada"
+    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, alarma parada",
+    "shots": [
+      {
+        "src": "img/capturas/nextstop360-1.webp",
+        "caption": "Elige destino y te propone la mejor opción en autobús, metro o tren."
+      },
+      {
+        "src": "img/capturas/nextstop360-2.webp",
+        "caption": "Te avisa una parada antes y con alarma al llegar, aunque te hayas dormido."
+      }
+    ],
+    "beta": false
   }
 ]

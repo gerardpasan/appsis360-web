@@ -85,7 +85,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 def card(a, up=""):
     return f"""<a class="card" href="{up}apps/{a['slug']}/" data-cat="{e(a['category'])}">
   <div class="head"><img src="{up}img/{a['slug']}.png" alt="" width="60" height="60" loading="lazy">
-  <div><h3>{e(a['name'])}</h3><span class="tag">{e(a['category'])}</span></div></div>
+  <div><h3>{e(a['name'])}</h3><span class="tag">{e(a['category'])}</span>{' <span class="tag beta">🌱 Beta abierta</span>' if a.get('beta') else ''}</div></div>
   <p>{e(a['tagline'])}</p>
   <span class="more">Ver app →</span>
 </a>"""
@@ -152,6 +152,15 @@ document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{{
                             for i, a in enumerate(apps)]}]})
 
 
+def beta_box(a):
+    if not a.get("beta"):
+        return ""
+    return f"""<div class="wrap"><div class="betabox">
+  <div><b>🌱 Beta abierta.</b> {e(a['name'])} ya se puede usar, pero está en sus primeras pruebas: es una semilla que crece con lo que nos cuentan quienes la usan. Puede que encuentres fallos o cosas por pulir.</div>
+  <a class="btn btn-dark" href="/ideas?app={a['slug']}">Ayúdanos a probarla</a>
+</div></div>"""
+
+
 def build_app(a):
     feats = "".join(f"<li>{e(f)}</li>" for f in a["features"])
     others = [o for o in apps if o["slug"] != a["slug"] and o["category"] == a["category"]][:3] or \
@@ -161,11 +170,16 @@ def build_app(a):
   <img src="../../img/{a['slug']}.png" alt="Icono de {e(a['name'])}" width="128" height="128">
   <div>
     <a class="crumb" href="/#apps">← Todas las apps · {e(a['category'])}</a>
-    <h1>{e(a['name'])}</h1>
+    <h1>{e(a['name'])}{' <span class="tag beta big">🌱 Beta abierta</span>' if a.get('beta') else ''}</h1>
     <p>{e(a['tagline'])}</p>
     <a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a>
   </div>
 </div></div>
+{beta_box(a)}
+<section class="gallery"><div class="wrap">
+  <h2>Así funciona</h2>
+  <div class="shots">{"".join(f'<figure><img src="../../{s["src"]}" alt="{e(s["caption"])}" width="540" height="1168" loading="lazy"><figcaption>{e(s["caption"])}</figcaption></figure>' for s in a.get("shots", []))}</div>
+</div></section>
 <section><div class="wrap two">
   <div>
     <h2>Qué es</h2>
@@ -197,6 +211,7 @@ def build_app(a):
                                  "Hogar": "LifestyleApplication", "Movilidad": "TravelApplication"}.get(a["category"], "WebApplication"),
          "operatingSystem": "Web, Android, iOS, Windows, macOS", "inLanguage": "es",
          "image": f"{DOMINIO}/img/{a['slug']}.png",
+         "screenshot": [f"{DOMINIO}/{s['src']}" for s in a.get("shots", [])],
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
          "publisher": {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/"}},
         {"@type": "BreadcrumbList", "itemListElement": [

@@ -119,3 +119,17 @@ footer .brand{color:#fff;font-size:18px}
 .fmsg{margin:0;min-height:1.4em}.fmsg.err{color:#B42318;font-weight:600}
 .ok{background:#E8F5EE;border:1px solid #B7E1C8;border-radius:var(--radius);padding:24px}
 .ok h2{margin-top:0}
+
+/* Beta abierta */
+.tag.beta{background:#E7F6EC;color:#17603A;margin-left:4px}
+.tag.big{font-size:14px;vertical-align:middle;margin-left:10px;letter-spacing:0}
+.betabox{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#E7F6EC;border:1px solid #B7E1C8;border-radius:var(--radius);padding:18px 22px;margin-top:32px;color:#1E4D33}
+.betabox .btn{flex:none}
+
+/* Galería de capturas */
+.gallery{padding-bottom:0}
+.shots{display:flex;gap:28px;overflow-x:auto;padding:8px 4px 20px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:0 0 260px;scroll-snap-align:start}
+.shots img{width:260px;height:auto;border-radius:30px;border:8px solid #11161F;box-shadow:0 18px 40px rgba(11,26,51,.18);background:#11161F}
+.shots figcaption{margin-top:14px;color:var(--muted);font-size:15px;line-height:1.5}
+@media (max-width:640px){.shots figure{flex-basis:230px}.shots img{width:230px}}
