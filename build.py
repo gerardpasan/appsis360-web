@@ -58,7 +58,9 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 <meta name="twitter:card" content="summary_large_image">
 {'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' if ld else ''}
 <meta name="theme-color" content="#07080A">
-<link rel="icon" href="{up}img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon-v2.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="{up}styles.css">
 </head>
 <body>
