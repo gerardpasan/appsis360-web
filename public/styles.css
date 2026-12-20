@@ -167,3 +167,4 @@ footer .brand{color:var(--ink);font-size:18px}
 .tip::before{content:"Consejo · ";font-family:var(--mono);font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
 .doc a.btn-gold,.doc a.btn-dark{color:var(--on-accent);text-decoration:none}
 .doc a.btn-ghost{color:var(--ink);text-decoration:none}
+.muted-note{font-family:var(--mono);font-size:12px;color:var(--muted);margin:-4px 0 14px}

@@ -55,7 +55,8 @@
         "caption": "Plan de minutos: mueve el minuto y mira quién está en el campo y cuánto lleva cada jugador."
       }
     ],
-    "beta": true
+    "beta": true,
+    "demo_note": "Los torneos, jugadores y partidos de las capturas son ficticios. Para probarla puedes usar datos inventados."
   },
   {
     "slug": "pitchplan360",
@@ -84,7 +85,8 @@
         "caption": "El horario tipo de la temporada: arrastra equipos entre franjas y la app reorganiza el resto."
       }
     ],
-    "beta": true
+    "beta": true,
+    "demo_note": "El club, los equipos y los horarios que trae cargados la app, y los de las capturas, son ficticios: una simulación para que puedas empezar a probarla. Cámbialos por los de tu club cuando quieras."
   },
   {
     "slug": "time360",

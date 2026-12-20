@@ -64,6 +64,7 @@ M["cupplan360"] = {
 "intro": "Cómo preparar un torneo, planificar los minutos de cada partido y seguirlo en directo para que todos los jugadores sumen minutos.",
 "sections": [
 ("empezar", "Primeros pasos", """
+<p class="tip">CupPlan360 está en <b>beta abierta</b>. Si solo quieres probarla, usa datos ficticios: jugadores, equipos y partidos inventados.</p>
 <ol class="howto">
 <li><b>Paso 1 · El torneo:</b> nombre, modalidad (Fútbol 8 o 11), número de partes y minutos de cada una.</li>
 <li><b>Paso 2 · La plantilla:</b> pega la lista de jugadores, uno por línea, con dorsal y posición si quieres (<i>1 Hugo Martín POR</i>). También puedes importarla de StatBench360.</li>
@@ -120,6 +121,7 @@ M["pitchplan360"] = {
 </ul>
 <p>Al mover un equipo, eliges si el cambio es <b>solo esta semana</b> o <b>a partir de ahora</b>.</p>"""),
 ("configurar", "Configurar el club", """
+<p class="tip">La primera vez, la app trae cargado un <b>club de ejemplo ficticio</b> (equipos, campos y horarios inventados) para que puedas probarla. Un aviso amarillo lo recuerda mientras esos datos estén cargados. Sustitúyelos por los de tu club con estos pasos, o importa tus datos desde Campos y franjas.</p>
 <ol class="howto">
 <li>En <b>Campos y franjas</b> define tus campos y las franjas horarias de cada día. Cada campo tiene espacios (por ejemplo, un campo de F11 se divide en 4 espacios de F8; un equipo de F11 ocupa 2).</li>
 <li>En <b>Equipos</b> añade los equipos del club, cuántos entrenos hacen por semana y en qué horario pueden entrenar.</li>

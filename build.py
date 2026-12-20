@@ -153,7 +153,7 @@ def beta_box(a):
     if not a.get("beta"):
         return ""
     return f"""<div class="wrap"><div class="betabox">
-  <div><b>🌱 Beta abierta.</b> {e(a['name'])} ya se puede usar, pero está en sus primeras pruebas: es una semilla que crece con lo que nos cuentan quienes la usan. Puede que encuentres fallos o cosas por pulir.</div>
+  <div><b>🌱 Beta abierta.</b> {e(a['name'])} ya se puede usar, pero está en sus primeras pruebas: es una semilla que crece con lo que nos cuentan quienes la usan. Puede que encuentres fallos o cosas por pulir.<br><b>🧪 Datos ficticios.</b> {e(a.get('demo_note', 'Los datos de las capturas son una simulación para que puedas empezar a probarla.'))}</div>
   <a class="btn btn-dark" href="/ideas?app={a['slug']}">Ayúdanos a probarla</a>
 </div></div>"""
 
@@ -175,6 +175,7 @@ def build_app(a):
 {beta_box(a)}
 <section class="gallery"><div class="wrap">
   <h2>Así funciona</h2>
+  <p class="muted-note">Capturas con datos ficticios, creados para mostrar la app.</p>
   <div class="shots">{"".join(f'<figure><img src="../../{s["src"]}" alt="{e(s["caption"])}" width="540" height="1168" loading="lazy"><figcaption>{e(s["caption"])}</figcaption></figure>' for s in a.get("shots", []))}</div>
 </div></section>
 <section><div class="wrap two">
