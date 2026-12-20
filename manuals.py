@@ -121,12 +121,79 @@ M["pitchplan360"] = {
 </ul>
 <p>Al mover un equipo, eliges si el cambio es <b>solo esta semana</b> o <b>a partir de ahora</b>.</p>"""),
 ("configurar", "Configurar el club", """
-<p class="tip">La primera vez, la app trae cargado un <b>club de ejemplo ficticio</b> (equipos, campos y horarios inventados) para que puedas probarla. Un aviso amarillo lo recuerda mientras esos datos estén cargados. Sustitúyelos por los de tu club con estos pasos, o importa tus datos desde Campos y franjas.</p>
+<p class="tip">La primera vez, la app trae cargado un <b>club de ejemplo ficticio</b> (equipos, campos y horarios inventados) para que puedas probarla. Un aviso amarillo lo recuerda mientras esos datos estén cargados. Sustitúyelos por los de tu club con estos pasos, o cárgalos todos de una vez con la <a href="#plantilla">plantilla Excel de equipos y campos</a>.</p>
 <ol class="howto">
 <li>En <b>Campos y franjas</b> define tus campos y las franjas horarias de cada día. Cada campo tiene espacios (por ejemplo, un campo de F11 se divide en 4 espacios de F8; un equipo de F11 ocupa 2).</li>
 <li>En <b>Equipos</b> añade los equipos del club, cuántos entrenos hacen por semana y en qué horario pueden entrenar.</li>
 <li>Vuelve a <b>Horario → Horario tipo de la temporada</b> y usa <b>Optimizar</b> o <b>Completar pendientes</b> para que la app proponga una colocación. Después ajusta a mano lo que quieras.</li>
 </ol>"""),
+("plantilla", "Cargar equipos y campos desde Excel", """
+<p>Si no quieres escribir a mano todos los equipos y franjas, usa la plantilla Excel:</p>
+<ol class="howto">
+<li>En el menú <b>☰ Más</b>, toca <b>Descargar plantilla de equipos y campos</b>. También está en el apartado «Cómo rellenar esta tabla» de Equipos y de Campos y franjas. La plantilla ya trae los datos que tienes en la app.</li>
+<li>Rellénala o corrígela en Excel, Google Sheets o LibreOffice. No cambies los títulos de las columnas ni el nombre de las hojas.</li>
+<li>Vuelve a la app y toca <b>☰ Más → Cargar equipos y campos desde Excel</b>.</li>
+<li>La app te enseña un resumen: cuántos equipos son nuevos, cuántos se actualizan y cómo quedan los campos. Si hay errores, te dice la hoja, la fila y qué corregir, y no cambia nada hasta que el archivo esté bien.</li>
+<li>Toca <b>Aplicar</b>. Los entrenos que ya tenías en el horario se mantienen. Si no te convence, usa <b>Deshacer</b>.</li>
+</ol>
+<p class="tip">Los equipos se reconocen por su nombre: si un equipo del Excel ya existe en la app se actualiza, y si no, se crea. Los equipos que no estén en el Excel solo se borran si lo marcas expresamente al cargar.</p>
+<h3>Hoja Campos</h3>
+<p>Una fila por campo. Los campos se reconocen por su orden: la primera fila es el primer campo de la app. Puedes cambiar los campos o añadir otros nuevos, pero no quitarlos desde el Excel.</p>
+<table class="ref ref-ej"><thead><tr><th>Columna</th><th>Qué poner</th><th>Ejemplo</th></tr></thead><tbody>
+<tr><td>Campo</td><td>Nombre del campo.</td><td>Campo césped</td></tr>
+<tr><td>Capacidad (espacios F8)</td><td>Cuántos equipos de F8 caben a la vez, de 1 a 8. Un equipo de F11 ocupa 2.</td><td>4</td></tr>
+<tr><td>Franja 1 … Franja 5</td><td>Inicio y fin de cada franja. Cada campo tiene siempre 5 franjas.</td><td>16:00–17:20</td></tr>
+<tr><td>No disponible</td><td>Días y franjas en que no se puede usar el campo: letra del día y número de franja.</td><td>L5 X5</td></tr>
+</tbody></table>
+<h3>Hoja Equipos</h3>
+<p>Una fila por equipo. Solo son obligatorias Equipo, Categoría y Entrenos/semana; lo que dejes vacío toma el valor habitual.</p>
+<table class="ref ref-def"><thead><tr><th>Columna</th><th>Qué poner</th><th>Si se deja vacío</th></tr></thead><tbody>
+<tr><td>Equipo</td><td>Nombre del equipo. No se puede repetir.</td><td>Obligatorio</td></tr>
+<tr><td>Categoría</td><td>Escoleta, Prebenjamín, Benjamín, Alevín, Infantil, Cadete o Juvenil. Da igual con o sin acentos.</td><td>Obligatorio</td></tr>
+<tr><td>Formato</td><td>F8 o F11.</td><td>F11 en Infantil, Cadete y Juvenil; F8 en el resto</td></tr>
+<tr><td>Espacios</td><td>Cuánto campo ocupa, en espacios de F8: 1, 2 o 0,5 si comparte espacio con otro equipo.</td><td>1 en F8, 2 en F11</td></tr>
+<tr><td>Entrenos/semana</td><td>Entrenos fijos por semana, de 0 a 5.</td><td>Obligatorio</td></tr>
+<tr><td>2+1</td><td>Sí si, además, entrena un viernes cada dos semanas (semanas A y B alternas).</td><td>No</td></tr>
+<tr><td>Femenino</td><td>Sí para mostrarlo con el color de los equipos femeninos.</td><td>No</td></tr>
+<tr><td>Vestuarios</td><td>1, 2 o S/V (sin vestuario).</td><td>1</td></tr>
+<tr><td>Vestuario fijo</td><td>Sí si la app no debe cambiarle el vestuario por su cuenta.</td><td>No</td></tr>
+<tr><td>Entrenador</td><td>Los equipos con el mismo entrenador nunca coinciden el mismo día y franja.</td><td>Sin entrenador</td></tr>
+<tr><td>Días</td><td>Días en que puede entrenar: L M X J V.</td><td>Todos</td></tr>
+<tr><td>Franjas</td><td>Franjas en que puede entrenar, por número: 1 2 3 o 1-3.</td><td>Todas</td></tr>
+</tbody></table>
+<h3>Hoja Club</h3>
+<p><b>Número de vestuarios</b> del club, de 1 a 20. Un vestuario acoge a un equipo de F11 o a dos de F8 a la vez.</p>
+"""),
+("referencia", "Qué significa cada campo", """
+<p>En la app, toca la <b>i</b> junto a cada columna para ver su explicación sin salir de la pantalla, o abre «Cómo rellenar esta tabla».</p>
+<h3>Equipos</h3>
+<ul>
+<li><b>Formato y Espacios:</b> el espacio se mide en espacios de F8. Un F8 ocupa 1 y un F11 ocupa 2. Pon ½ si dos equipos comparten un espacio.</li>
+<li><b>Entrenos/sem:</b> entrenos fijos que la app intentará colocar cada semana.</li>
+<li><b>2+1:</b> además de sus entrenos fijos, entrena un viernes cada dos semanas (semanas A y B).</li>
+<li><b>Vestuarios y Vestuario fijo:</b> cuántos vestuarios necesita y si la app puede cambiárselo o no.</li>
+<li><b>Entrenador:</b> evita que dos equipos con el mismo entrenador coincidan a la misma hora.</li>
+<li><b>Días y Franjas:</b> cuándo puede entrenar el equipo; en verde, lo que el optimizador puede usar. Las franjas van por orden (1.ª a 5.ª); mantén el dedo o el ratón sobre cada botón para ver las horas de cada campo.</li>
+<li><b>Asignados:</b> entrenos colocados frente a los que necesita.</li>
+</ul>
+<h3>Campos y franjas</h3>
+<ul>
+<li><b>Capacidad:</b> cuántos equipos de F8 caben a la vez.</li>
+<li><b>Franjas horarias:</b> inicio y fin de cada una de las 5 franjas.</li>
+<li><b>Celdas no disponibles:</b> días y franjas en que el campo no se puede usar.</li>
+<li><b>Número de vestuarios:</b> total del club. Un vestuario acoge a un F11 o a dos F8 a la vez.</li>
+</ul>
+"""),
+("horario-excel", "Cargar un horario desde Excel", """
+<p>Si ya tienes el horario del club en una hoja de cálculo, cárgalo con <b>☰ Más → Cargar horario desde Excel</b> (.xlsx, .xls, .ods o .csv). La app reconoce este formato:</p>
+<ul>
+<li>Una fila con los días <b>LUNES, MARTES, MIÉRCOLES, JUEVES, VIERNES</b> como cabecera.</li>
+<li>A la izquierda, la hora de inicio de cada franja (por ejemplo, 16:00). Debe parecerse a las franjas del campo, con hasta 20 minutos de diferencia.</li>
+<li>Una fila que empiece por <b>CAMPO</b> antes del horario de cada campo. Si contiene PEQUEÑO, PETIT o F8, se asigna al campo pequeño.</li>
+<li>En cada celda, el nombre del equipo, y si quieres el vestuario detrás: <i>Alevín A 3</i>, <i>Cadete B 1-2</i> o <i>Benjamín C S/V</i>. Se admiten abreviaturas como ALV, BENJ, INF, CAD, JUV o FEM.</li>
+</ul>
+<p>Antes de aplicar, la app te pide emparejar los nombres que no reconoce con tus equipos y elegir si el horario sustituye al horario tipo o solo afecta a una semana. Para que reconozca los nombres, carga antes tus equipos con la <a href="#plantilla">plantilla de equipos y campos</a>.</p>
+"""),
 ("horario-tipo", "Editar el horario tipo", """
 <ul>
 <li><b>Arrastra un equipo</b> a otra celda o tócalo para editarlo.</li>

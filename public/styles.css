@@ -168,3 +168,19 @@ footer .brand{color:var(--ink);font-size:18px}
 .doc a.btn-gold,.doc a.btn-dark{color:var(--on-accent);text-decoration:none}
 .doc a.btn-ghost{color:var(--ink);text-decoration:none}
 .muted-note{font-family:var(--mono);font-size:12px;color:var(--muted);margin:-4px 0 14px}
+
+/* tablas de referencia en manuales */
+.doc table.ref{width:100%;border-collapse:collapse;margin:12px 0 22px;font-size:.93rem;display:block;overflow-x:auto}
+.doc table.ref th,.doc table.ref td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+.doc table.ref th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+.doc table.ref td:first-child{font-weight:600;white-space:nowrap}
+.doc h3{margin:22px 0 6px}
+@media (max-width:640px){
+ .doc table.ref thead{display:none}
+ .doc table.ref,.doc table.ref tbody,.doc table.ref tr,.doc table.ref td{display:block}
+ .doc table.ref tr{padding:10px 0;border-bottom:1px solid var(--line)}
+ .doc table.ref td{border:0;padding:2px 0;white-space:normal}
+ .doc table.ref td:nth-child(3){color:var(--muted);font-size:.88rem}
+ .doc table.ref.ref-ej td:nth-child(3)::before{content:"Ejemplo: "}
+ .doc table.ref.ref-def td:nth-child(3)::before{content:"Si se deja vacío: "}
+}
