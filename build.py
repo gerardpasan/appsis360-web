@@ -309,7 +309,7 @@ def build_privacidad():
 <h2>Las apps</h2>
 <p>Las apps de Appsis360 están diseñadas para guardar la mínima información posible. Así trata los datos cada una:</p>
 <ul>{per_app}</ul>
-<p>Cuando una app usa Supabase, los datos se alojan en servidores de la Unión Europea. Solo se usan para que la función que has activado funcione; no se venden ni se ceden a terceros ni se usan para publicidad.</p>
+<p>Cuando una app usa Supabase, los datos se alojan en servidores de la Unión Europea o del Reino Unido (los de ShopList360, NextStop360, Time360 y el contador de uso, en Londres). Solo se usan para que la función que has activado funcione; no se venden ni se ceden a terceros ni se usan para publicidad.</p>
 <h2>Base legal y conservación</h2>
 <p>Tratamos los datos porque los necesitas para usar la función que activas (ejecución del servicio) y los conservamos mientras la uses. Los datos guardados solo en tu dispositivo puedes borrarlos tú en cualquier momento desde la app o borrando los datos del navegador.</p>
 <h2>Tus derechos</h2>
