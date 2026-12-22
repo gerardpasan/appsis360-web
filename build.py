@@ -62,6 +62,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 <link rel="icon" href="/favicon-v2.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="{up}styles.css">
+<script src="/js/uso360.js" data-app="appsis360-web" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -300,7 +301,9 @@ def build_privacidad():
 <h2>Responsable</h2>
 <p>{TITULAR['nombre']}{(', NIF ' + TITULAR['nif']) if TITULAR['nif'] else ''}{(', con domicilio en ' + TITULAR['domicilio']) if TITULAR['domicilio'] else ''}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Esta web</h2>
-<p>appsis360.com no usa cookies, analítica ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
+<p>appsis360.com no usa cookies ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
+<h2 id="contador">Contador de uso</h2>
+<p>Esta web y las apps cuentan cuántas visitas, instalaciones y aperturas hay. Solo se guardan totales por app y día en Supabase, sin tu dirección IP, tu identidad ni nada de lo que haces en la app. Para no contarte dos veces, se guarda una marca en tu navegador, que no te identifica. Como en cualquier conexión a internet, Supabase puede registrar datos técnicos, como la dirección IP, en sus registros de servidor; no los usamos para medir el uso. Si no quieres que se te cuente, abre la web o la app añadiendo <code>?nocontar=1</code> al final de la dirección.</p>
 <h2>Formulario de ideas</h2>
 <p>Si usas el formulario de <a href="/ideas">propuestas</a>, recibimos lo que escribes y, si los indicas, tu nombre y tu email. Se envía por correo electrónico al titular a través de Cloudflare y se usa solo para valorar la propuesta y, si hace falta, pedirte una aclaración. Se conserva el tiempo necesario para ello. No se usa para enviarte publicidad.</p>
 <h2>Las apps</h2>
