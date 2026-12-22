@@ -61,7 +61,7 @@ M["statbench360"] = {
 }
 
 M["cupplan360"] = {
-"intro": "Cómo preparar un torneo, planificar los minutos de cada partido y seguirlo en directo para que todos los jugadores sumen minutos.",
+"intro": "Cómo organizar un torneo con CupPlan360: montar grupos y calendario, seguir cada partido en directo, ayudar a los entrenadores a repartir los minutos y dar a las familias resultados y clasificación al momento.",
 "sections": [
 ("empezar", "Primeros pasos", """
 <p class="tip">CupPlan360 está en <b>beta abierta</b>. Si solo quieres probarla, usa datos ficticios: jugadores, equipos y partidos inventados.</p>

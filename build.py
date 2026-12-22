@@ -152,8 +152,9 @@ def build_index():
 def beta_box(a):
     if not a.get("beta"):
         return ""
+    dev = f"<br><b>🛠️ En desarrollo.</b> {e(a['dev_note'])}" if a.get("dev_note") else ""
     return f"""<div class="wrap"><div class="betabox">
-  <div><b>🌱 Beta abierta.</b> {e(a['name'])} ya se puede usar, pero está en sus primeras pruebas: es una semilla que crece con lo que nos cuentan quienes la usan. Puede que encuentres fallos o cosas por pulir.<br><b>🧪 Datos ficticios.</b> {e(a.get('demo_note', 'Los datos de las capturas son una simulación para que puedas empezar a probarla.'))}</div>
+  <div><b>🌱 Beta abierta.</b> {e(a['name'])} ya se puede usar, pero está en sus primeras pruebas: es una semilla que crece con lo que nos cuentan quienes la usan. Puede que encuentres fallos o cosas por pulir.<br><b>🧪 Datos ficticios.</b> {e(a.get('demo_note', 'Los datos de las capturas son una simulación para que puedas empezar a probarla.'))}{dev}</div>
   <a class="btn btn-dark" href="/ideas?app={a['slug']}">Ayúdanos a probarla</a>
 </div></div>"""
 

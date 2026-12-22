@@ -34,17 +34,19 @@
     "category": "Fútbol",
     "color": "#0B1A33",
     "url": "https://cupplan360.appsis360.com/",
-    "tagline": "Planifica cada partido del torneo y reparte bien los minutos.",
-    "description": "Pensada para torneos de partidos cortos y varios encuentros el mismo día. El cuerpo técnico prepara los planes de juego, sigue el partido en directo y controla que todos los jugadores sumen minutos.",
+    "tagline": "La app para organizar un torneo de fútbol base: partidos, equipos y resultados en directo para todos.",
+    "description": "Pensada para organizadores de torneos de partidos cortos y varios encuentros el mismo día. Montas grupos y calendario en minutos, das seguimiento a cada partido y la clasificación se actualiza sola. Los entrenadores gestionan su equipo y sus cambios desde el móvil, y las familias siguen resultados y clasificación en directo con un simple enlace. Está en desarrollo: el modo organizador completo llegará en próximas versiones.",
     "features": [
-      "Asistente inicial: modalidad, plantilla, grupos y calendario",
+      "Organizador: grupos, equipos y calendario en un asistente, o pegando el texto del calendario",
+      "Seguimiento de cada partido: marcador en directo, acta al terminar y clasificación automática",
+      "Entrenadores: plantilla, convocatoria y plan de cambios para que todos sumen minutos",
+      "Cuerpo técnico conectado: se invita por enlace y todo se sincroniza entre móviles",
+      "Familias: enlace de solo lectura con resultados en juego y clasificación, sin datos de los jugadores",
       "Duración configurable por torneo, fase y partido",
-      "Planes de minutos que se reajustan solos",
-      "Seguimiento en directo con la misma lógica que StatBench360",
-      "Enlace opcional para que las familias sigan el torneo"
+      "Próximamente: modo organizador para gestionar todos los equipos del torneo desde un solo sitio"
     ],
-    "seo_title": "App para planificar torneos de fútbol base y repartir minutos",
-    "keywords": "torneo fútbol base, reparto de minutos, planificador de partidos",
+    "seo_title": "App para organizar torneos de fútbol base: partidos, cambios y resultados en directo",
+    "keywords": "organizar torneo fútbol base, app torneos fútbol, resultados en directo torneo, clasificación torneo, cambios y minutos",
     "shots": [
       {
         "src": "img/capturas/cupplan360-1.webp",
@@ -52,11 +54,12 @@
       },
       {
         "src": "img/capturas/cupplan360-2.webp",
-        "caption": "Plan de minutos: mueve el minuto y mira quién está en el campo y cuánto lleva cada jugador."
+        "caption": "Para los entrenadores: plan de cambios con quién está en el campo y cuántos minutos lleva cada jugador."
       }
     ],
     "beta": true,
-    "demo_note": "Los torneos, jugadores y partidos de las capturas son ficticios. Para probarla puedes usar datos inventados."
+    "demo_note": "Los torneos, jugadores y partidos de las capturas son ficticios. Para probarla puedes usar datos inventados.",
+    "dev_note": "CupPlan360 sigue en desarrollo. Hoy cada móvil gestiona un equipo: el organizador puede montar el calendario, seguir los resultados y publicarlos para las familias. El modo organizador completo, para gestionar todos los equipos del torneo desde un solo sitio, llegará en próximas versiones en las que ya estamos trabajando."
   },
   {
     "slug": "pitchplan360",
