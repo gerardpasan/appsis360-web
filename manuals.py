@@ -360,7 +360,8 @@ M["secretgift360"] = {
 <li>En <b>Gente</b> apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
 <li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas.</li>
 <li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
-</ol>"""),
+</ol>
+<p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie de la app. Al terminar puedes <b>probar con un ejemplo</b>: haces el sorteo completo y ves lo que recibirían los demás, sin enviar nada a nadie.</p>"""),
 ("gente", "Añadir participantes", """
 <ul>
 <li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
@@ -376,11 +377,26 @@ M["secretgift360"] = {
 <li>La app escribe los mensajes, pero el botón de enviar lo pulsas tú en WhatsApp.</li>
 </ul>
 <p class="tip">En un grupo todos ven los móviles de los demás, así que alguien podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
+("participantes", "Qué ve quien participa", """
+<ul>
+<li>Recibe un WhatsApp con los detalles y un enlace. No instala nada ni se registra.</li>
+<li>Con el mensaje de grupo, elige su nombre y pone las 4 últimas cifras de su móvil. Con el mensaje individual, entra directamente.</li>
+<li>Puede volver a mirarlo cuando quiera desde el mismo mensaje.</li>
+</ul>"""),
 ("cambios", "Cambios después del sorteo", """
 <ul>
 <li>La lista queda cerrada al sortear. Para cambiarla, pulsa <b>Anular el sorteo</b> y repítelo.</li>
 <li>Los enlaces que ya enviaste seguirán mostrando el resultado antiguo: avisa a todos y manda los nuevos.</li>
 <li>Los datos están solo en tu dispositivo. Si borras los datos del navegador, se pierden.</li>
 </ul>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>«Esas cifras no coinciden»:</b> el móvil que apuntaste no es el que usa esa persona. Mándale su mensaje desde «Mejor uno a uno», que no pide cifras.</li>
+<li><b>«En este móvil ya se ha abierto el papelito de…»:</b> cada móvil recuerda el primero que abrió. Si dos personas comparten móvil, manda a la segunda su mensaje individual.</li>
+<li><b>No aparece «Elegir de mi agenda»:</b> solo funciona en Android con Chrome. En los demás, pega la lista.</li>
+<li><b>No sale ninguna combinación:</b> hay demasiadas parejas prohibidas para tan poca gente. Quita alguna.</li>
+</ul>"""),
+("versiones", "Actualizaciones", """
+<p>La app se actualiza sola: no hay que descargar nada. Si sale «Hay una versión nueva», pulsa <b>Actualizar</b>. Tu grupo y los enlaces ya enviados siguen funcionando. La versión que usas aparece al pie.</p>"""),
 ],
 }
