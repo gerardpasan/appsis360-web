@@ -413,12 +413,26 @@ M["secretgift360"] = {
 <li><b>Alguien ha cogido el nombre de otro:</b> toca ese nombre en tu pantalla para liberarlo.</li>
 </ul>
 <p class="tip">Ábrela y ciérrala desde el mismo móvil con el que hiciste el sorteo: es el que sabe a quién regalaba cada uno. Todo se borra del servidor a los 30 días.</p>"""),
+("robar", "Robar el regalo", """
+<p>Otra forma de jugar: todos traen un regalo sin saber para quién será, y la app sortea en qué orden elige cada uno.</p>
+<ol class="howto">
+<li>Pulsa <b>+ Nuevo sorteo</b> y, arriba, elige <b>Robar el regalo</b>. Apunta los nombres; el móvil es opcional.</li>
+<li>En <b>Invitar</b>, pulsa <b>OK, abrir la sala</b> y manda el enlace al grupo o enseña el QR. Cada uno lo abre y toca su nombre.</li>
+<li>Cuando estéis todos juntos, entra en <b>Turnos</b> y pulsa <b>Sortear los turnos</b>. A cada uno le sale el suyo en su móvil a la vez, con la lista completa. Tú ves los turnos de todos, con una marca en quien no ha entrado, para decírselo de viva voz.</li>
+</ol>
+<ul>
+<li>A partir de ahí jugáis vosotros: en su turno, cada uno coge un regalo del montón o le quita el suyo a otro. La app no lleva la cuenta de los robos.</li>
+<li><b>Para que el turno salga solo</b>, hay que tener abierta la página del enlace. Si alguien la cerró, lo verá al volver a entrar. También puedes pulsar <b>Enviar los turnos al grupo</b>.</li>
+<li><b>Alguien no ha venido:</b> toca su nombre antes de sortear y márcalo.</li>
+<li><b>Repetir el sorteo:</b> borra los turnos y vuelve a la sala, sin que nadie tenga que entrar otra vez.</li>
+</ul>"""),
 ("historial", "Mis sorteos", """
 <ul>
 <li>La pantalla de inicio reúne todos tus sorteos: los que <b>organizas</b> y en los que <b>participas</b>. Toca uno para entrar. Para volver, pulsa <b>‹ Mis sorteos</b>, arriba.</li>
 <li><b>+ Nuevo sorteo:</b> empieza otro sin perder los que tengas abiertos. Puedes llevar varios a la vez.</li>
 <li><b>Los que organizas</b> muestran en qué punto están: preparando, mensajes por enviar, votación abierta o terminado.</li>
 <li><b>En los que participas</b> aparecen solos al abrir su enlace por primera vez. Si dos se llaman igual, pulsa <b>Cambiar nombre</b>: solo lo ves tú.</li>
+<li><b>Compartir la app:</b> el botón de compartir, arriba, manda un mensaje por WhatsApp para que otra gente organice el suyo. No incluye nada de tus sorteos.</li>
 <li><b>Copiar:</b> crea uno nuevo con la misma gente, los detalles y las parejas prohibidas. No se repiten las parejas de la vez anterior; puedes desactivarlo en Gente.</li>
 <li><b>Colores:</b> toca la paleta, arriba, en cualquier pantalla. En tus sorteos cambian también los enlaces que envíes después; en los demás, solo tu dispositivo.</li>
 <li>Una semana después de la fecha, o al acabar la votación, los que organizas pasan a <b>Terminados</b>.</li>
