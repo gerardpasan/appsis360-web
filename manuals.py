@@ -324,8 +324,27 @@ M["nextstop360"] = {
 <ol class="howto">
 <li>Abre la app y repasa el recorrido de bienvenida (puedes saltarlo).</li>
 <li>Cuando te lo pida, acepta dos permisos: <b>la ubicación</b>, para saber dónde estás, y <b>las notificaciones</b>, para los avisos.</li>
-<li><b>Instálala</b> en el móvil (botón «Cómo instalarla») para abrirla como una app más.</li>
+<li><b>Instálala</b> en el móvil (botón «Cómo instalarla»; mira «Instalar la app») para abrirla como una app más.</li>
 </ol>"""),
+("instalar", "Instalar la app", """
+<p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps. Instalada, se abre como una app más, funciona sin conexión y te llegan los avisos.</p>
+<p><b>Android</b></p>
+<ol class="howto">
+<li>Abre <a href="https://nextstop360.appsis360.com/">nextstop360.appsis360.com</a> en <b>Chrome</b>.</li>
+<li>Pulsa <b>Cómo instalarla</b> → <b>Instalar ahora</b>. Si no sale, toca el menú <b>⋮</b> y elige <b>Instalar app</b>.</li>
+<li>Elige <b>Instalar app</b> y no «Añadir a pantalla de inicio»: así los enlaces de los viajes que te compartan pueden abrirse directamente en la app.</li>
+</ol>
+<p><b>iPhone</b></p>
+<ol class="howto">
+<li>Abre la dirección en <b>Safari</b>.</li>
+<li>Toca <b>Compartir</b> y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.</li>
+<li>Usa siempre la app desde el icono: en iPhone los avisos solo llegan a la app instalada (iOS 16.4 o posterior).</li>
+</ol>
+<p><b>Ordenador</b></p>
+<ol class="howto">
+<li>En <b>Chrome</b> o <b>Edge</b>, pulsa el icono de instalar de la barra de direcciones.</li>
+</ol>
+<p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla. Si la instalaste antes del 19 de diciembre de 2026 desde gerardpasan.github.io, desinstálala y vuelve a instalarla desde nextstop360.appsis360.com: para el móvil son dos apps distintas.</p>"""),
 ("ir", "Ir a un sitio", """
 <ol class="howto">
 <li>En «¿A dónde vas?», escribe un <b>lugar, parada o estación</b>, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…).</li>
@@ -344,6 +363,15 @@ M["nextstop360"] = {
 <li>Para no ver las opciones en bici, apaga el interruptor <b>Incluir BiciPalma en las rutas</b>, arriba de las opciones. Por ejemplo, en el móvil de un niño. La app lo recuerda.</li>
 </ul>
 <p class="tip">Necesitas estar dado de alta en BiciPalma: la bici se desbloquea con su app, no con NextStop360. El tiempo en bici es una estimación: cuenta más rápido el tramo por carril bici, pero no sigue cada calle ni tiene en cuenta las cuestas.</p>"""),
+("tad", "Bus a demanda (TAD) de la EMT", """
+<p>Algunas zonas de Palma sin autobús regular tienen <b>bus a demanda</b> de la EMT: TaD1, TaD2, TaD7, TaD8, TaD28, TaD29 y TaD31B.</p>
+<ul>
+<li>Escribe la zona en «¿A dónde vas?» (por ejemplo, Son Gual, Puntiró, Torre de n'Hug o Son Llinàs), o abre <b>Bus a demanda de la EMT</b> en la pantalla de inicio para ver las siete líneas.</li>
+<li>Cada línea muestra si <b>hoy hay servicio</b> y hasta qué hora, el horario de la semana y un enlace a la web de la EMT para reservarlo.</li>
+<li>Funciona con <b>reserva previa</b>: no tiene horario de paso fijo.</li>
+<li>Toca <b>Ir hasta…</b> para planificar el trayecto hasta la parada donde la TAD enlaza con el resto de la red. Ese tramo sí lleva aviso de parada.</li>
+</ul>
+<p class="tip">La EMT no publica las paradas de las TAD, así que en el tramo en bus a demanda no hay aviso de parada. La app no sabe qué días son festivo: en las líneas que no funcionan esos días lo verás indicado.</p>"""),
 ("ya-voy", "Ya voy en el bus, metro o tren", """
 <p>Si ya estás dentro, toca <b>Ya voy en el bus, metro o tren</b>, elige tu línea y tu parada y la app solo te avisa al llegar. En el metro, sin GPS, sigue tu viaje con el horario.</p>"""),
 ("compartir", "Que sepan que llegas bien", """
@@ -353,9 +381,17 @@ M["nextstop360"] = {
 <li>Podéis escribiros durante el viaje.</li>
 <li>Si te comparten un viaje a ti, ábrelo con «¿Te han compartido un viaje? Ábrelo aquí».</li>
 </ul>"""),
+("pantalla", "Con la pantalla apagada", """
+<p>Una app web no puede seguir usando el GPS ni hacer sonar una alarma fuerte con el móvil bloqueado. Por eso, al activar un aviso:</p>
+<ul>
+<li>La app deja programadas en el servidor dos notificaciones según el horario: <b>«Prepárate para bajar»</b> una parada antes y <b>«¡Bájate ya!»</b> al llegar. Llegan aunque el móvil esté bloqueado, siempre que hayas aceptado las notificaciones.</li>
+<li>Suenan como una notificación normal, no como la alarma de la app, y en silencio solo vibran. Como siguen el horario, si el bus va con retraso pueden adelantarse un poco.</li>
+<li>Quien sigue tu viaje ve que tu móvil no envía la posición y la app le enseña dónde deberías ir según el horario. Si 5 minutos después de la hora prevista no has llegado, le llega un aviso.</li>
+</ul>
+<p class="tip">Para que suene la alarma fuerte y tu familia vea tu posición exacta, deja la app abierta con la pantalla encendida durante el viaje.</p>"""),
 ("consejos", "Consejos", """
 <ul>
-<li>Funciona mejor con la <b>pantalla encendida</b>; si se apaga, te avisa igualmente con una notificación.</li>
+<li>Funciona mejor con la <b>pantalla encendida</b>; si se apaga, te avisa igualmente con una notificación (mira «Con la pantalla apagada»).</li>
 <li>Los datos de paradas y líneas se actualizan cada semana.</li>
 <li>Tu ubicación se usa en tu dispositivo para calcular la ruta y no se guarda. Solo si compartes un viaje se guarda temporalmente para quien lo sigue.</li>
 </ul>"""),
@@ -365,6 +401,13 @@ M["nextstop360"] = {
 <li><b>«Ahora no podemos ver las bicis libres»:</b> no se ha podido consultar cuántas bicis hay en este momento. Las opciones salen igual, pero comprueba las bicis en la app de BiciPalma antes de ir.</li>
 <li><b>El enlace de un viaje compartido se abre en el navegador:</b> en Android, ve a Ajustes → Aplicaciones → NextStop360 → Abrir de forma predeterminada y activa los enlaces compatibles. En iPhone, copia el enlace y, en la app, toca «¿Te han compartido un viaje? Ábrelo aquí» → «Pegar el enlace copiado».</li>
 <li><b>No llegan los avisos:</b> acepta las notificaciones cuando la app te lo pida y revisa que no estén desactivadas en los ajustes del móvil. En iPhone, solo llegan con la app instalada en la pantalla de inicio.</li>
+</ul>"""),
+("actualizaciones", "Actualizaciones", """
+<ul>
+<li>La app se actualiza sola cuando la abres con conexión. Al abrirla después de una actualización, te avisa de la versión nueva.</li>
+<li>La versión que tienes aparece al pie de cualquier pantalla. La lista de cambios está en el <a href="https://github.com/gerardpasan/NextStop360#historial-de-versiones">historial de versiones</a>.</li>
+<li>Las paradas, líneas y horarios de EMT Palma y TIB, los carriles bici y las estaciones de BiciPalma se actualizan cada semana.</li>
+<li>Al actualizarse no pierdes tus viajes recientes, tus contactos ni los viajes que sigues, y los enlaces que ya enviaste siguen funcionando.</li>
 </ul>"""),
 ],
 }
