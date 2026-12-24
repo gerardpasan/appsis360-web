@@ -372,16 +372,23 @@ M["secretgift360"] = {
 </ul>"""),
 ("enviar", "Enviar el resultado", """
 <ul>
-<li><b>Enviar a todos:</b> abre WhatsApp con un solo mensaje para el grupo o una lista de difusión. Cada uno entra en el enlace, elige su nombre, pone las 4 últimas cifras de su móvil y ve a quién regala.</li>
-<li><b>Uno a uno:</b> un mensaje privado para cada persona, con su propio enlace. Es más secreto.</li>
+<li><b>Uno a uno (recomendado):</b> la app abre el chat de cada persona con su mensaje. Al tocar el enlace, ve directamente a quién regala, sin poner nada. Cada enlace lleva solo el resultado de esa persona.</li>
+<li><b>Un solo mensaje para el grupo:</b> lo envías una vez. Como el enlace es el mismo para todos, cada uno toca su nombre y pone las 4 últimas cifras de su móvil.</li>
 <li>La app escribe los mensajes, pero el botón de enviar lo pulsas tú en WhatsApp.</li>
 </ul>
-<p class="tip">En un grupo todos ven los móviles de los demás, así que alguien podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
+<p class="tip">En un grupo todos ven los móviles de los demás, así que alguien con ganas podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
+("historial", "Historial y copias", """
+<ul>
+<li>Todos tus amigos invisibles se guardan solos en <b>Historial</b>, en tu dispositivo.</li>
+<li><b>Copiar:</b> crea uno nuevo con la misma gente, los detalles y las parejas prohibidas. Solo tienes que poner la fecha. No se repiten las parejas de la vez anterior; puedes desactivarlo en Gente.</li>
+<li><b>Abrir:</b> vuelve a uno anterior, por ejemplo para reenviar un mensaje.</li>
+</ul>"""),
 ("participantes", "Qué ve quien participa", """
 <ul>
 <li>Recibe un WhatsApp con los detalles y un enlace. No instala nada ni se registra.</li>
-<li>Con el mensaje de grupo, elige su nombre y pone las 4 últimas cifras de su móvil. Con el mensaje individual, entra directamente.</li>
+<li>Con el mensaje individual, ve directamente a quién regala. Con el de grupo, toca antes su nombre y pone las 4 últimas cifras de su móvil.</li>
 <li>Puede volver a mirarlo cuando quiera desde el mismo mensaje.</li>
+<li>Si le gusta, desde ahí mismo puede organizar el suyo con otro grupo, instalar la app o recomendarla.</li>
 </ul>"""),
 ("cambios", "Cambios después del sorteo", """
 <ul>
@@ -391,7 +398,7 @@ M["secretgift360"] = {
 </ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
-<li><b>«Esas cifras no coinciden»:</b> el móvil que apuntaste no es el que usa esa persona. Mándale su mensaje desde «Mejor uno a uno», que no pide cifras.</li>
+<li><b>«Esas cifras no coinciden»:</b> el móvil que apuntaste no es el que usa esa persona. Mándale su mensaje uno a uno, que no pide cifras.</li>
 <li><b>«En este móvil ya se ha abierto el papelito de…»:</b> cada móvil recuerda el primero que abrió. Si dos personas comparten móvil, manda a la segunda su mensaje individual.</li>
 <li><b>No aparece «Elegir de mi agenda»:</b> solo funciona en Android con Chrome. En los demás, pega la lista.</li>
 <li><b>No sale ninguna combinación:</b> hay demasiadas parejas prohibidas para tan poca gente. Quita alguna.</li>
