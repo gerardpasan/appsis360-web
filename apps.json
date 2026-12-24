@@ -155,17 +155,18 @@
     "category": "Movilidad",
     "color": "#2457D6",
     "url": "https://nextstop360.appsis360.com/",
-    "tagline": "Muévete por Mallorca en transporte público sin pasarte de parada.",
-    "description": "Te dice cómo llegar en metro, tren o autobús por Mallorca y te avisa con una alarma cuando llegas a tu parada. También puedes compartir tu viaje en directo con quien te espera.",
+    "tagline": "Muévete por Mallorca en transporte público y en bici sin pasarte de parada.",
+    "description": "Te dice cómo llegar en metro, tren, autobús o BiciPalma por Mallorca, combinándolos si así llegas antes, y te avisa con una alarma cuando llegas a tu parada. También puedes compartir tu viaje en directo con quien te espera.",
     "features": [
       "Rutas con EMT Palma y TIB (metro, tren y autobús)",
+      "BiciPalma sola o combinada con bus y metro, con bicis libres en directo",
       "Alarma al acercarte a tu parada",
       "Viaje en directo para compartir con quien te espera",
       "Datos de paradas y líneas actualizados cada semana",
       "Se instala en el móvil como una app"
     ],
-    "seo_title": "App de transporte público en Mallorca con alarma de parada",
-    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, alarma parada",
+    "seo_title": "App de transporte público y BiciPalma en Mallorca con alarma de parada",
+    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, BiciPalma, bici Palma, alarma parada",
     "shots": [
       {
         "src": "img/capturas/nextstop360-1.webp",

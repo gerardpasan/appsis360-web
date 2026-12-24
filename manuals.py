@@ -318,7 +318,7 @@ M["shoplist360"] = {
 }
 
 M["nextstop360"] = {
-"intro": "Cómo moverte en autobús, metro o tren por Mallorca sin pasarte de parada y cómo compartir tu viaje con quien te espera.",
+"intro": "Cómo moverte en autobús, metro, tren o BiciPalma por Mallorca sin pasarte de parada y cómo compartir tu viaje con quien te espera.",
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
@@ -330,9 +330,20 @@ M["nextstop360"] = {
 <ol class="howto">
 <li>En «¿A dónde vas?», escribe un <b>lugar, parada o estación</b>, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…).</li>
 <li>El punto de partida es <b>tu ubicación</b>; puedes cambiarlo.</li>
-<li>La app te recomienda la mejor opción en EMT Palma, TIB, metro o tren, con transbordos si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
+<li>La app te recomienda la mejor opción en EMT Palma, TIB, metro, tren o BiciPalma, con transbordos o un tramo en bici si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
 <li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
 </ol>"""),
+("bici", "Combinar con la bici (BiciPalma)", """
+<p>En Palma, la app también tiene en cuenta las estaciones de <b>BiciPalma</b>, y te propone la bici cuando así llegas antes.</p>
+<ul>
+<li><b>Bici + bus o metro:</b> vas en bici hasta una estación cerca de la parada y sigues en transporte, o al revés al final del trayecto. Solo te lo propone si ahorras al menos 3 minutos.</li>
+<li><b>Todo el trayecto en bici:</b> sale si tarda como mucho 5 minutos más que la mejor opción. Si es más rápido, lo verás marcado como <b>Más rápido en bici</b>.</li>
+<li>Solo te propone estaciones con <b>bicis libres</b> al salir y <b>anclajes libres</b> al llegar, según lo que hay en ese momento.</li>
+<li>Al tocar <b>todo en bici</b> verás los pasos y dos botones para abrir en Google Maps el camino andando a la estación y la ruta en bici. En ese trayecto no suena ninguna alarma, porque no hay paradas.</li>
+<li>Si la bici va antes o después del bus o del metro, el aviso de parada funciona como siempre.</li>
+<li>Para no ver las opciones en bici, apaga el interruptor <b>Incluir BiciPalma en las rutas</b>, arriba de las opciones. Por ejemplo, en el móvil de un niño. La app lo recuerda.</li>
+</ul>
+<p class="tip">Necesitas estar dado de alta en BiciPalma: la bici se desbloquea con su app, no con NextStop360. El tiempo en bici es una estimación: cuenta más rápido el tramo por carril bici, pero no sigue cada calle ni tiene en cuenta las cuestas.</p>"""),
 ("ya-voy", "Ya voy en el bus, metro o tren", """
 <p>Si ya estás dentro, toca <b>Ya voy en el bus, metro o tren</b>, elige tu línea y tu parada y la app solo te avisa al llegar. En el metro, sin GPS, sigue tu viaje con el horario.</p>"""),
 ("compartir", "Que sepan que llegas bien", """
@@ -347,6 +358,13 @@ M["nextstop360"] = {
 <li>Funciona mejor con la <b>pantalla encendida</b>; si se apaga, te avisa igualmente con una notificación.</li>
 <li>Los datos de paradas y líneas se actualizan cada semana.</li>
 <li>Tu ubicación se usa en tu dispositivo para calcular la ruta y no se guarda. Solo si compartes un viaje se guarda temporalmente para quien lo sigue.</li>
+</ul>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>No salen opciones en bici:</b> la bici solo se propone en Palma, si hay una estación de BiciPalma a unos minutos andando del origen y del destino, y si así llegas antes. Comprueba también que el interruptor <b>Incluir BiciPalma en las rutas</b> esté encendido.</li>
+<li><b>«Ahora no podemos ver las bicis libres»:</b> no se ha podido consultar cuántas bicis hay en este momento. Las opciones salen igual, pero comprueba las bicis en la app de BiciPalma antes de ir.</li>
+<li><b>El enlace de un viaje compartido se abre en el navegador:</b> en Android, ve a Ajustes → Aplicaciones → NextStop360 → Abrir de forma predeterminada y activa los enlaces compatibles. En iPhone, copia el enlace y, en la app, toca «¿Te han compartido un viaje? Ábrelo aquí» → «Pegar el enlace copiado».</li>
+<li><b>No llegan los avisos:</b> acepta las notificaciones cuando la app te lo pida y revisa que no estén desactivadas en los ajustes del móvil. En iPhone, solo llegan con la app instalada en la pantalla de inicio.</li>
 </ul>"""),
 ],
 }
