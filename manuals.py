@@ -395,6 +395,21 @@ M["secretgift360"] = {
 <li>La app escribe los mensajes, pero el botón de enviar lo pulsas tú en WhatsApp.</li>
 </ul>
 <p class="tip">En un grupo todos ven los móviles de los demás, así que alguien con ganas podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
+("votar", "Votar los regalos", """
+<ol class="howto">
+<li>Después del sorteo, en <b>Enviar</b>, pulsa <b>Preparar la votación</b> y <b>Abrir la votación</b>. Puedes hacerlo días antes de la entrega.</li>
+<li>Manda el enlace al grupo o enseña el QR. Nadie tiene que instalar nada.</li>
+<li>Cada uno toca su nombre y apunta en secreto <b>qué ha regalado</b>. Los demás solo ven que ya lo ha hecho.</li>
+<li>Cuando estéis todos, pulsa <b>Empezar</b>. Los regalos salen barajados y sin nombres, y cada cual pone nota del 1 al 10.</li>
+<li>Al cerrar, descubres el podio puesto a puesto. Ahí se ve quién hizo cada regalo y para quién.</li>
+</ol>
+<ul>
+<li><b>Tu propio regalo:</b> cuando salga, solo tu móvil te avisa. Puedes votar para disimular: no cuenta.</li>
+<li><b>Quien quede último organiza el próximo.</b> En su móvil sale un botón para copiar el grupo; solo le falta añadir los teléfonos.</li>
+<li><b>Alguien sin móvil:</b> déjale el tuyo desde «Alguien sin móvil» para que apunte su regalo.</li>
+<li><b>Alguien ha cogido el nombre de otro:</b> toca ese nombre en tu pantalla para liberarlo.</li>
+</ul>
+<p class="tip">Ábrela y ciérrala desde el mismo móvil con el que hiciste el sorteo: es el que sabe a quién regalaba cada uno. Todo se borra del servidor a los 30 días.</p>"""),
 ("historial", "Historial y copias", """
 <ul>
 <li>Todos tus amigos invisibles se guardan solos en <b>Historial</b>, en tu dispositivo.</li>

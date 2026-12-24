@@ -192,6 +192,7 @@
       "Parejas prohibidas: quién no puede tocarle a quién",
       "Uno a uno, y cada cual ve el suyo al momento, o un solo mensaje para el grupo",
       "Quien participa no instala nada ni crea cuenta",
+      "Votación de los regalos en directo: a ciegas, con podio y clasificación",
       "Historial para copiar el del año pasado sin repetir parejas"
     ],
     "seo_title": "Amigo invisible por WhatsApp: sorteo online gratis y sin registro",
@@ -207,7 +208,6 @@
       }
     ],
     "beta": true,
-    "demo_note": "Las personas y los móviles de las capturas son ficticios. Prueba antes con un sorteo de dos o tres amigos.",
-    "dev_note": "La votación de los regalos, con puntos y premios, llegará en una próxima versión."
+    "demo_note": "Las personas y los móviles de las capturas son ficticios. Prueba antes con un sorteo de dos o tres amigos."
   }
 ]
