@@ -177,5 +177,37 @@
       }
     ],
     "beta": false
+  },
+  {
+    "slug": "secretgift360",
+    "name": "SecretGift360",
+    "category": "Hogar",
+    "color": "#A81529",
+    "url": "https://appsis360.com/secretgift360/",
+    "tagline": "El amigo invisible, sorteado y enviado por WhatsApp en un minuto.",
+    "description": "Para quien siempre acaba organizando el amigo invisible. Apuntas a la gente con su móvil, pones temática, fecha y presupuesto, y la app sortea sin que nadie vea el resultado, ni siquiera tú. Los demás no instalan nada: reciben un WhatsApp y descubren a quién regalan.",
+    "features": [
+      "Participantes desde la agenda del móvil (Android), escritos a mano o pegando una lista",
+      "Temática, fecha, lugar, presupuesto y normas en el mensaje",
+      "Parejas prohibidas: quién no puede tocarle a quién",
+      "Un solo mensaje para todo el grupo, o uno a uno",
+      "Quien participa no instala nada ni crea cuenta",
+      "Se instala en el móvil de quien organiza"
+    ],
+    "seo_title": "Amigo invisible por WhatsApp: sorteo online gratis y sin registro",
+    "keywords": "amigo invisible, sorteo amigo invisible, amigo invisible whatsapp, amigo secreto, secret santa",
+    "shots": [
+      {
+        "src": "img/capturas/secretgift360-1.webp",
+        "caption": "Apunta a quien participa: desde la agenda, a mano o pegando una lista."
+      },
+      {
+        "src": "img/capturas/secretgift360-2.webp",
+        "caption": "Lo que ve cada participante al abrir su enlace: a quién le toca regalar."
+      }
+    ],
+    "beta": true,
+    "demo_note": "Las personas y los móviles de las capturas son ficticios. Prueba antes con un sorteo de dos o tres amigos.",
+    "dev_note": "La votación de los regalos, con puntos y premios, llegará en una próxima versión."
   }
 ]

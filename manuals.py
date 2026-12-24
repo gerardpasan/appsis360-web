@@ -350,3 +350,37 @@ M["nextstop360"] = {
 </ul>"""),
 ],
 }
+
+M["secretgift360"] = {
+"intro": "Cómo organizar un amigo invisible, sortear y enviar a cada uno por WhatsApp a quién regala.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Abre la app y pulsa <b>Instalar</b> si quieres tenerla en el móvil. Solo la necesita quien organiza.</li>
+<li>En <b>Gente</b> apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
+<li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas.</li>
+<li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
+</ol>"""),
+("gente", "Añadir participantes", """
+<ul>
+<li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
+<li><b>Añadir varios de golpe:</b> pega una lista con una persona por línea («Ana 612 345 678») o carga un archivo de contactos .vcf. Es la forma rápida en iPhone.</li>
+<li>Los móviles que no son españoles van con prefijo: +33, +44…</li>
+<li><b>Yo también participo:</b> te incluye en el sorteo. Verás tu resultado en la propia app.</li>
+<li><b>Quién no puede tocarle a quién:</b> prohíbe parejas. Vale en los dos sentidos.</li>
+</ul>"""),
+("enviar", "Enviar el resultado", """
+<ul>
+<li><b>Enviar a todos:</b> abre WhatsApp con un solo mensaje para el grupo o una lista de difusión. Cada uno entra en el enlace, elige su nombre, pone las 4 últimas cifras de su móvil y ve a quién regala.</li>
+<li><b>Uno a uno:</b> un mensaje privado para cada persona, con su propio enlace. Es más secreto.</li>
+<li>La app escribe los mensajes, pero el botón de enviar lo pulsas tú en WhatsApp.</li>
+</ul>
+<p class="tip">En un grupo todos ven los móviles de los demás, así que alguien podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
+("cambios", "Cambios después del sorteo", """
+<ul>
+<li>La lista queda cerrada al sortear. Para cambiarla, pulsa <b>Anular el sorteo</b> y repítelo.</li>
+<li>Los enlaces que ya enviaste seguirán mostrando el resultado antiguo: avisa a todos y manda los nuevos.</li>
+<li>Los datos están solo en tu dispositivo. Si borras los datos del navegador, se pierden.</li>
+</ul>"""),
+],
+}

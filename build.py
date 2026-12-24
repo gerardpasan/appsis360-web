@@ -26,6 +26,7 @@ DATOS = {
     "time360": "Los proyectos, las horas y las propuestas se guardan en tu dispositivo. Si activas la sincronización, se guardan también en tu cuenta de Supabase para tenerlos en varios ordenadores.",
     "shoplist360": "Las listas y cestas compartidas se guardan en Supabase para que los miembros de tu grupo las vean. Si activas los avisos, se guarda la suscripción de notificaciones de tu navegador.",
     "nextstop360": "Tu ubicación se usa en tu dispositivo para calcular la ruta y avisarte en tu parada; no se guarda. Si compartes un viaje en directo, la información del viaje se guarda temporalmente en Supabase para que quien lo sigue pueda verlo.",
+    "secretgift360": "Los nombres, los móviles y el sorteo se guardan solo en el dispositivo de quien organiza. El enlace que envías por WhatsApp lleva dentro, codificados, los nombres, el resultado y una comprobación de las 4 últimas cifras de cada móvil. La app no lo envía a ningún servidor.",
 }
 
 apps = json.load(open("apps.json", encoding="utf-8"))
