@@ -357,7 +357,7 @@ M["secretgift360"] = {
 ("empezar", "Primeros pasos", """
 <ol class="howto">
 <li>Abre la app y pulsa <b>Instalar</b> si quieres tenerla en el móvil. Solo la necesita quien organiza.</li>
-<li>En <b>Gente</b> apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
+<li>Pulsa <b>+ Nuevo sorteo</b> y, en <b>Gente</b>, apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
 <li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas, y elige una de las tres paletas de color. Los participantes verán la misma al abrir su enlace.</li>
 <li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
 </ol>
@@ -397,7 +397,7 @@ M["secretgift360"] = {
 <p class="tip">En un grupo todos ven los móviles de los demás, así que alguien con ganas podría abrir el resultado de otra persona. Si os preocupa, usad el envío uno a uno.</p>"""),
 ("votar", "Votar los regalos", """
 <ol class="howto">
-<li>Después del sorteo, en <b>Enviar</b>, pulsa <b>Preparar la votación</b> y <b>Abrir la votación</b>. Puedes hacerlo días antes de la entrega.</li>
+<li>Después del sorteo, entra en <b>Votar</b> y pulsa <b>Abrir la votación</b>. Puedes hacerlo días antes de la entrega.</li>
 <li>Manda el enlace al grupo o enseña el QR. Nadie tiene que instalar nada.</li>
 <li>Cada uno toca su nombre y apunta en secreto <b>qué ha regalado</b>. Los demás solo ven que ya lo ha hecho.</li>
 <li>Cuando estéis todos, pulsa <b>Empezar</b>. Los regalos salen barajados y sin nombres, y cada cual pone nota del 1 al 10.</li>
@@ -410,12 +410,16 @@ M["secretgift360"] = {
 <li><b>Alguien ha cogido el nombre de otro:</b> toca ese nombre en tu pantalla para liberarlo.</li>
 </ul>
 <p class="tip">Ábrela y ciérrala desde el mismo móvil con el que hiciste el sorteo: es el que sabe a quién regalaba cada uno. Todo se borra del servidor a los 30 días.</p>"""),
-("historial", "Historial y copias", """
+("historial", "Mis sorteos", """
 <ul>
-<li>Todos tus amigos invisibles se guardan solos en <b>Historial</b>, en tu dispositivo.</li>
-<li><b>Copiar:</b> crea uno nuevo con la misma gente, los detalles y las parejas prohibidas. Solo tienes que poner la fecha. No se repiten las parejas de la vez anterior; puedes desactivarlo en Gente.</li>
-<li><b>Abrir:</b> vuelve a uno anterior, por ejemplo para reenviar un mensaje.</li>
-</ul>"""),
+<li>La pantalla de inicio reúne todos tus sorteos: los que <b>organizas</b> y en los que <b>participas</b>. Toca uno para entrar. Para volver, pulsa <b>‹ Mis sorteos</b>, arriba.</li>
+<li><b>+ Nuevo sorteo:</b> empieza otro sin perder los que tengas abiertos. Puedes llevar varios a la vez.</li>
+<li><b>Los que organizas</b> muestran en qué punto están: preparando, mensajes por enviar, votación abierta o terminado.</li>
+<li><b>En los que participas</b> aparecen solos al abrir su enlace por primera vez. Si dos se llaman igual, pulsa <b>Cambiar nombre</b>: solo lo ves tú.</li>
+<li><b>Copiar:</b> crea uno nuevo con la misma gente, los detalles y las parejas prohibidas. No se repiten las parejas de la vez anterior; puedes desactivarlo en Gente.</li>
+<li>Una semana después de la fecha, o al acabar la votación, los que organizas pasan a <b>Terminados</b>.</li>
+</ul>
+<p class="tip">La lista vive en cada dispositivo. En iPhone, los enlaces de WhatsApp se abren en Safari, que no comparte datos con la app instalada: los sorteos en los que participas saldrán en Safari.</p>"""),
 ("participantes", "Qué ve quien participa", """
 <ul>
 <li>Recibe un WhatsApp con los detalles y un enlace. No instala nada ni se registra.</li>
@@ -436,7 +440,7 @@ M["secretgift360"] = {
 <li><b>No aparece «Elegir de mi agenda»:</b> solo funciona en Android con Chrome. En los demás, pega la lista.</li>
 <li><b>No sale ninguna combinación:</b> hay demasiadas parejas prohibidas para tan poca gente. Quita alguna.</li>
 <li><b>En la votación, «Ese nombre ya ha entrado desde otro móvil»:</b> quien organiza puede liberarlo tocando ese nombre en su pantalla.</li>
-<li><b>Cierras la app a media votación:</b> no se pierde nada. Quien organiza vuelve desde Enviar o desde Historial → Abrir, y los demás con el mismo enlace.</li>
+<li><b>Cierras la app a media votación:</b> no se pierde nada. Quien organiza vuelve desde Mis sorteos, y los demás con el mismo enlace.</li>
 </ul>"""),
 ("versiones", "Actualizaciones", """
 <p>La app se actualiza sola: no hay que descargar nada. Si sale «Hay una versión nueva», pulsa <b>Actualizar</b>. Tu grupo y los enlaces ya enviados siguen funcionando. La versión que usas aparece al pie.</p>"""),
