@@ -432,9 +432,11 @@ M["secretgift360"] = {
 ("problemas", "Si algo no va bien", """
 <ul>
 <li><b>«Esas cifras no coinciden»:</b> el móvil que apuntaste no es el que usa esa persona. Mándale su mensaje uno a uno, que no pide cifras.</li>
-<li><b>«En este móvil ya se ha abierto el papelito de…»:</b> cada móvil recuerda el primero que abrió. Si dos personas comparten móvil, manda a la segunda su mensaje individual.</li>
+<li><b>«Este móvil ya es de…»:</b> cada móvil recuerda el primero que abrió. Si dos personas comparten móvil, manda a la segunda su mensaje individual.</li>
 <li><b>No aparece «Elegir de mi agenda»:</b> solo funciona en Android con Chrome. En los demás, pega la lista.</li>
 <li><b>No sale ninguna combinación:</b> hay demasiadas parejas prohibidas para tan poca gente. Quita alguna.</li>
+<li><b>En la votación, «Ese nombre ya ha entrado desde otro móvil»:</b> quien organiza puede liberarlo tocando ese nombre en su pantalla.</li>
+<li><b>Cierras la app a media votación:</b> no se pierde nada. Quien organiza vuelve desde Enviar o desde Historial → Abrir, y los demás con el mismo enlace.</li>
 </ul>"""),
 ("versiones", "Actualizaciones", """
 <p>La app se actualiza sola: no hay que descargar nada. Si sale «Hay una versión nueva», pulsa <b>Actualizar</b>. Tu grupo y los enlaces ya enviados siguen funcionando. La versión que usas aparece al pie.</p>"""),
