@@ -17,10 +17,6 @@ Es una web estática (HTML + CSS), sin dependencias ni paso de compilación en e
 3. Si cambia cómo trata los datos, actualiza `DATOS` en `build.py`.
 4. Ejecuta `python3 build.py` y sube los cambios. Cloudflare publica solo.
 
-## SecretGift360
-
-La app vive en esta misma web, en `public/secretgift360/` (HTML, CSS y JS sin compilar). Al cambiarla, sube `VERSION` en `app.js` y en `sw.js`.
-
 ## Formulario de ideas
 
 Necesita, una sola vez:
