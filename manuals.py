@@ -358,7 +358,7 @@ M["secretgift360"] = {
 <ol class="howto">
 <li>Abre la app y pulsa <b>Instalar</b> si quieres tenerla en el móvil. Solo la necesita quien organiza.</li>
 <li>En <b>Gente</b> apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
-<li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas.</li>
+<li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas, y elige una de las tres paletas de color. Los participantes verán la misma al abrir su enlace.</li>
 <li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
 </ol>
 <p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie de la app. Al terminar puedes <b>probar con un ejemplo</b>: haces el sorteo completo y ves lo que recibirían los demás, sin enviar nada a nadie.</p>"""),

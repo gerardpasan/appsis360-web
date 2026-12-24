@@ -107,7 +107,7 @@ def build_index():
     body = f"""
 <div class="hero"><div class="wrap">
   <h1>Apps sencillas para <em>tu día a día</em>.</h1>
-  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
+  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia, organizar el amigo invisible o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
   <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="/ideas">Propón una idea</a></div>
   <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
@@ -139,8 +139,8 @@ def build_index():
 
 <script src="/js/catalogo.js" defer></script>
 """
-    return page("Appsis360 · Apps web para fútbol base, productividad, hogar y movilidad",
-                "Appsis360 reúne apps web para fútbol base, productividad, hogar y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
+    return page("Appsis360 · Apps web para fútbol base, productividad, hogar, celebraciones y movilidad",
+                "Appsis360 reúne apps web para fútbol base, productividad, hogar, celebraciones y movilidad: StatBench360, Time360, ShopList360, NextStop360 y más.",
                 body, current="apps", ld={
                     "@context": "https://schema.org", "@graph": [
                         {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/",
@@ -209,7 +209,7 @@ def build_app(a):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "SoftwareApplication", "name": a["name"], "url": a["url"], "description": a["description"],
          "applicationCategory": {"Fútbol": "SportsApplication", "Productividad": "BusinessApplication",
-                                 "Hogar": "LifestyleApplication", "Movilidad": "TravelApplication"}.get(a["category"], "WebApplication"),
+                                 "Hogar": "LifestyleApplication", "Celebraciones": "LifestyleApplication", "Movilidad": "TravelApplication"}.get(a["category"], "WebApplication"),
          "operatingSystem": "Web, Android, iOS, Windows, macOS", "inLanguage": "es",
          "image": f"{DOMINIO}/img/{a['slug']}.png",
          "screenshot": [f"{DOMINIO}/{s['src']}" for s in a.get("shots", [])],
