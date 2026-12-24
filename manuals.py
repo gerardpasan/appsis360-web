@@ -362,6 +362,24 @@ M["secretgift360"] = {
 <li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
 </ol>
 <p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie de la app. Al terminar puedes <b>probar con un ejemplo</b>: haces el sorteo completo y ves lo que recibirían los demás, sin enviar nada a nadie.</p>"""),
+("instalar", "Instalar la app", """
+<p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps. Solo la necesita quien organiza.</p>
+<p><b>Android</b></p>
+<ol class="howto">
+<li>Abre <a href="https://secretgift360.appsis360.com/">secretgift360.appsis360.com</a> en <b>Chrome</b>.</li>
+<li>Pulsa <b>Instalar</b> en la cabecera. Si no sale el aviso, toca el menú <b>⋮</b> y elige <b>Instalar app</b> o <b>Añadir a pantalla de inicio</b>.</li>
+</ol>
+<p><b>iPhone</b></p>
+<ol class="howto">
+<li>Abre la dirección en <b>Safari</b>.</li>
+<li>Toca <b>Compartir</b> y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.</li>
+<li>Organiza siempre desde el icono: lo que hagas antes en Safari no pasa a la app.</li>
+</ol>
+<p><b>Ordenador</b></p>
+<ol class="howto">
+<li>En <b>Chrome</b> o <b>Edge</b>, pulsa el icono de instalar de la barra de direcciones.</li>
+</ol>
+<p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
 ("gente", "Añadir participantes", """
 <ul>
 <li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
