@@ -580,7 +580,12 @@ M["paylist360"] = {
 <li><b>Vencido</b> (rojo): ha pasado la fecha y falta dinero.</li>
 <li><b>Pendiente</b> (gris): falta dinero, pero aún está en plazo.</li>
 </ul>
-<p>Con los filtros ves solo a quien te interesa. Si alguien ya ha apuntado lo que debía, sale «Por confirmar» aunque haya pasado la fecha, y no se le reclama.</p>"""),
+<p>En la lista ves, en cada persona, una barra con lo que lleva y una etiqueta por pago: <b>✓</b> confirmado, <b>…</b> por confirmar y <b>✕</b> rechazado. Toca a la persona para ver todos sus pagos, justificantes y comentarios.</p>
+<ul>
+<li><b>Filtros:</b> pendientes de pago, vencidos, por confirmar, al día, todo pagado y con comentarios.</li>
+<li><b>Sacar esta lista:</b> con un filtro puesto, comparte o descarga solo a esas personas.</li>
+</ul>
+<p> Si alguien ya ha apuntado lo que debía, sale «Por confirmar» aunque haya pasado la fecha, y no se le reclama.</p>"""),
 ("confirmar", "Confirmar o rechazar pagos", """
 <ol class="howto">
 <li>Entra en <b>Por confirmar</b> y toca <b>Ver justificante</b>.</li>
@@ -589,18 +594,32 @@ M["paylist360"] = {
 </ol>
 <ul>
 <li>¿Te has equivocado? Pulsa <b>Deshacer</b> en el aviso o, en la ficha de la persona, <b>Volver a «Por confirmar»</b>.</li>
+<li><b>Dar por pagado:</b> en la ficha de la persona, para quien no tiene móvil o cuando así lo consideres. Eliges todo lo que falta o solo hasta el plazo que toca. Se puede quitar después.</li>
 <li><b>Si te pagan en efectivo,</b> abre la ficha y pulsa <b>Apuntar un pago</b>: queda confirmado directamente.</li>
 </ul>"""),
 ("notas", "Información y notas", """
 <ul>
 <li><b>Información para los participantes</b> (en Conceptos y plazos): un texto breve sobre el evento. Sale en el enlace de cada persona, en el mensaje con el que se lo envías y en el PDF.</li>
+<li><b>Cómo pagar</b> (en Conceptos y plazos): tu cuenta, tu Bizum, a quién dar el efectivo o cualquier otra indicación. Sale en el enlace de cada persona, con un botón para copiarlo, y en los mensajes que envías. No sale en el PDF. Repasa bien el número de cuenta.</li>
 <li><b>Nota de una persona:</b> abre su ficha y pulsa <b>Cambiar</b>. Por defecto solo la ves tú. Si marcas <b>Que la vea en su enlace y salga en el PDF</b>, también la verá ella.</li>
 <li><b>Nota de un pago:</b> se puede añadir al apuntarlo, tanto tú como el participante. La veis los dos.</li>
+</ul>"""),
+("avisos", "Avisos en tu móvil", """
+<ul>
+<li>Pulsa <b>Activar avisos</b> en el evento o en <b>Ayuda</b> y acepta el permiso. Te llegará un aviso cuando alguien apunte un pago o te conteste.</li>
+<li><b>En iPhone,</b> instala antes la app en la pantalla de inicio y actívalos desde ahí. Hace falta iOS 16.4 o posterior.</li>
+<li>Se activan en cada dispositivo por separado. Para quitarlos, <b>Ayuda</b> → <b>Desactivar avisos</b>.</li>
+</ul>"""),
+("contestaciones", "Si dicen que ya han pagado o que no pagan", """
+<ul>
+<li>Desde su enlace, cada persona puede decir <b>Ya lo he pagado antes</b> o <b>No voy a pagar</b>, siempre con un comentario.</li>
+<li>Lo verás en <b>Por confirmar</b>, en la lista y en su ficha. Mientras no lo revises, no se le reclama.</li>
+<li><b>Apuntar su pago:</b> si es verdad que pagó. <b>Aceptar: no paga:</b> pone su importe a 0 €. <b>Contestar:</b> le escribes una respuesta, que verá en su enlace.</li>
 </ul>"""),
 ("compartir", "Compartir el estado de los pagos", """
 <ol class="howto">
 <li>En el evento, pulsa <b>Compartir PDF por WhatsApp</b>.</li>
-<li>Elige <b>Con nombres</b>, para ver cómo va cada persona, o <b>Solo totales</b>, sin ningún nombre.</li>
+<li>Elige <b>Con nombres</b>, para ver cómo va cada persona, o <b>Solo totales</b>, sin ningún nombre. Con nombres puedes sacar a todos o solo a los pendientes, los vencidos, los que faltan por confirmar o los que van al día.</li>
 <li>Pulsa <b>Enviar PDF por WhatsApp</b> y elige WhatsApp y el chat en el menú de tu móvil. En el ordenador, el PDF se descarga y lo adjuntas tú.</li>
 </ol>
 <ul>
@@ -637,10 +656,11 @@ M["paylist360"] = {
 ("participantes", "Si participas en un evento", """
 <ol class="howto">
 <li>Abre el enlace que te han enviado. Verás tu total, los plazos y lo que llevas pagado. No hace falta instalar nada.</li>
-<li>Paga como siempre y pulsa <b>Apuntar un pago</b>. Pon el importe, la fecha y cómo has pagado.</li>
+<li>Paga como siempre. Si quien organiza ha puesto sus datos, los tienes en <b>Cómo pagar</b>. Después pulsa <b>Apuntar un pago</b>. Pon el importe, la fecha y cómo has pagado.</li>
 <li>Añade el justificante: una foto o un PDF de hasta 5 MB. Puedes tapar tu número de cuenta.</li>
 <li>El pago queda <b>Por confirmar</b> hasta que lo revisen. Vuelve al mismo enlace para ver cómo está.</li>
 </ol>
+<p>Si ya pagaste antes o no te toca pagar, pulsa <b>Ya he pagado antes o no voy a pagar</b> y explícalo en el comentario. Verás ahí la respuesta.</p>
 <p class="tip">El enlace es personal: quien lo tenga puede ver tus pagos. No lo reenvíes.</p>"""),
 ("datos", "Qué pasa con los datos", """
 <ul>
