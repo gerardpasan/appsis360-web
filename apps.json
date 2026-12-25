@@ -293,28 +293,35 @@
     "category": "Celebraciones",
     "color": "#A81529",
     "url": "https://secretgift360.appsis360.com/",
-    "tagline": "El amigo invisible, sorteado y enviado por WhatsApp en un minuto.",
-    "description": "Para quien siempre acaba organizando el amigo invisible. Apuntas a la gente con su móvil, pones temática, fecha y presupuesto, y la app sortea sin que nadie vea el resultado, ni siquiera tú. Los demás no instalan nada: reciben un WhatsApp y descubren a quién regalan.",
+    "tagline": "Amigo invisible, Roba un regalo y lista de deseos, por WhatsApp y sin registro.",
+    "description": "Para quien siempre acaba organizando los regalos. Sortea el amigo invisible sin que nadie vea el resultado, ni siquiera tú; juega a robar regalos con turnos sorteados; o haz tu lista de deseos y mándala al grupo para que cada uno reserve en secreto lo que te regala. Los demás no instalan nada: abren un enlace de WhatsApp.",
     "features": [
+      "Lista de deseos con fotos, tienda, talla o color: un solo enlace para todo el grupo",
+      "Cada uno reserva en secreto lo que regala, solo o entre varios, y nadie repite",
+      "Tus listas se conservan de un año a otro",
       "Participantes desde la agenda del móvil (Android), escritos a mano o pegando una lista",
       "Temática, fecha, lugar, presupuesto y normas en el mensaje, y tres paletas de color a elegir",
-      "Dos modalidades: amigo invisible o robar el regalo, con turnos que llegan a cada móvil",
+      "Roba un regalo: todos traen uno y cada móvil recibe su turno para elegir",
       "Parejas prohibidas: quién no puede tocarle a quién",
       "Uno a uno, y cada cual ve el suyo al momento, o un solo mensaje para el grupo",
       "Quien participa no instala nada ni crea cuenta",
       "Votación de los regalos en directo: a ciegas, con podio, Regalo de Oro y Premio Limón",
       "Varios sorteos a la vez, y copiar el del año pasado sin repetir parejas"
     ],
-    "seo_title": "Amigo invisible por WhatsApp: sorteo online gratis y sin registro",
-    "keywords": "amigo invisible, sorteo amigo invisible, amigo invisible whatsapp, amigo secreto, secret santa",
+    "seo_title": "Amigo invisible y lista de deseos por WhatsApp, gratis y sin registro",
+    "keywords": "amigo invisible, sorteo amigo invisible, amigo invisible whatsapp, amigo secreto, secret santa, lista de deseos, lista de regalos, lista de reyes, carta a los reyes magos",
     "shots": [
       {
         "src": "img/capturas/secretgift360-1.webp",
-        "caption": "Todos tus sorteos en una pantalla: los que organizas y en los que participas."
+        "caption": "Todo en una pantalla: amigo invisible, Roba un regalo y listas de deseos."
+      },
+      {
+        "src": "img/capturas/secretgift360-3.webp",
+        "caption": "Lista de deseos: cada uno ve lo que queda libre y reserva lo que regala."
       },
       {
         "src": "img/capturas/secretgift360-2.webp",
-        "caption": "Lo que ve cada participante al abrir su enlace: a quién le toca regalar."
+        "caption": "Amigo invisible: lo que ve cada participante al abrir su enlace."
       }
     ],
     "beta": true,
@@ -323,6 +330,14 @@
       {
         "q": "¿Los participantes tienen que instalar algo?",
         "a": "No. Reciben un WhatsApp con los detalles y un enlace, y ven a quién regalan sin instalar nada ni crear cuenta. Solo quien organiza usa la app."
+      },
+      {
+        "q": "En la lista de deseos, ¿ve la persona lo que le van a regalar?",
+        "a": "No. En su móvil todos los deseos salen igual, estén reservados o no. Cuando llega el día y pulsa «Ya he abierto los regalos», descubre quién le regaló cada cosa."
+      },
+      {
+        "q": "¿Se borran las listas de deseos?",
+        "a": "No se borran solas: puedes consultarlas y copiarlas otros años. Quien hizo la lista puede borrarla cuando quiera, con sus fotos y sus reservas."
       },
       {
         "q": "¿Quien organiza ve el resultado del sorteo?",

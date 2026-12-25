@@ -413,16 +413,17 @@ M["nextstop360"] = {
 }
 
 M["secretgift360"] = {
-"intro": "Cómo organizar un amigo invisible, sortear y enviar a cada uno por WhatsApp a quién regala.",
+"intro": "Cómo organizar un amigo invisible, jugar a Roba un regalo y compartir tu lista de deseos por WhatsApp.",
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
 <li>Abre la app y pulsa <b>Instalar</b> si quieres tenerla en el móvil. Solo la necesita quien organiza.</li>
-<li>Pulsa <b>+ Nuevo sorteo</b> y, en <b>Gente</b>, apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
+<li>En el inicio hay tres botones: <b>Amigo invisible</b>, <b>Roba un regalo</b> y <b>Lista de deseos</b>. Para un amigo invisible, elige el primero y sigue estos pasos.</li>
+<li>Pulsa <b>+ Nuevo amigo invisible</b> y, en <b>Gente</b>, apunta a todos con su nombre y su móvil. Hacen falta al menos 3 personas.</li>
 <li>En <b>Detalles</b> pon la temática, la fecha, el lugar, el presupuesto y las normas, y elige una de las tres paletas de color. Los participantes verán la misma al abrir su enlace.</li>
 <li>En <b>Enviar</b> revisa el mensaje y pulsa <b>OK, sortear y enviar</b>.</li>
 </ol>
-<p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie de la app. Al terminar puedes <b>probar con un ejemplo</b>: haces el sorteo completo y ves lo que recibirían los demás, sin enviar nada a nadie.</p>"""),
+<p class="tip">La primera vez verás un <b>recorrido</b> de 6 pasos. Para repetirlo, pulsa «Recorrido» al pie de la app. Al terminar puedes <b>probar con un ejemplo</b>: haces el sorteo completo y ves lo que recibirían los demás, sin enviar nada a nadie.</p>"""),
 ("instalar", "Instalar la app", """
 <p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps. Solo la necesita quien organiza.</p>
 <p><b>Android</b></p>
@@ -474,10 +475,10 @@ M["secretgift360"] = {
 <li><b>Alguien ha cogido el nombre de otro:</b> toca ese nombre en tu pantalla para liberarlo.</li>
 </ul>
 <p class="tip">Ábrela y ciérrala desde el mismo móvil con el que hiciste el sorteo: es el que sabe a quién regalaba cada uno. Todo se borra del servidor a los 30 días.</p>"""),
-("robar", "Robar el regalo", """
+("robar", "Roba un regalo", """
 <p>Otra forma de jugar: todos traen un regalo sin saber para quién será, y la app sortea en qué orden elige cada uno.</p>
 <ol class="howto">
-<li>Pulsa <b>+ Nuevo sorteo</b> y, arriba, elige <b>Robar el regalo</b>. Apunta los nombres; el móvil es opcional.</li>
+<li>En el inicio, elige <b>Roba un regalo</b> y pulsa <b>+ Nueva partida</b>. Apunta los nombres; el móvil es opcional.</li>
 <li>En <b>Invitar</b>, pulsa <b>OK, abrir la sala</b> y manda el enlace al grupo o enseña el QR. Cada uno lo abre y toca su nombre.</li>
 <li>Cuando estéis todos juntos, entra en <b>Turnos</b> y pulsa <b>Sortear los turnos</b>. A cada uno le sale el suyo en su móvil a la vez, con la lista completa. Tú ves los turnos de todos, con una marca en quien no ha entrado, para decírselo de viva voz.</li>
 </ol>
@@ -487,10 +488,32 @@ M["secretgift360"] = {
 <li><b>Alguien no ha venido:</b> toca su nombre antes de sortear y márcalo.</li>
 <li><b>Repetir el sorteo:</b> borra los turnos y vuelve a la sala, sin que nadie tenga que entrar otra vez.</li>
 </ul>"""),
-("historial", "Mis sorteos", """
+("deseos", "Lista de deseos", """
+<p>Apuntas lo que te gustaría recibir, lo mandas al grupo y cada uno reserva en secreto lo que te regala. Así nadie repite.</p>
+<p><b>Si haces la lista</b></p>
+<ol class="howto">
+<li>En el inicio, elige <b>Lista de deseos</b> y pulsa <b>+ Nueva lista de deseos</b>. Pon tu nombre, el de la lista y el día de los regalos.</li>
+<li>Añade tus deseos. Solo hace falta el nombre; también puedes poner una <b>foto</b>, el enlace a la tienda, la talla o el color, una nota y cuántos quieres.</li>
+<li>En <b>Compartir</b>, pulsa <b>Enviar al grupo de WhatsApp</b> o enseña el QR. Es un solo enlace para todos.</li>
+<li>Cuando llegue el día, pulsa <b>Ya he abierto los regalos</b>: verás quién te regaló cada cosa y podrás dar las gracias. Después ya no se puede reservar ni cambiar la lista.</li>
+</ol>
+<p><b>Si regalas</b></p>
+<ol class="howto">
+<li>Abre el enlace y escribe tu nombre. No instalas nada.</li>
+<li>Pulsa <b>Lo regalo yo</b>. Si quiere varios, eliges cuántos. Para algo caro, <b>Lo regalamos entre varios</b> abre un grupo al que se apuntan los demás. La app no maneja dinero.</li>
+<li>Cuando lo tengas, pulsa <b>Ya lo he comprado</b>. En <b>Lo que regalo</b> ves lo tuyo, y puedes anularlo.</li>
+</ol>
 <ul>
-<li>La pantalla de inicio reúne todos tus sorteos: los que <b>organizas</b> y en los que <b>participas</b>. Toca uno para entrar. Para volver, pulsa <b>‹ Mis sorteos</b>, arriba.</li>
-<li><b>+ Nuevo sorteo:</b> empieza otro sin perder los que tengas abiertos. Puedes llevar varios a la vez.</li>
+<li><b>La sorpresa:</b> en tu móvil todos los deseos salen igual, estén reservados o no. Si quitas uno que estaba reservado, la app avisa a quien lo reservó, no a ti.</li>
+<li><b>Lista de un niño:</b> al crearla, elige «Para un niño». Quien la lleva puede activar <b>Ver reservas</b> para coordinar a la familia.</li>
+<li><b>De un año a otro:</b> las listas no se borran solas. Entra en una ya abierta y pulsa <b>Copiar para otro año</b>. Para borrarla, ve a <b>Detalles</b>.</li>
+<li><b>Guardar mi acceso:</b> en <b>Detalles</b> tienes un enlace privado para llevar tu lista a otro móvil. No lo mandes al grupo: quien lo tenga puede cambiarla o borrarla.</li>
+</ul>
+<p class="tip">No abras el enlace del grupo en otro móvil o en otro navegador: ahí no sabe que la lista es tuya y se ven las reservas.</p>"""),
+("historial", "Pantalla de inicio", """
+<ul>
+<li>La pantalla de inicio reúne todo lo tuyo en tres apartados: los que <b>organizas</b>, en los que <b>participas</b> y tus <b>listas de deseos</b>. Toca uno para entrar. Para volver, pulsa <b>‹ Inicio</b>, arriba.</li>
+<li><b>+ Nuevo amigo invisible:</b> empieza otro sin perder los que tengas abiertos. Puedes llevar varios a la vez.</li>
 <li><b>Los que organizas</b> muestran en qué punto están: preparando, mensajes por enviar, votación abierta o terminado.</li>
 <li><b>En los que participas</b> aparecen solos al abrir su enlace por primera vez. Si dos se llaman igual, pulsa <b>Cambiar nombre</b>: solo lo ves tú.</li>
 <li><b>Compartir la app:</b> el botón de compartir, arriba, manda un mensaje por WhatsApp para que otra gente organice el suyo. No incluye nada de tus sorteos.</li>
@@ -515,12 +538,14 @@ M["secretgift360"] = {
 </ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
+<li><b>He perdido mi lista de deseos:</b> abre el enlace de «Guardar mi acceso». Sin él no se puede recuperar, porque no hay cuentas.</li>
+<li><b>«Se te han adelantado»:</b> alguien lo ha reservado antes que tú. Elige otra cosa o apúntate si es a medias.</li>
 <li><b>«Esas cifras no coinciden»:</b> el móvil que apuntaste no es el que usa esa persona. Mándale su mensaje uno a uno, que no pide cifras.</li>
 <li><b>«Este móvil ya es de…»:</b> cada móvil recuerda el primero que abrió. Si dos personas comparten móvil, manda a la segunda su mensaje individual.</li>
 <li><b>No aparece «Elegir de mi agenda»:</b> solo funciona en Android con Chrome. En los demás, pega la lista.</li>
 <li><b>No sale ninguna combinación:</b> hay demasiadas parejas prohibidas para tan poca gente. Quita alguna.</li>
 <li><b>En la votación, «Ese nombre ya ha entrado desde otro móvil»:</b> quien organiza puede liberarlo tocando ese nombre en su pantalla.</li>
-<li><b>Cierras la app a media votación:</b> no se pierde nada. Quien organiza vuelve desde Mis sorteos, y los demás con el mismo enlace.</li>
+<li><b>Cierras la app a media votación:</b> no se pierde nada. Quien organiza vuelve desde el inicio, y los demás con el mismo enlace.</li>
 </ul>"""),
 ("versiones", "Actualizaciones", """
 <p>La app se actualiza sola: no hay que descargar nada. Si sale «Hay una versión nueva», pulsa <b>Actualizar</b>. Tu grupo y los enlaces ya enviados siguen funcionando. La versión que usas aparece al pie.</p>"""),
