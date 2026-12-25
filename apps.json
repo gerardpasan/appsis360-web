@@ -353,7 +353,7 @@
       "Tú confirmas o rechazas cada pago, y ves de un vistazo quién está al día, por confirmar o vencido",
       "Reclamar por WhatsApp a quien falta, con el mensaje ya escrito",
       "Cerrar la lista cuando esté todo pagado o cuando lo decidas",
-      "Listado en PDF con totales por persona y por concepto",
+      "Listado en PDF y Excel con totales por persona y por concepto, y copiar un evento para el año siguiente",
       "Los datos y justificantes no se usan con fines comerciales y se borran solos"
     ],
     "seo_title": "Control de pagos de eventos, torneos y viajes en grupo, gratis",
@@ -385,7 +385,7 @@
       },
       {
         "q": "¿Es gratis?",
-        "a": "Sí. La versión gratis lleva una lista abierta a la vez con hasta 20 personas. Más adelante habrá una versión Pro sin esos límites. Los participantes nunca pagan nada a la app."
+        "a": "Sí. Es gratis, sin registro y sin tienda de apps: se instala desde el navegador en menos de un minuto."
       }
     ]
   }
