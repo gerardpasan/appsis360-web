@@ -26,7 +26,25 @@
         "caption": "Vista de campo con la formación y quién ha marcado cada gol."
       }
     ],
-    "beta": false
+    "beta": false,
+    "faq": [
+      {
+        "q": "¿Funciona sin cobertura en el campo?",
+        "a": "Sí. Funciona sin conexión y se instala en el móvil como una app. El cronómetro sigue contando aunque el móvil se bloquee."
+      },
+      {
+        "q": "¿Sirve para Fútbol 8?",
+        "a": "Sí. Al empezar eliges Fútbol 11 o Fútbol 8. En Fútbol 8 se juega por cuartos, dos por parte, con la duración que elijas, y la app avisa de quién no llega al mínimo de cuartos."
+      },
+      {
+        "q": "¿Qué estadísticas guarda de cada jugador?",
+        "a": "Minutos, goles, asistencias y tarjetas de cada partido, y los acumulados de la temporada con filtro por competición. El acta del partido y el informe de temporada se sacan en PDF."
+      },
+      {
+        "q": "¿Cuánto cuesta y hay que registrarse?",
+        "a": "Se puede usar gratis y sin registro. Los partidos y la plantilla se guardan en tu móvil; con la copia completa de Ajustes y copias los pasas a otro dispositivo."
+      }
+    ]
   },
   {
     "slug": "cupplan360",
@@ -59,7 +77,25 @@
     ],
     "beta": true,
     "demo_note": "Los torneos, jugadores y partidos de las capturas son ficticios. Para probarla puedes usar datos inventados.",
-    "dev_note": "CupPlan360 sigue en desarrollo. El modo organizador ya permite montar el torneo, el calendario, los anotadores y el enlace público para las familias. En próximas versiones, en las que ya estamos trabajando, llegarán las fases finales y eliminatorias, las sanciones y los avisos con la app cerrada."
+    "dev_note": "CupPlan360 sigue en desarrollo. El modo organizador ya permite montar el torneo, el calendario, los anotadores y el enlace público para las familias. En próximas versiones, en las que ya estamos trabajando, llegarán las fases finales y eliminatorias, las sanciones y los avisos con la app cerrada.",
+    "faq": [
+      {
+        "q": "¿Quién usa CupPlan360 en un torneo?",
+        "a": "El organizador crea categorías, equipos, grupos y calendario; los anotadores llevan el acta de cada partido desde el móvil; los entrenadores envían plantilla y alineación, y las familias siguen el torneo en directo."
+      },
+      {
+        "q": "¿Cómo siguen las familias los resultados?",
+        "a": "Con un enlace público de solo lectura con resultados en directo, goleadores y clasificación. No muestra datos personales de los jugadores."
+      },
+      {
+        "q": "¿Cómo se calcula la clasificación?",
+        "a": "Sola, al finalizar cada partido. Los empates se deshacen por enfrentamiento directo, diferencia de goles y goles a favor."
+      },
+      {
+        "q": "¿Se pueden cargar los jugadores desde Excel?",
+        "a": "Sí. Los listados de jugadores de cada equipo se importan desde Excel, y cada equipo recibe su invitación por enlace."
+      }
+    ]
   },
   {
     "slug": "pitchplan360",
@@ -89,7 +125,25 @@
       }
     ],
     "beta": true,
-    "demo_note": "El club, los equipos y los horarios que trae cargados la app, y los de las capturas, son ficticios: una simulación para que puedas empezar a probarla. Cámbialos por los de tu club cuando quieras."
+    "demo_note": "El club, los equipos y los horarios que trae cargados la app, y los de las capturas, son ficticios: una simulación para que puedas empezar a probarla. Cámbialos por los de tu club cuando quieras.",
+    "faq": [
+      {
+        "q": "¿Cómo organiza los entrenamientos del club?",
+        "a": "Defines una vez el horario tipo de la temporada, con el campo, día y franja de cada equipo. Cada semana parte de ese horario y solo cambias lo distinto: partidos, festivos o equipos que no entrenan."
+      },
+      {
+        "q": "¿Puedo cargar el horario que ya tengo en Excel?",
+        "a": "Sí. Desde el menú Más, «Cargar horario desde Excel» acepta archivos .xlsx, .xls, .ods o .csv. También hay una plantilla para cargar equipos y campos."
+      },
+      {
+        "q": "¿Cómo envío el horario a los entrenadores?",
+        "a": "La app genera el horario de la semana en PDF, listo para imprimir o enviar, y prepara un mensaje de WhatsApp con los entrenos y los cambios."
+      },
+      {
+        "q": "¿Dónde se guardan los datos?",
+        "a": "En el navegador de cada dispositivo, sin servidor. Con «Copiar datos» haces una copia de seguridad y la pasas a otro móvil u ordenador."
+      }
+    ]
   },
   {
     "slug": "time360",
@@ -118,7 +172,25 @@
         "caption": "Horas reales y coste de cada proyecto, listos para informar al cliente."
       }
     ],
-    "beta": false
+    "beta": false,
+    "faq": [
+      {
+        "q": "¿Cómo calcula lo que me cuesta cada proyecto?",
+        "a": "Con tu nómina neta y tus horas por semana estima tu coste por hora, sin mostrar la nómina. Lo aplica a las horas de cada proyecto y puedes sumar licencias y otros costes."
+      },
+      {
+        "q": "¿Puedo preparar propuestas y presupuestos para clientes?",
+        "a": "Sí. Desde Planificar preparas la propuesta con objetivo, alcance y entregables, con el nombre y el logo de tu empresa, y la sacas en PDF o PowerPoint."
+      },
+      {
+        "q": "¿Tiene en cuenta los festivos?",
+        "a": "Sí. La planificación por fechas usa el calendario laboral de tu comunidad autónoma, y después compara lo planificado con lo real."
+      },
+      {
+        "q": "¿Funciona en varios ordenadores y en equipo?",
+        "a": "Se instala en Windows, Mac y el móvil desde el navegador. Si entras con tu usuario, tienes el mismo histórico en cualquier ordenador y puedes compartir proyectos por email para sumar las horas de todos."
+      }
+    ]
   },
   {
     "slug": "shoplist360",
@@ -147,7 +219,25 @@
         "caption": "La lista del grupo: marca lo comprado y vuelve a añadir lo habitual con un toque."
       }
     ],
-    "beta": false
+    "beta": false,
+    "faq": [
+      {
+        "q": "¿Cómo comparto la lista con mi familia o mi piso?",
+        "a": "Creas un grupo e invitas por WhatsApp. Cada cesta pertenece a un grupo y solo la ven sus miembros, con quién añadió y quién compró cada cosa."
+      },
+      {
+        "q": "¿Funciona sin cobertura en el supermercado?",
+        "a": "Sí. Puedes seguir tachando sin conexión y los cambios se envían solos al volver la cobertura."
+      },
+      {
+        "q": "¿Puede repartir los gastos?",
+        "a": "Sí. Activa «Apuntar precios y repartir gastos», pon el precio de cada producto y la app calcula quién paga a quién. Puedes incluir a personas sin la app."
+      },
+      {
+        "q": "¿Saca los ingredientes de una receta?",
+        "a": "Sí. Pega el enlace de la receta y pulsa «Leer ingredientes»: ajusta las cantidades a las personas que digas y desmarca lo que suele haber en casa."
+      }
+    ]
   },
   {
     "slug": "nextstop360",
@@ -177,7 +267,25 @@
         "caption": "Te avisa una parada antes y con alarma al llegar, aunque te hayas dormido."
       }
     ],
-    "beta": false
+    "beta": false,
+    "faq": [
+      {
+        "q": "¿Qué transporte incluye?",
+        "a": "Metro, tren y autobús de EMT Palma y TIB, el bus a demanda de la EMT y las bicis de BiciPalma, solas o combinadas con bus y metro cuando así llegas antes."
+      },
+      {
+        "q": "¿Me avisa cuando llego a mi parada?",
+        "a": "Sí. Te avisa al acercarte a tu parada. Si se apaga la pantalla, te llegan dos notificaciones: «Prepárate para bajar» una parada antes y «¡Bájate ya!»."
+      },
+      {
+        "q": "¿Hay que descargarla de una tienda de apps?",
+        "a": "No. Es gratis, se instala desde el navegador en menos de un minuto y después se abre como una app más."
+      },
+      {
+        "q": "¿Guarda mi ubicación?",
+        "a": "No. La ubicación se usa en tu dispositivo para calcular la ruta y avisarte en tu parada, y no se guarda."
+      }
+    ]
   },
   {
     "slug": "secretgift360",
@@ -210,6 +318,24 @@
       }
     ],
     "beta": true,
-    "demo_note": "Las personas y los móviles de las capturas son ficticios. Prueba antes con un sorteo de dos o tres amigos."
+    "demo_note": "Las personas y los móviles de las capturas son ficticios. Prueba antes con un sorteo de dos o tres amigos.",
+    "faq": [
+      {
+        "q": "¿Los participantes tienen que instalar algo?",
+        "a": "No. Reciben un WhatsApp con los detalles y un enlace, y ven a quién regalan sin instalar nada ni crear cuenta. Solo quien organiza usa la app."
+      },
+      {
+        "q": "¿Quien organiza ve el resultado del sorteo?",
+        "a": "No. La app sortea sin que nadie vea el resultado, tampoco quien organiza, y cada persona descubre solo a quién le toca."
+      },
+      {
+        "q": "¿Puedo evitar que a alguien le toque su pareja?",
+        "a": "Sí. Con las parejas prohibidas indicas quién no puede tocarle a quién, y puedes copiar el sorteo del año pasado sin repetir parejas."
+      },
+      {
+        "q": "¿Es gratis?",
+        "a": "Sí. Es gratis, sin registro y sin tienda de apps: se instala desde el navegador en menos de un minuto."
+      }
+    ]
   }
 ]

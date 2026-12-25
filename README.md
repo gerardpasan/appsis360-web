@@ -15,7 +15,10 @@ Es una web estática (HTML + CSS), sin dependencias ni paso de compilación en e
 1. Edita `apps.json` (nombre, categoría, color, dirección, textos).
 2. Pon su icono cuadrado en `public/img/<slug>.png`.
 3. Si cambia cómo trata los datos, actualiza `DATOS` en `build.py`.
-4. Ejecuta `python3 build.py` y sube los cambios. Cloudflare publica solo.
+4. Si cambian el nombre, el lema, la categoría o el icono, ejecuta `python3 og_apps.py` para regenerar su imagen para compartir (`public/img/og/<slug>.png`, necesita Pillow).
+5. Ejecuta `python3 build.py` y sube los cambios. Cloudflare publica solo.
+
+Las preguntas frecuentes de cada ficha están en `faq` dentro de `apps.json`: se muestran en la ficha y van también como datos estructurados para Google.
 
 ## Formulario de ideas
 
