@@ -21,8 +21,8 @@ TITULAR = {
 # Cómo trata los datos cada app (resumen para la política de privacidad).
 DATOS = {
     "statbench360": "Los partidos, la plantilla y el histórico se guardan solo en tu dispositivo. Si activas el modo online de un equipo, esos datos se guardan en un servidor de Supabase en la Unión Europea para compartirlos con tu cuerpo técnico.",
-    "cupplan360": "La plantilla, los grupos, los partidos y los planes se guardan solo en tu dispositivo. Si activas la parte online para familias, los datos del torneo que decidas publicar se guardan en Supabase.",
-    "pitchplan360": "Los equipos, horarios y semanas se guardan solo en tu dispositivo. Los PDF y los mensajes de WhatsApp los generas y envías tú.",
+    "cupplan360": "Lo que preparas como entrenador (plantilla, planes de minutos y estadísticas) se guarda solo en tu dispositivo. Si organizas un torneo online, los datos del torneo se guardan en Supabase, en la Unión Europea: categorías, equipos, plantillas con el nombre y el dorsal de cada jugador, partidos, alineaciones, actas y el nombre de los anotadores. El organizador, cada equipo y cada anotador entran con su propio código, que se guarda como huella. El enlace público muestra a cualquiera que lo tenga el calendario, los resultados, los goleadores y la clasificación. Al importar listados desde Excel solo se leen el dorsal, el nombre y el club: no se piden DNI, fechas de nacimiento, teléfonos ni direcciones. Los datos del torneo se conservan hasta que el organizador pide borrarlos.",
+    "pitchplan360": "Los equipos, horarios y semanas se guardan en tu dispositivo, y los PDF y los mensajes de WhatsApp los generas y envías tú. Si creas un club online, se guardan en Supabase, en la Unión Europea, el plan del club, sus copias de seguridad, las peticiones de los entrenadores con su respuesta y el nombre de cada persona con clave de acceso. Solo los ve quien tiene una clave de ese club. Si activas los avisos, se guarda la suscripción de notificaciones de tu navegador para avisarte de peticiones y cambios del club. Los datos del club se conservan hasta que se pide borrarlos.",
     "time360": "Los proyectos, las horas y las propuestas se guardan en tu dispositivo. Si activas la sincronización, se guardan también en tu cuenta de Supabase para tenerlos en varios ordenadores.",
     "shoplist360": "Las listas y cestas compartidas se guardan en Supabase para que los miembros de tu grupo las vean. Si activas los avisos, se guarda la suscripción de notificaciones de tu navegador.",
     "nextstop360": "Tu ubicación se usa en tu dispositivo para calcular la ruta y avisarte en tu parada; no se guarda. Si compartes un viaje en directo, la información del viaje se guarda temporalmente en Supabase para que quien lo sigue pueda verlo. Para mostrar las bicis libres de BiciPalma, la app pide la lista de estaciones al servicio público CityBikes desde tu móvil; no le envía tu ubicación ni tu destino.",
@@ -314,12 +314,23 @@ def build_ideas():
 
 
 def build_privacidad():
-    per_app = "".join(f"<li><b>{e(a['name'])}.</b> {e(DATOS.get(a['slug'], ''))}</li>" for a in apps)
+    per_app = "".join(f"<li id=\"{a['slug']}\"><b>{e(a['name'])}.</b> {e(DATOS.get(a['slug'], ''))}</li>" for a in apps)
     body = f"""<section><div class="wrap doc">
 <h1>Política de privacidad</h1>
 <p>Última actualización: {date.today().strftime('%d/%m/%Y')}</p>
 <h2>Responsable</h2>
 <p>{TITULAR['nombre']}{(', NIF ' + TITULAR['nif']) if TITULAR['nif'] else ''}{(', con domicilio en ' + TITULAR['domicilio']) if TITULAR['domicilio'] else ''}. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2 id="compromiso">Nuestro compromiso</h2>
+<p>En la web y en todas las apps de Appsis360:</p>
+<ul>
+<li>Lo que escribes solo se usa para que la web o la app funcione.</li>
+<li>No vendemos, no cedemos ni compartimos tus datos con nadie para que los use. Los proveedores técnicos que alojan la web y los datos (Cloudflare, GitHub y Supabase) solo los guardan por cuenta nuestra.</li>
+<li>No usamos tus datos para publicidad ni para hacer perfiles de nadie.</li>
+<li>Nunca te contactaremos por usar una app: ni correos, ni llamadas, ni mensajes comerciales. Los avisos que activas son solo de la propia app. Solo te escribiremos si tú nos escribes antes o nos dejas tu email en el formulario de ideas, y solo para responderte.</li>
+<li>Sin cuentas, sin anuncios y sin cookies de seguimiento.</li>
+<li>Lo que se guarda en tu dispositivo es solo tuyo y lo puedes borrar cuando quieras.</li>
+</ul>
+<p>Cada app tiene en su pie un enlace «Privacidad» con este compromiso y lo que guarda esa app.</p>
 <h2>Esta web</h2>
 <p>appsis360.com no usa cookies ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
 <h2 id="contador">Contador de uso</h2>
