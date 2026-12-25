@@ -15,6 +15,7 @@ const APPS = {
   shoplist360: "ShopList360",
   nextstop360: "NextStop360",
   secretgift360: "SecretGift360",
+  paylist360: "PayList360",
 };
 const TIPOS = { idea: "Idea o mejora", fallo: "Algo no funciona", nueva: "App nueva" };
 const ORIGENES = /^https:\/\/((www\.)?appsis360\.com|[\w-]+\.gerard-pasan\.workers\.dev)$|^http:\/\/localhost(:\d+)?$/;

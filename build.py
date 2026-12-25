@@ -27,6 +27,7 @@ DATOS = {
     "shoplist360": "Las listas y cestas compartidas se guardan en Supabase para que los miembros de tu grupo las vean. Si activas los avisos, se guarda la suscripción de notificaciones de tu navegador.",
     "nextstop360": "Tu ubicación se usa en tu dispositivo para calcular la ruta y avisarte en tu parada; no se guarda. Si compartes un viaje en directo, la información del viaje se guarda temporalmente en Supabase para que quien lo sigue pueda verlo. Para mostrar las bicis libres de BiciPalma, la app pide la lista de estaciones al servicio público CityBikes desde tu móvil; no le envía tu ubicación ni tu destino.",
     "secretgift360": "Los nombres, los móviles y el sorteo se guardan solo en el dispositivo de quien organiza. El enlace que envías por WhatsApp lleva dentro, codificados, el nombre del sorteo, los nombres, el resultado y una comprobación de las 4 últimas cifras de cada móvil. El sorteo no pasa por ningún servidor. Al abrir un enlace, el móvil lo recuerda en «Mis sorteos», sin enviarlo a ningún sitio. Si quien organiza abre la votación, los nombres, el regalo que apunta cada uno, las notas y, al llegar al podio, la clasificación se guardan en Supabase, sin teléfonos, y se borran a los 30 días. En la modalidad «Robar el regalo» se guardan allí los nombres y el orden de los turnos, también sin teléfonos y con borrado a los 30 días.",
+    "paylist360": "El evento, los nombres, los importes, los pagos y los justificantes se guardan en Supabase, en un espacio privado, para que cada participante vea lo suyo y quien organiza lo gestione. Los móviles no se suben: se quedan en el dispositivo de quien organiza. Cada participante entra con un enlace personal y ve solo sus datos; los justificantes los ven únicamente quien los sube y quien organiza. No se usan con fines comerciales ni de publicidad, no se ceden a nadie y Appsis360 no contacta con los participantes. Las fotos se reducen en el móvil antes de subirse, sin la ubicación. Todo se borra 90 días después de cerrar la lista; si no se cierra, se cierra sola 60 días después del evento. Quien organiza puede borrarlo antes. Para evitar abusos se guarda durante un día una huella de la conexión, sin la dirección IP.",
 }
 
 apps = json.load(open("apps.json", encoding="utf-8"))
@@ -107,7 +108,7 @@ def build_index():
     body = f"""
 <div class="hero"><div class="wrap">
   <h1>Apps sencillas para <em>tu día a día</em>.</h1>
-  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia, organizar el amigo invisible o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
+  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia, organizar el amigo invisible, saber quién ha pagado un evento o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
   <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="/ideas">Propón una idea</a></div>
   <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
@@ -328,7 +329,7 @@ def build_privacidad():
 <h2>Las apps</h2>
 <p>Las apps de Appsis360 están diseñadas para guardar la mínima información posible. Así trata los datos cada una:</p>
 <ul>{per_app}</ul>
-<p>Cuando una app usa Supabase, los datos se alojan en servidores de la Unión Europea o del Reino Unido (los de ShopList360, NextStop360, Time360 y el contador de uso, en Londres). Solo se usan para que la función que has activado funcione; no se venden ni se ceden a terceros ni se usan para publicidad.</p>
+<p>Cuando una app usa Supabase, los datos se alojan en servidores de la Unión Europea o del Reino Unido (los de ShopList360, NextStop360, Time360, SecretGift360, PayList360 y el contador de uso, en Londres). Solo se usan para que la función que has activado funcione; no se venden ni se ceden a terceros ni se usan para publicidad.</p>
 <h2>Base legal y conservación</h2>
 <p>Tratamos los datos porque los necesitas para usar la función que activas (ejecución del servicio) y los conservamos mientras la uses. Los datos guardados solo en tu dispositivo puedes borrarlos tú en cualquier momento desde la app o borrando los datos del navegador.</p>
 <h2>Tus derechos</h2>

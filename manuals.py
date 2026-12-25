@@ -526,3 +526,118 @@ M["secretgift360"] = {
 <p>La app se actualiza sola: no hay que descargar nada. Si sale «Hay una versión nueva», pulsa <b>Actualizar</b>. Tu grupo y los enlaces ya enviados siguen funcionando. La versión que usas aparece al pie.</p>"""),
 ],
 }
+
+M["paylist360"] = {
+"intro": "Cómo controlar los pagos de un torneo, un viaje o una cena: crear la lista, enviar los enlaces, confirmar pagos y cerrarla.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Abre la app y pulsa <b>+ Nuevo evento</b>. Pon el nombre, la fecha y quién organiza.</li>
+<li>En <b>Qué se paga</b>, escribe los conceptos y su importe. En <b>Cuándo se paga</b>, la fecha límite; si quieres, divídelo en plazos.</li>
+<li>Pulsa <b>Crear evento</b> y después <b>+ Añadir personas</b>.</li>
+<li>Pulsa <b>Enviar los enlaces por WhatsApp</b>: cada persona recibe el suyo.</li>
+<li>Cuando apunten sus pagos, revísalos en <b>Por confirmar</b>.</li>
+</ol>
+<p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie. También puedes <b>probar con un ejemplo</b>, que no envía nada a nadie.</p>
+<p class="tip">La app no mueve dinero. Cada uno paga como siempre, por Bizum, transferencia o en efectivo, y la app lleva la cuenta.</p>"""),
+("instalar", "Instalar la app", """
+<p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps. Solo la necesita quien organiza.</p>
+<p><b>Android</b></p>
+<ol class="howto">
+<li>Abre <a href="https://paylist360.appsis360.com/">paylist360.appsis360.com</a> en <b>Chrome</b>.</li>
+<li>Pulsa el botón amarillo de instalar, arriba. Si no sale, toca el menú <b>⋮</b> y elige <b>Instalar app</b> o <b>Añadir a pantalla de inicio</b>.</li>
+</ol>
+<p><b>iPhone</b></p>
+<ol class="howto">
+<li>Abre la dirección en <b>Safari</b>.</li>
+<li>Toca <b>Compartir</b> y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.</li>
+<li>Crea tus eventos desde el icono: lo que hagas antes en Safari no pasa a la app, salvo con una copia de seguridad.</li>
+</ol>
+<p><b>Ordenador</b></p>
+<ol class="howto">
+<li>En <b>Chrome</b> o <b>Edge</b>, pulsa el icono de instalar de la barra de direcciones. En Safari de Mac, <b>Archivo</b> → <b>Añadir al Dock</b>.</li>
+</ol>
+<p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
+("gente", "Añadir personas", """
+<ul>
+<li>Escribe o pega la lista, con una persona por línea y el móvil si quieres: «Ana 612 345 678».</li>
+<li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
+<li>El móvil es opcional y solo sirve para abrir directamente su chat de WhatsApp. No sale de tu dispositivo. Los que no son españoles van con prefijo: +33, +44…</li>
+<li>La versión gratis admite hasta 20 personas por evento.</li>
+</ul>"""),
+("importes", "Importes y plazos", """
+<ul>
+<li><b>Por defecto, todos pagan lo mismo:</b> la suma de los conceptos.</li>
+<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, pulsa <b>+ Dividir en otro plazo</b>. Cada uno lleva su fecha y su parte del total. Tienen que sumar 100 %.</li>
+<li><b>Tipos de persona:</b> para grupos que pagan otro importe, como acompañantes o entrenadores. Pones cuánto pagan de cada concepto.</li>
+<li><b>Una persona concreta:</b> abre su ficha y pulsa <b>Cambiar</b>. Puedes ponerle un importe propio, por ejemplo un descuento por hermano. Con 0, no paga. La nota solo la ves tú.</li>
+</ul>"""),
+("seguimiento", "Quién ha pagado", """
+<ul>
+<li><b>Al día</b> (verde): lo confirmado cubre lo que tocaba.</li>
+<li><b>Por confirmar</b> (ámbar): lo ha apuntado, pero falta que lo revises.</li>
+<li><b>Vencido</b> (rojo): ha pasado la fecha y falta dinero.</li>
+<li><b>Pendiente</b> (gris): falta dinero, pero aún está en plazo.</li>
+</ul>
+<p>Con los filtros ves solo a quien te interesa. Si alguien ya ha apuntado lo que debía, sale «Por confirmar» aunque haya pasado la fecha, y no se le reclama.</p>"""),
+("confirmar", "Confirmar o rechazar pagos", """
+<ol class="howto">
+<li>Entra en <b>Por confirmar</b> y toca <b>Ver justificante</b>.</li>
+<li>Comprueba en tu banco que el dinero ha llegado. Un justificante no demuestra por sí solo que se haya cobrado.</li>
+<li>Pulsa <b>Confirmar</b>, o <b>Rechazar</b> y escribe el motivo. La persona lo verá en su enlace y podrá apuntarlo de nuevo.</li>
+</ol>
+<ul>
+<li>¿Te has equivocado? Pulsa <b>Deshacer</b> en el aviso o, en la ficha de la persona, <b>Volver a «Por confirmar»</b>.</li>
+<li><b>Si te pagan en efectivo,</b> abre la ficha y pulsa <b>Apuntar un pago</b>: queda confirmado directamente.</li>
+</ul>"""),
+("reclamar", "Enviar enlaces y reclamar", """
+<ul>
+<li><b>Reclamar:</b> en la ficha de una persona o, para todos los vencidos, al final de la lista. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
+<li>La app abre el chat de cada uno, de uno en uno. El botón de enviar lo pulsas tú en WhatsApp.</li>
+<li><b>Si un enlace se ha reenviado a otra persona,</b> pulsa <b>Anular el enlace y crear otro</b> en su ficha y envíale el nuevo.</li>
+</ul>"""),
+("cerrar", "Cerrar la lista", """
+<ul>
+<li>Cuando esté todo pagado, la app te propone <b>Cerrar la lista</b>. También puedes cerrarla cuando lo consideres, aunque falte alguien.</li>
+<li>Con la lista cerrada, los participantes pueden ver sus pagos, pero no apuntar más. Tú puedes seguir confirmando los que estuvieran pendientes.</li>
+<li>Los datos y justificantes se borran a los <b>90 días</b>. La fecha sale en el evento. Hasta entonces puedes pulsar <b>Reabrir la lista</b>.</li>
+<li>Si no la cierras, se cierra sola 60 días después del evento.</li>
+<li>Al cerrarla puedes crear otra: la versión gratis lleva una abierta a la vez.</li>
+</ul>"""),
+("exportar", "Exportar y copia de seguridad", """
+<ul>
+<li><b>Exportar:</b> saca el listado en PDF, con los totales por persona y por concepto y todos los pagos. El Excel llegará con la versión Pro.</li>
+<li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos y los móviles están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador.</li>
+</ul>
+<p class="tip">Quien tenga el archivo de la copia puede gestionar tus eventos. No lo compartas.</p>"""),
+("participantes", "Si participas en un evento", """
+<ol class="howto">
+<li>Abre el enlace que te han enviado. Verás tu total, los plazos y lo que llevas pagado. No hace falta instalar nada.</li>
+<li>Paga como siempre y pulsa <b>Apuntar un pago</b>. Pon el importe, la fecha y cómo has pagado.</li>
+<li>Añade el justificante: una foto o un PDF de hasta 5 MB. Puedes tapar tu número de cuenta.</li>
+<li>El pago queda <b>Por confirmar</b> hasta que lo revisen. Vuelve al mismo enlace para ver cómo está.</li>
+</ol>
+<p class="tip">El enlace es personal: quien lo tenga puede ver tus pagos. No lo reenvíes.</p>"""),
+("datos", "Qué pasa con los datos", """
+<ul>
+<li>Los datos y justificantes solo se usan para llevar los pagos del evento. <b>Nunca con fines comerciales</b>, ni para publicidad, ni se ceden a nadie.</li>
+<li>Appsis360 no se pone en contacto con los participantes.</li>
+<li>Cada participante ve solo lo suyo. Los justificantes los ven quien los sube y quien organiza.</li>
+<li>Se borran solos 90 días después de cerrar la lista. Quien organiza puede borrarlos antes con <b>Borrar evento</b>.</li>
+</ul>
+<p>Más información en la <a href="/privacidad">política de privacidad</a>.</p>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>«Este enlace ya no funciona»:</b> quien organiza ha creado otro, te ha quitado de la lista o los datos ya se han borrado. Pídele el actual.</li>
+<li><b>El justificante no se ha subido:</b> el pago sí está apuntado. Pulsa <b>Añadir justificante</b> en tu pago.</li>
+<li><b>Sin conexión:</b> quien organiza puede seguir trabajando. Los cambios se envían solos al recuperar la conexión. Para apuntar un pago desde un enlace sí hace falta conexión.</li>
+<li><b>«Has cambiado este evento en otro dispositivo»:</b> elige con qué versión te quedas.</li>
+<li><b>No aparecen mis eventos:</b> en iPhone, Safari y la app instalada guardan los datos por separado. Recupéralos con la copia de seguridad.</li>
+</ul>"""),
+("actualizaciones", "Actualizaciones", """
+<ul>
+<li>La app se actualiza sola. Cuando hay una versión nueva, te avisa y puedes ver las novedades.</li>
+<li>Al actualizarse no pierdes tus eventos, y los enlaces que ya enviaste siguen funcionando.</li>
+</ul>"""),
+],
+}

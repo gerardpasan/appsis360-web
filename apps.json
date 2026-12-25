@@ -337,5 +337,56 @@
         "a": "Sí. Es gratis, sin registro y sin tienda de apps: se instala desde el navegador en menos de un minuto."
       }
     ]
+  },
+  {
+    "slug": "paylist360",
+    "name": "PayList360",
+    "category": "Celebraciones",
+    "color": "#5B2C6F",
+    "url": "https://paylist360.appsis360.com/",
+    "tagline": "Controla quién ha pagado y quién falta en tu evento.",
+    "description": "Para quien organiza un torneo, un viaje o una cena y acaba persiguiendo pagos. Pones a la gente, cuánto paga cada uno y los plazos. Cada persona recibe un enlace por WhatsApp, apunta su pago con el justificante y tú lo confirmas. Los participantes no instalan nada.",
+    "features": [
+      "Lista de personas escrita, pegada o desde la agenda del móvil (Android)",
+      "Conceptos, plazos con fecha límite e importes distintos por tipo de persona o para alguien concreto",
+      "Un enlace personal para cada uno: ve solo lo suyo y apunta sus pagos con foto o PDF",
+      "Tú confirmas o rechazas cada pago, y ves de un vistazo quién está al día, por confirmar o vencido",
+      "Reclamar por WhatsApp a quien falta, con el mensaje ya escrito",
+      "Cerrar la lista cuando esté todo pagado o cuando lo decidas",
+      "Listado en PDF con totales por persona y por concepto",
+      "Los datos y justificantes no se usan con fines comerciales y se borran solos"
+    ],
+    "seo_title": "Control de pagos de eventos, torneos y viajes en grupo, gratis",
+    "keywords": "control de pagos, pagos de grupo, cobrar torneo, cobrar viaje en grupo, lista de pagos, justificante de pago, recaudar dinero evento",
+    "shots": [
+      {
+        "src": "img/capturas/paylist360-1.webp",
+        "caption": "El evento de un vistazo: lo confirmado, lo que falta y el estado de cada persona."
+      },
+      {
+        "src": "img/capturas/paylist360-2.webp",
+        "caption": "Lo que ve cada participante en su enlace: su total, sus plazos y sus pagos."
+      }
+    ],
+    "beta": true,
+    "demo_note": "Las personas, los importes y los justificantes de las capturas son ficticios. Prueba antes con el ejemplo que trae la app.",
+    "faq": [
+      {
+        "q": "¿Se paga a través de la app?",
+        "a": "No. Cada uno paga como siempre, por Bizum, transferencia o en efectivo, y lo apunta en su enlace. La app solo lleva la cuenta, y quien organiza confirma cada pago."
+      },
+      {
+        "q": "¿Los participantes tienen que instalar algo?",
+        "a": "No. Reciben un enlace personal por WhatsApp, sin instalar nada ni crear cuenta, y ven solo sus propios datos."
+      },
+      {
+        "q": "¿Qué pasa con los justificantes?",
+        "a": "Solo los ven quien los sube y quien organiza. No se usan con fines comerciales ni para contactar con nadie, y se borran solos 90 días después de cerrar la lista."
+      },
+      {
+        "q": "¿Es gratis?",
+        "a": "Sí. La versión gratis lleva una lista abierta a la vez con hasta 20 personas. Más adelante habrá una versión Pro sin esos límites. Los participantes nunca pagan nada a la app."
+      }
+    ]
   }
 ]
