@@ -528,7 +528,7 @@ M["secretgift360"] = {
 }
 
 M["paylist360"] = {
-"intro": "Cómo controlar los pagos de un torneo, un viaje o una cena: crear la lista, enviar los enlaces, confirmar pagos y cerrarla.",
+"intro": "Cómo controlar los pagos de eventos, torneos, fiestas, viajes de grupo o regalos: crear la lista, enviar los enlaces, confirmar pagos y cerrarla.",
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
