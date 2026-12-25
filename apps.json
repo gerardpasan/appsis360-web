@@ -348,10 +348,12 @@
     "description": "Para quien organiza eventos, torneos, fiestas, viajes de grupo o regalos y acaba persiguiendo pagos. Pones a la gente, cuánto paga cada uno y los plazos. Cada persona recibe un enlace por WhatsApp, apunta su pago con el justificante y tú lo confirmas. Los participantes no instalan nada.",
     "features": [
       "Lista de personas escrita, pegada o desde la agenda del móvil (Android)",
-      "Conceptos, plazos con fecha límite e importes distintos por tipo de persona o para alguien concreto",
+      "Conceptos, plazos con fecha límite en % o en euros, e importes distintos por tipo de persona o para alguien concreto",
       "Un enlace personal para cada uno: ve solo lo suyo y apunta sus pagos con foto o PDF",
       "Tú confirmas o rechazas cada pago, y ves de un vistazo quién está al día, por confirmar o vencido",
       "Reclamar por WhatsApp a quien falta, con el mensaje ya escrito",
+      "Compartir por WhatsApp un PDF con el estado de los pagos, con nombres o solo totales",
+      "Información del evento para los participantes, y notas en personas y pagos",
       "Cerrar la lista cuando esté todo pagado o cuando lo decidas",
       "Listado en PDF y Excel con totales por persona y por concepto, y copiar un evento para el año siguiente",
       "Los datos y justificantes no se usan con fines comerciales y se borran solos"

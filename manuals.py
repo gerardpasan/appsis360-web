@@ -532,7 +532,7 @@ M["paylist360"] = {
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
-<li>Abre la app y pulsa <b>+ Nuevo evento</b>. Pon el nombre, la fecha y quién organiza.</li>
+<li>Abre la app y pulsa <b>+ Nuevo evento</b>. Pon el nombre, la fecha del evento y quién organiza. Si quieres, añade información para los participantes: horarios, lugar, a dónde pagar…</li>
 <li>En <b>Qué se paga</b>, escribe los conceptos y su importe. En <b>Cuándo se paga</b>, la fecha límite; si quieres, divídelo en plazos.</li>
 <li>Pulsa <b>Crear evento</b> y después <b>+ Añadir personas</b>.</li>
 <li>Pulsa <b>Enviar los enlaces por WhatsApp</b>: cada persona recibe el suyo.</li>
@@ -568,9 +568,10 @@ M["paylist360"] = {
 ("importes", "Importes y plazos", """
 <ul>
 <li><b>Por defecto, todos pagan lo mismo:</b> la suma de los conceptos.</li>
-<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, pulsa <b>+ Dividir en otro plazo</b>. Cada uno lleva su fecha y su parte del total. Tienen que sumar 100 %.</li>
+<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, pulsa <b>+ Dividir en otro plazo</b>. Elige <b>Dividir en %</b> o <b>Dividir en euros</b>. En euros pones la cantidad de cada plazo y el último es lo que queda hasta el total de cada persona.</li>
+<li><b>Fecha del evento y fechas de pago:</b> la del evento es el día en que se celebra y sale en el enlace. Las de pago son las de cada plazo.</li>
 <li><b>Tipos de persona:</b> para grupos que pagan otro importe, como acompañantes o entrenadores. Pones cuánto pagan de cada concepto.</li>
-<li><b>Una persona concreta:</b> abre su ficha y pulsa <b>Cambiar</b>. Puedes ponerle un importe propio, por ejemplo un descuento por hermano. Con 0, no paga. La nota solo la ves tú.</li>
+<li><b>Una persona concreta:</b> abre su ficha y pulsa <b>Cambiar</b>. Puedes ponerle un importe propio, por ejemplo un descuento por hermano. Con 0, no paga.</li>
 </ul>"""),
 ("seguimiento", "Quién ha pagado", """
 <ul>
@@ -590,6 +591,22 @@ M["paylist360"] = {
 <li>¿Te has equivocado? Pulsa <b>Deshacer</b> en el aviso o, en la ficha de la persona, <b>Volver a «Por confirmar»</b>.</li>
 <li><b>Si te pagan en efectivo,</b> abre la ficha y pulsa <b>Apuntar un pago</b>: queda confirmado directamente.</li>
 </ul>"""),
+("notas", "Información y notas", """
+<ul>
+<li><b>Información para los participantes</b> (en Conceptos y plazos): un texto breve sobre el evento. Sale en el enlace de cada persona, en el mensaje con el que se lo envías y en el PDF.</li>
+<li><b>Nota de una persona:</b> abre su ficha y pulsa <b>Cambiar</b>. Por defecto solo la ves tú. Si marcas <b>Que la vea en su enlace y salga en el PDF</b>, también la verá ella.</li>
+<li><b>Nota de un pago:</b> se puede añadir al apuntarlo, tanto tú como el participante. La veis los dos.</li>
+</ul>"""),
+("compartir", "Compartir el estado de los pagos", """
+<ol class="howto">
+<li>En el evento, pulsa <b>Compartir PDF por WhatsApp</b>.</li>
+<li>Elige <b>Con nombres</b>, para ver cómo va cada persona, o <b>Solo totales</b>, sin ningún nombre.</li>
+<li>Pulsa <b>Enviar PDF por WhatsApp</b> y elige WhatsApp y el chat en el menú de tu móvil. En el ordenador, el PDF se descarga y lo adjuntas tú.</li>
+</ol>
+<ul>
+<li><b>Enviar solo un texto:</b> manda el resumen escrito, sin PDF.</li>
+</ul>
+<p class="tip">Con nombres, todo el que lo reciba verá lo que ha pagado y lo que debe cada persona. Para un grupo, valora enviar solo los totales.</p>"""),
 ("reclamar", "Enviar enlaces y reclamar", """
 <ul>
 <li><b>Reclamar:</b> en la ficha de una persona o, para todos los vencidos, al final de la lista. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
@@ -612,7 +629,7 @@ M["paylist360"] = {
 </ul>"""),
 ("exportar", "Exportar y copia de seguridad", """
 <ul>
-<li><b>Exportar:</b> saca el listado en PDF o Excel, con los totales por persona y por concepto y todos los pagos.</li>
+<li><b>Exportar:</b> saca el listado en PDF o Excel, con los totales por persona y por concepto y todos los pagos. Tus notas privadas solo salen en el Excel.</li>
 <li><b>Copiar evento:</b> crea otro con la misma gente, conceptos y plazos, sin los pagos. Cambia las fechas y envía los enlaces nuevos.</li>
 <li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos y los móviles están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador.</li>
 </ul>
@@ -629,7 +646,7 @@ M["paylist360"] = {
 <ul>
 <li>Los datos y justificantes solo se usan para llevar los pagos del evento. <b>Nunca con fines comerciales</b>, ni para publicidad, ni se ceden a nadie.</li>
 <li>Appsis360 no se pone en contacto con los participantes.</li>
-<li>Cada participante ve solo lo suyo. Los justificantes los ven quien los sube y quien organiza.</li>
+<li>En su enlace, cada participante ve solo lo suyo. Quien organiza puede compartir un resumen de la lista. Los justificantes los ven quien los sube y quien organiza.</li>
 <li>Se borran solos 90 días después de cerrar la lista. Quien organiza puede borrarlos antes con <b>Borrar evento</b>.</li>
 <li>No se usan para hacer perfiles de nadie. Sin cuentas, sin anuncios y sin cookies de seguimiento.</li>
 <li>Las plantillas que guardas se quedan solo en tu móvil.</li>
