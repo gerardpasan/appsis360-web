@@ -161,6 +161,17 @@ def beta_box(a):
 </div></div>"""
 
 
+def faq_html(a):
+    """Preguntas frecuentes visibles en la ficha (también van como FAQPage en los datos estructurados)."""
+    if not a.get("faq"):
+        return ""
+    items = "".join(f'<div class="faq-item"><h3>{e(f["q"])}</h3><p>{e(f["a"])}</p></div>' for f in a["faq"])
+    return f"""<section style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:26px">Preguntas frecuentes sobre {e(a['name'])}</h2>
+  <div class="faq">{items}</div>
+</div></section>"""
+
+
 def build_app(a):
     feats = "".join(f"<li>{e(f)}</li>" for f in a["features"])
     others = [o for o in apps if o["slug"] != a["slug"] and o["category"] == a["category"]][:3] or \
@@ -201,6 +212,7 @@ def build_app(a):
     <div class="panel"><h3>¿Una idea para {e(a['name'])}?</h3><p style="margin:0 0 14px;color:var(--muted)">Las mejoras salen de lo que proponen quienes la usan.</p><a class="btn btn-dark" href="/ideas?app={a['slug']}">Propón una mejora</a></div>
   </aside>
 </div></section>
+{faq_html(a)}
 <section style="padding-top:0"><div class="wrap">
   <h2 style="font-size:26px">También te puede interesar</h2>
   <div class="grid" style="margin-top:20px">{"".join(card(o, '../../') for o in others)}</div>
@@ -218,9 +230,15 @@ def build_app(a):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
             {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{DOMINIO}/apps/{a['slug']}/"}]}]}
+    if a.get("faq"):
+        ld["@graph"].append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+            for f in a["faq"]]})
+    og = f"img/og/{a['slug']}.png"
     return page(f"{a['name']} · {a['seo_title']} | Appsis360",
                 f"{a['name']}: {a['tagline']} {a['description'][:110].rsplit(' ', 1)[0]}…",
-                body, depth=2, path=f"apps/{a['slug']}/", ld=ld)
+                body, depth=2, path=f"apps/{a['slug']}/", ld=ld,
+                image=og if os.path.exists(f"public/{og}") else "img/og.png")
 
 
 def build_manual(a):

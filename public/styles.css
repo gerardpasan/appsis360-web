@@ -184,3 +184,9 @@ footer .brand{color:var(--ink);font-size:18px}
  .doc table.ref.ref-ej td:nth-child(3)::before{content:"Ejemplo: "}
  .doc table.ref.ref-def td:nth-child(3)::before{content:"Si se deja vacío: "}
 }
+/* Preguntas frecuentes de cada ficha */
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+@media (max-width:820px){.faq{grid-template-columns:1fr}}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.faq-item h3{margin:0 0 8px;font-size:17px;color:var(--ink)}
+.faq-item p{margin:0;color:var(--muted);line-height:1.55}
