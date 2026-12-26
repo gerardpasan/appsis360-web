@@ -679,6 +679,13 @@ M["paylist360"] = {
 <li><b>En iPhone,</b> si usas la app instalada, copia el enlace, ábrela y pulsa <b>Me han invitado a gestionar un evento</b>.</li>
 </ul>
 <p class="tip">Invita solo a personas de confianza: verán los nombres, los pagos y los justificantes de todos.</p>"""),
+("viajes", "Viajes: antes y durante", """
+<ul>
+<li><b>Antes de salir,</b> usa PayList360 para reunir el dinero: hotel, autobús, inscripción…</li>
+<li><b>Durante el viaje,</b> usa <a href="/apps/shoplist360/">ShopList360</a> para repartir lo que surja: gasolina, peajes, entradas… Crea una cesta de <b>Gastos de viaje</b>, invita al grupo y la app calcula quién paga a quién.</li>
+<li>Si tu evento parece un viaje, la app te lo propone cuando se acerca la fecha o cuando está todo pagado. También está en <b>Más opciones</b> → <b>Repartir gastos del viaje</b>.</li>
+</ul>
+<p class="tip">Es solo un enlace: PayList360 no pasa a ShopList360 ningún dato de tu evento.</p>"""),
 ("reclamar", "Enviar enlaces y recordar pagos", """
 <ul>
 <li><b>Recordar el pago:</b> en la ficha de una persona o, para todos los que van con retraso, en <b>Ahora toca</b>. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>

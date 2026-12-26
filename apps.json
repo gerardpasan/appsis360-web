@@ -194,6 +194,7 @@
   },
   {
     "slug": "shoplist360",
+    "combina": {"app": "paylist360", "texto": "¿Hay que reunir el dinero antes del viaje o de la fiesta? Con PayList360 cada persona recibe un enlace por WhatsApp, ve lo que le toca y avisa cuando ha pagado. Después, los gastos del camino los repartes con ShopList360."},
     "name": "ShopList360",
     "category": "Hogar",
     "color": "#2E6B4F",
@@ -355,6 +356,7 @@
   },
   {
     "slug": "paylist360",
+    "combina": {"app": "shoplist360", "texto": "¿Organizas un viaje en grupo? Con PayList360 recaudas antes de salir: hotel, autobús, inscripción. Con ShopList360 repartís lo que se gasta por el camino: gasolina, entradas o la compra, en cualquier moneda, y la app dice quién paga a quién."},
     "name": "PayList360",
     "category": "Celebraciones",
     "color": "#5B2C6F",

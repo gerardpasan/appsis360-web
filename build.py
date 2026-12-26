@@ -173,6 +173,19 @@ def faq_html(a):
 </div></section>"""
 
 
+def combina_html(a):
+    """Otra app de la familia que complementa a esta: cuándo usar cada una."""
+    c = a.get("combina")
+    if not c:
+        return ""
+    o = next(x for x in apps if x["slug"] == c["app"])
+    return f"""<section style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:26px">Va bien con {e(o['name'])}</h2>
+  <p class="lead">{e(c['texto'])}</p>
+  <p><a class="btn btn-dark" href="/apps/{o['slug']}/">Ver {e(o['name'])}</a></p>
+</div></section>"""
+
+
 def build_app(a):
     feats = "".join(f"<li>{e(f)}</li>" for f in a["features"])
     others = [o for o in apps if o["slug"] != a["slug"] and o["category"] == a["category"]][:3] or \
@@ -213,6 +226,7 @@ def build_app(a):
     <div class="panel"><h3>¿Una idea para {e(a['name'])}?</h3><p style="margin:0 0 14px;color:var(--muted)">Las mejoras salen de lo que proponen quienes la usan.</p><a class="btn btn-dark" href="/ideas?app={a['slug']}">Propón una mejora</a></div>
   </aside>
 </div></section>
+{combina_html(a)}
 {faq_html(a)}
 <section style="padding-top:0"><div class="wrap">
   <h2 style="font-size:26px">También te puede interesar</h2>
