@@ -347,7 +347,7 @@ M["nextstop360"] = {
 <p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla. Si la instalaste antes del 19 de diciembre de 2026 desde gerardpasan.github.io, desinstálala y vuelve a instalarla desde nextstop360.appsis360.com: para el móvil son dos apps distintas.</p>"""),
 ("ir", "Ir a un sitio", """
 <ol class="howto">
-<li>En «¿A dónde vas?», escribe un <b>lugar, parada o estación</b>, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…).</li>
+<li>En «¿A dónde vas?», escribe <b>cualquier dirección</b> de Mallorca (por ejemplo, «Carrer d'Aragó 215»), un lugar, una parada o una estación, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…). Si la dirección no sale mientras escribes, pulsa <b>Intro</b> para buscarla con más detalle.</li>
 <li>El punto de partida es <b>tu ubicación</b>; puedes cambiarlo.</li>
 <li>La app te recomienda la mejor opción en EMT Palma, TIB, metro, tren o BiciPalma, con transbordos o un tramo en bici si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
 <li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
@@ -397,6 +397,7 @@ M["nextstop360"] = {
 </ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
+<li><b>No encuentra una dirección:</b> escríbela con calle y número y pulsa <b>Intro</b>. Si sigue sin salir, busca un lugar cercano o márcala con <b>Elegir en el mapa</b>. La búsqueda solo incluye Mallorca.</li>
 <li><b>No salen opciones en bici:</b> la bici solo se propone en Palma, si hay una estación de BiciPalma a unos minutos andando del origen y del destino, y si así llegas antes. Comprueba también que el interruptor <b>Incluir BiciPalma en las rutas</b> esté encendido.</li>
 <li><b>«Ahora no podemos ver las bicis libres»:</b> no se ha podido consultar cuántas bicis hay en este momento. Las opciones salen igual, pero comprueba las bicis en la app de BiciPalma antes de ir.</li>
 <li><b>El enlace de un viaje compartido se abre en el navegador:</b> en Android, ve a Ajustes → Aplicaciones → NextStop360 → Abrir de forma predeterminada y activa los enlaces compatibles. En iPhone, copia el enlace y, en la app, toca «¿Te han compartido un viaje? Ábrelo aquí» → «Pegar el enlace copiado».</li>
