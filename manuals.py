@@ -594,7 +594,7 @@ M["paylist360"] = {
 ("importes", "Importes y plazos", """
 <ul>
 <li><b>Por defecto, todos pagan lo mismo:</b> la suma de los conceptos.</li>
-<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, pulsa <b>+ Dividir en otro plazo</b>. Elige <b>Dividir en %</b> o <b>Dividir en euros</b>. En euros pones la cantidad de cada plazo y el último es lo que queda hasta el total de cada persona.</li>
+<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, elige en cuántos pagos se divide: 2, 3, 4… Se reparte a partes iguales y puedes cambiar cualquier importe. La app te dice cuánto falta o sobra. También puedes repartirlo en %. Si alguien paga un total distinto, se le ajusta el último pago.</li>
 <li><b>Fecha del evento y fechas de pago:</b> la del evento es el día en que se celebra y sale en el enlace. Las de pago son las de cada plazo.</li>
 <li><b>Tipos de persona:</b> para grupos que pagan otro importe, como acompañantes o entrenadores. Pones cuánto pagan de cada concepto.</li>
 <li><b>Una persona concreta:</b> abre su ficha y pulsa <b>Cambiar</b>. Puedes ponerle un importe propio, por ejemplo un descuento por hermano. Con 0, no paga.</li>
