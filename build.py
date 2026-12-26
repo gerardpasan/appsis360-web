@@ -261,7 +261,7 @@ def build_manual(a):
     toc = "".join(f'<a href="#{sid}">{e(tit)}</a>' for sid, tit, _ in m["sections"])
     secs = "".join(f'<h2 id="{sid}">{e(tit)}</h2>{body}' for sid, tit, body in m["sections"])
     body = f"""<section><div class="wrap doc">
-<a class="crumb" href="/apps/{a['slug']}/">← {e(a['name'])}</a>
+<a class="crumb" href="/apps/{a['slug']}/">← Volver a {e(a['name'])}</a>
 <h1 style="margin-top:12px">Manual de {e(a['name'])}</h1>
 <p class="lead">{e(m['intro'])}</p>
 <p><a class="btn btn-gold" href="{a['url']}">Abrir {e(a['name'])} →</a></p>
@@ -277,6 +277,8 @@ def build_manual(a):
 def build_soporte():
     rows = "".join(f'<li><a href="/apps/{a["slug"]}/">{e(a["name"])}</a> · <a href="/apps/{a["slug"]}/manual/">manual de uso</a> · <a href="{a["url"]}">abrir</a></li>' for a in apps)
     body = f"""<section><div class="wrap doc">
+<a class="crumb" href="/">← Volver al inicio</a>
+
 <h1>Soporte</h1>
 <p class="lead">Cómo cuidamos las apps y cómo puedes ayudarnos a mejorarlas.</p>
 <h2>Cómo funciona</h2>
@@ -301,6 +303,8 @@ def build_ideas():
     opts = '<option value="general">Appsis360 en general / una app nueva</option>' + "".join(
         f'<option value="{a["slug"]}">{e(a["name"])}</option>' for a in apps)
     body = f"""<section><div class="wrap doc">
+<a class="crumb" href="/">← Volver al inicio</a>
+
 <h1>Propón una idea</h1>
 <p class="lead">¿Echas algo en falta, has encontrado un fallo o tienes la idea para una app nueva? Cuéntanoslo. Leemos todas las propuestas y nos ayudan a decidir qué mejorar.</p>
 <form id="ideaForm" class="form" method="post" action="/api/ideas" novalidate>
@@ -330,6 +334,8 @@ def build_ideas():
 def build_privacidad():
     per_app = "".join(f"<li id=\"{a['slug']}\"><b>{e(a['name'])}.</b> {e(DATOS.get(a['slug'], ''))}</li>" for a in apps)
     body = f"""<section><div class="wrap doc">
+<a class="crumb" href="/">← Volver al inicio</a>
+
 <h1>Política de privacidad</h1>
 <p>Última actualización: {date.today().strftime('%d/%m/%Y')}</p>
 <h2>Responsable</h2>
@@ -365,6 +371,8 @@ def build_privacidad():
 
 def build_legal():
     body = f"""<section><div class="wrap doc">
+<a class="crumb" href="/">← Volver al inicio</a>
+
 <h1>Aviso legal</h1>
 <h2>Titular</h2>
 <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI), se informa de que appsis360.com pertenece a:</p>

@@ -190,3 +190,11 @@ footer .brand{color:var(--ink);font-size:18px}
 .faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
 .faq-item h3{margin:0 0 8px;font-size:17px;color:var(--ink)}
 .faq-item p{margin:0;color:var(--muted);line-height:1.55}
+
+/* Enlaces «← Volver»: grandes y fáciles de tocar */
+a.crumb{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px 6px 10px;margin-left:-10px;border-radius:12px;font-size:1rem;font-weight:600;text-decoration:none}
+a.crumb:hover,a.crumb:focus-visible{background:rgba(127,127,127,.15)}
+
+/* Enlaces «← Volver»: grandes y fáciles de tocar */
+a.crumb{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px 6px 10px;margin-left:-10px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none}
+a.crumb:hover,a.crumb:focus-visible{background:rgba(127,127,127,.15)}
