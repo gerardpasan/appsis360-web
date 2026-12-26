@@ -369,6 +369,7 @@
       "Datos para el ingreso u otras indicaciones en el enlace de cada persona, con botón para copiarlos",
       "Dar por pagado a quien no tiene móvil o cuando tú lo decidas",
       "Aviso en tu móvil cuando alguien apunta un pago o te contesta",
+        "Llevar el evento entre varios: tú decides quién solo mira, quién confirma pagos y quién lo cambia todo",
       "El participante puede decir que ya pagó o que no va a pagar, con un comentario",
       "Reclamar por WhatsApp a quien falta, con el mensaje ya escrito",
       "Compartir por WhatsApp un PDF con el estado de los pagos, con nombres, solo los pendientes o solo totales",
@@ -387,6 +388,10 @@
       {
         "src": "img/capturas/paylist360-2.webp",
         "caption": "Lo que ve cada participante en su enlace: su total, sus plazos y sus pagos."
+      },
+      {
+        "src": "img/capturas/paylist360-3.webp",
+        "caption": "Gestión compartida: quién lleva el evento contigo, con qué permiso y qué ha hecho."
       }
     ],
     "beta": true,
@@ -401,8 +406,12 @@
         "a": "No. Reciben un enlace personal por WhatsApp, sin instalar nada ni crear cuenta, y ven solo sus propios datos."
       },
       {
+        "q": "¿Podemos llevar el evento entre varios?",
+        "a": "Sí. Invitas a quien quieras con un enlace, sin crear cuentas, y eliges si solo mira, confirma pagos o también cambia personas e importes. Se ve quién ha hecho cada cosa y puedes quitar el acceso cuando quieras."
+      },
+      {
         "q": "¿Qué pasa con los justificantes?",
-        "a": "Solo los ven quien los sube y quien organiza. No se usan con fines comerciales ni para contactar con nadie, y se borran solos 90 días después de cerrar la lista."
+        "a": "Solo los ven quien los sube, quien organiza y las personas con las que comparte la gestión. No se usan con fines comerciales ni para contactar con nadie, y se borran solos 90 días después de cerrar la lista."
       },
       {
         "q": "¿Es gratis?",

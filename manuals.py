@@ -588,7 +588,7 @@ M["paylist360"] = {
 <ul>
 <li>Escribe o pega la lista, con una persona por línea y el móvil si quieres: «Ana 612 345 678».</li>
 <li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
-<li>El móvil es opcional y solo sirve para abrir directamente su chat de WhatsApp. No sale de tu dispositivo. Los que no son españoles van con prefijo: +33, +44…</li>
+<li>El móvil es opcional y solo sirve para abrir directamente su chat de WhatsApp. Se queda en tu dispositivo; si compartes la gestión del evento, se guarda cifrado para que solo lo lean quienes lo gestionan contigo. Los que no son españoles van con prefijo: +33, +44…</li>
 <li>Caben hasta 150 personas por evento.</li>
 </ul>"""),
 ("importes", "Importes y plazos", """
@@ -627,7 +627,7 @@ M["paylist360"] = {
 <ul>
 <li><b>Información para los participantes</b> (en Conceptos y plazos): un texto breve sobre el evento. Sale en el enlace de cada persona, en el mensaje con el que se lo envías y en el PDF.</li>
 <li><b>Cómo pagar</b> (en Conceptos y plazos): tu cuenta, tu Bizum, a quién dar el efectivo o cualquier otra indicación. Sale en el enlace de cada persona, con un botón para copiarlo, y en los mensajes que envías. No sale en el PDF. Repasa bien el número de cuenta.</li>
-<li><b>Nota de una persona:</b> abre su ficha y pulsa <b>Cambiar</b>. Por defecto solo la ves tú. Si marcas <b>Que la vea en su enlace y salga en el PDF</b>, también la verá ella.</li>
+<li><b>Nota de una persona:</b> abre su ficha y pulsa <b>Cambiar</b>. Por defecto solo la veis quienes gestionáis el evento. Si marcas <b>Que la vea en su enlace y salga en el PDF</b>, también la verá ella.</li>
 <li><b>Nota de un pago:</b> se puede añadir al apuntarlo, tanto tú como el participante. La veis los dos.</li>
 </ul>"""),
 ("avisos", "Avisos en tu móvil", """
@@ -652,6 +652,28 @@ M["paylist360"] = {
 <li><b>Enviar solo un texto:</b> manda el resumen escrito, sin PDF.</li>
 </ul>
 <p class="tip">Con nombres, todo el que lo reciba verá lo que ha pagado y lo que debe cada persona. Para un grupo, valora enviar solo los totales.</p>"""),
+("compartida", "Gestionar el evento con otros", """
+<p>Varias personas pueden llevar el mismo evento, cada una desde su dispositivo y sin crear cuentas.</p>
+<ol class="howto">
+<li>En el evento, pulsa <b>Gestionar con otros</b> y después <b>+ Invitar a alguien</b>.</li>
+<li>Escribe su nombre y elige qué puede hacer.</li>
+<li>Envíale la invitación en un chat privado, nunca en un grupo. Vale para un solo dispositivo y caduca en 7 días.</li>
+<li>Esa persona abre el enlace y pulsa <b>Unirme</b>. El evento aparece en su app.</li>
+</ol>
+<ul>
+<li><b>Solo ver:</b> ve la lista, los pagos y los justificantes. No cambia nada ni ve los móviles.</li>
+<li><b>Ayudante:</b> confirma, rechaza y apunta pagos, contesta y reclama por WhatsApp.</li>
+<li><b>Gestor:</b> todo lo anterior y, además, personas, importes, plazos y datos para el ingreso.</li>
+<li><b>Solo quien organiza</b> puede cerrar, reabrir o borrar el evento e invitar a otros. Se puede compartir con 10 personas.</li>
+</ul>
+<ul>
+<li><b>Cambios a la vez:</b> se juntan solos. Si dos personas cambian el mismo dato, queda el último que se envía. Con la app abierta, los cambios de los demás llegan en unos segundos.</li>
+<li><b>Quién hizo qué:</b> cada pago dice quién lo confirmó, y en <b>Gestión compartida</b> está el historial.</li>
+<li><b>Avisos:</b> cada persona los activa en su dispositivo.</li>
+<li><b>Quitar el acceso:</b> en <b>Gestión compartida</b>, pulsa <b>Quitar acceso</b>. El evento desaparece de su app cuando la abra con conexión. Lo que ya haya visto o copiado, como los enlaces de los participantes, no se puede borrar. Si no te fías, crea enlaces nuevos en la ficha de cada persona.</li>
+<li><b>En iPhone,</b> si usas la app instalada, copia el enlace, ábrela y pulsa <b>Me han invitado a gestionar un evento</b>.</li>
+</ul>
+<p class="tip">Invita solo a personas de confianza: verán los nombres, los pagos y los justificantes de todos.</p>"""),
 ("reclamar", "Enviar enlaces y reclamar", """
 <ul>
 <li><b>Reclamar:</b> en la ficha de una persona o, para todos los vencidos, al final de la lista. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
@@ -676,7 +698,7 @@ M["paylist360"] = {
 <ul>
 <li><b>Exportar:</b> saca el listado en PDF o Excel, con los totales por persona y por concepto y todos los pagos. Tus notas privadas solo salen en el Excel.</li>
 <li><b>Copiar evento:</b> crea otro con la misma gente, conceptos y plazos, sin los pagos. Cambia las fechas y envía los enlaces nuevos.</li>
-<li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos y los móviles están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador.</li>
+<li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador. Si compartes un evento, guarda una copia nueva después: la anterior no lleva la llave de los móviles cifrados.</li>
 </ul>
 <p class="tip">Quien tenga el archivo de la copia puede gestionar tus eventos. No lo compartas.</p>"""),
 ("participantes", "Si participas en un evento", """
@@ -692,7 +714,7 @@ M["paylist360"] = {
 <ul>
 <li>Los datos y justificantes solo se usan para llevar los pagos del evento. <b>Nunca con fines comerciales</b>, ni para publicidad, ni se ceden a nadie.</li>
 <li>Appsis360 no se pone en contacto con los participantes.</li>
-<li>En su enlace, cada participante ve solo lo suyo. Quien organiza puede compartir un resumen de la lista. Los justificantes los ven quien los sube y quien organiza.</li>
+<li>En su enlace, cada participante ve solo lo suyo. Quien organiza puede compartir un resumen de la lista. Los justificantes los ven quien los sube, quien organiza y las personas con las que comparte la gestión.</li>
 <li>Se borran solos 90 días después de cerrar la lista. Quien organiza puede borrarlos antes con <b>Borrar evento</b>.</li>
 <li>No se usan para hacer perfiles de nadie. Sin cuentas, sin anuncios y sin cookies de seguimiento.</li>
 <li>Las plantillas que guardas se quedan solo en tu móvil.</li>
@@ -703,7 +725,9 @@ M["paylist360"] = {
 <li><b>«Este enlace ya no funciona»:</b> quien organiza ha creado otro, te ha quitado de la lista o los datos ya se han borrado. Pídele el actual.</li>
 <li><b>El justificante no se ha subido:</b> el pago sí está apuntado. Pulsa <b>Añadir justificante</b> en tu pago.</li>
 <li><b>Sin conexión:</b> quien organiza puede seguir trabajando. Los cambios se envían solos al recuperar la conexión. Para apuntar un pago desde un enlace sí hace falta conexión.</li>
-<li><b>«Has cambiado este evento en otro dispositivo»:</b> elige con qué versión te quedas.</li>
+<li><b>«Este evento se ha cambiado a la vez en dos sitios»:</b> sale pocas veces, cuando los cambios no se pueden juntar. Elige con qué versión te quedas.</li>
+<li><b>«Esta invitación ya no vale» o «ya se ha usado»:</b> pide otra a quien organiza.</li>
+<li><b>«Faltan los móviles y los enlaces»:</b> recupera una copia de seguridad más reciente o pide otra invitación.</li>
 <li><b>No aparecen mis eventos:</b> en iPhone, Safari y la app instalada guardan los datos por separado. Recupéralos con la copia de seguridad.</li>
 </ul>"""),
 ("actualizaciones", "Actualizaciones", """
