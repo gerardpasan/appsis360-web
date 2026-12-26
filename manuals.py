@@ -558,12 +558,18 @@ M["paylist360"] = {
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
-<li>Abre la app y pulsa <b>+ Nuevo evento</b>. Pon el nombre, la fecha del evento y quién organiza. Si quieres, añade información para los participantes: horarios, lugar, a dónde pagar…</li>
-<li>En <b>Qué se paga</b>, escribe los conceptos y su importe. En <b>Cuándo se paga</b>, la fecha límite; si quieres, divídelo en plazos.</li>
+<li>Abre la app y pulsa <b>+ Nuevo evento</b>. Pon el nombre, el día y tu nombre.</li>
+<li>Escribe cuánto paga cada persona y hasta cuándo. Si quieres, divídelo en varios pagos y pon tu cuenta o tu Bizum.</li>
 <li>Pulsa <b>Crear evento</b> y después <b>+ Añadir personas</b>.</li>
 <li>Pulsa <b>Enviar los enlaces por WhatsApp</b>: cada persona recibe el suyo.</li>
 <li>Cuando apunten sus pagos, revísalos en <b>Por confirmar</b>.</li>
 </ol>
+<ul>
+<li><b>Ahora toca:</b> al abrir un evento, la app te dice qué hay que hacer en ese momento: revisar pagos, enviar enlaces o recordar un pago.</li>
+<li><b>Más opciones:</b> ahí está todo lo demás: importes, gestión con otros, PDF y Excel, copiar, cerrar o borrar.</li>
+<li><b>Ideas:</b> en el inicio verás un plan que cambia con la época del año. Pulsa <b>Organizarlo</b> y se abre un evento con el nombre puesto, o <b>Otra idea</b> para ver más.</li>
+<li><b>Volver:</b> está siempre arriba a la izquierda. Si tienes cambios sin guardar, te avisa antes de salir.</li>
+</ul>
 <p class="tip">La primera vez verás un <b>recorrido</b> de 5 pasos. Para repetirlo, pulsa «Recorrido» al pie. También puedes <b>probar con un ejemplo</b>, que no envía nada a nadie.</p>
 <p class="tip">La app no mueve dinero. Cada uno paga como siempre, por Bizum, transferencia o en efectivo, y la app lleva la cuenta.</p>"""),
 ("instalar", "Instalar la app", """
@@ -594,9 +600,9 @@ M["paylist360"] = {
 ("importes", "Importes y plazos", """
 <ul>
 <li><b>Por defecto, todos pagan lo mismo:</b> la suma de los conceptos.</li>
-<li><b>Plazos:</b> en <b>Conceptos y plazos</b>, elige en cuántos pagos se divide: 2, 3, 4… Se reparte a partes iguales y puedes cambiar cualquier importe. La app te dice cuánto falta o sobra. También puedes repartirlo en %. Si alguien paga un total distinto, se le ajusta el último pago.</li>
+<li><b>Plazos:</b> en <b>Más opciones</b> → <b>Cambiar importes y fechas</b>, elige en cuántos pagos se divide: 2, 3, 4… Se reparte a partes iguales y puedes cambiar cualquier importe. La app te dice cuánto falta o sobra. También puedes repartirlo en %. Si alguien paga un total distinto, se le ajusta el último pago.</li>
 <li><b>Fecha del evento y fechas de pago:</b> la del evento es el día en que se celebra y sale en el enlace. Las de pago son las de cada plazo.</li>
-<li><b>Tipos de persona:</b> para grupos que pagan otro importe, como acompañantes o entrenadores. Pones cuánto pagan de cada concepto.</li>
+<li><b>Tipos de persona:</b> para grupos que pagan otro importe, como acompañantes o entrenadores. Están en «Más detalles». Pones cuánto pagan de cada concepto.</li>
 <li><b>Una persona concreta:</b> abre su ficha y pulsa <b>Cambiar</b>. Puedes ponerle un importe propio, por ejemplo un descuento por hermano. Con 0, no paga.</li>
 </ul>"""),
 ("seguimiento", "Quién ha pagado", """
@@ -608,8 +614,8 @@ M["paylist360"] = {
 </ul>
 <p>En la lista ves, en cada persona, una barra con lo que lleva y una etiqueta por pago: <b>✓</b> confirmado, <b>…</b> por confirmar y <b>✕</b> rechazado. Toca a la persona para ver todos sus pagos, justificantes y comentarios.</p>
 <ul>
-<li><b>Filtros:</b> pendientes de pago, vencidos, por confirmar, al día, todo pagado y con comentarios.</li>
-<li><b>Sacar esta lista:</b> con un filtro puesto, comparte o descarga solo a esas personas.</li>
+<li><b>Filtrar:</b> pulsa el botón que hay encima de la lista y elige: pendientes de pago, vencidos, por confirmar, al día, todo pagado y con comentarios.</li>
+<li><b>Compartir esta lista:</b> con un filtro puesto, comparte o descarga solo a esas personas.</li>
 </ul>
 <p> Si alguien ya ha apuntado lo que debía, sale «Por confirmar» aunque haya pasado la fecha, y no se le reclama.</p>"""),
 ("confirmar", "Confirmar o rechazar pagos", """
@@ -620,13 +626,12 @@ M["paylist360"] = {
 </ol>
 <ul>
 <li>¿Te has equivocado? Pulsa <b>Deshacer</b> en el aviso o, en la ficha de la persona, <b>Volver a «Por confirmar»</b>.</li>
-<li><b>Dar por pagado:</b> en la ficha de la persona, para quien no tiene móvil o cuando así lo consideres. Eliges todo lo que falta o solo hasta el plazo que toca. Se puede quitar después.</li>
-<li><b>Si te pagan en efectivo,</b> abre la ficha y pulsa <b>Apuntar un pago</b>: queda confirmado directamente.</li>
+<li><b>Ha pagado:</b> en la ficha de la persona, para apuntarlo tú: si te paga en efectivo, no tiene móvil o así lo consideras. Eliges todo, solo el plazo que toca u otra cantidad. Queda confirmado directamente y se puede quitar después.</li>
 </ul>"""),
 ("notas", "Información y notas", """
 <ul>
-<li><b>Información para los participantes</b> (en Conceptos y plazos): un texto breve sobre el evento. Sale en el enlace de cada persona, en el mensaje con el que se lo envías y en el PDF.</li>
-<li><b>Cómo pagar</b> (en Conceptos y plazos): tu cuenta, tu Bizum, a quién dar el efectivo o cualquier otra indicación. Sale en el enlace de cada persona, con un botón para copiarlo, y en los mensajes que envías. No sale en el PDF. Repasa bien el número de cuenta.</li>
+<li><b>Información para los participantes</b> (al crear el evento o en Cambiar importes y fechas, dentro de «Más detalles»): un texto breve sobre el evento. Sale en el enlace de cada persona, en el mensaje con el que se lo envías y en el PDF.</li>
+<li><b>Cómo pagar</b> (al crear el evento o en Cambiar importes y fechas): tu cuenta, tu Bizum, a quién dar el efectivo o cualquier otra indicación. Sale en el enlace de cada persona, con un botón para copiarlo, y en los mensajes que envías. No sale en el PDF. Repasa bien el número de cuenta.</li>
 <li><b>Nota de una persona:</b> abre su ficha y pulsa <b>Cambiar</b>. Por defecto solo la veis quienes gestionáis el evento. Si marcas <b>Que la vea en su enlace y salga en el PDF</b>, también la verá ella.</li>
 <li><b>Nota de un pago:</b> se puede añadir al apuntarlo, tanto tú como el participante. La veis los dos.</li>
 </ul>"""),
@@ -644,7 +649,7 @@ M["paylist360"] = {
 </ul>"""),
 ("compartir", "Compartir el estado de los pagos", """
 <ol class="howto">
-<li>En el evento, pulsa <b>Compartir PDF por WhatsApp</b>.</li>
+<li>En el evento, pulsa <b>Compartir</b>.</li>
 <li>Elige <b>Con nombres</b>, para ver cómo va cada persona, o <b>Solo totales</b>, sin ningún nombre. Con nombres puedes sacar a todos o solo a los pendientes, los vencidos, los que faltan por confirmar o los que van al día.</li>
 <li>Pulsa <b>Enviar PDF por WhatsApp</b> y elige WhatsApp y el chat en el menú de tu móvil. En el ordenador, el PDF se descarga y lo adjuntas tú.</li>
 </ol>
@@ -655,7 +660,7 @@ M["paylist360"] = {
 ("compartida", "Gestionar el evento con otros", """
 <p>Varias personas pueden llevar el mismo evento, cada una desde su dispositivo y sin crear cuentas.</p>
 <ol class="howto">
-<li>En el evento, pulsa <b>Gestionar con otros</b> y después <b>+ Invitar a alguien</b>.</li>
+<li>En el evento, pulsa <b>Más opciones</b> → <b>Gestionar con otros</b> y después <b>+ Invitar a alguien</b>.</li>
 <li>Escribe su nombre y elige qué puede hacer.</li>
 <li>Envíale la invitación en un chat privado, nunca en un grupo. Vale para un solo dispositivo y caduca en 7 días.</li>
 <li>Esa persona abre el enlace y pulsa <b>Unirme</b>. El evento aparece en su app.</li>
@@ -674,41 +679,41 @@ M["paylist360"] = {
 <li><b>En iPhone,</b> si usas la app instalada, copia el enlace, ábrela y pulsa <b>Me han invitado a gestionar un evento</b>.</li>
 </ul>
 <p class="tip">Invita solo a personas de confianza: verán los nombres, los pagos y los justificantes de todos.</p>"""),
-("reclamar", "Enviar enlaces y reclamar", """
+("reclamar", "Enviar enlaces y recordar pagos", """
 <ul>
-<li><b>Reclamar:</b> en la ficha de una persona o, para todos los vencidos, al final de la lista. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
+<li><b>Recordar el pago:</b> en la ficha de una persona o, para todos los que van con retraso, en <b>Ahora toca</b>. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
 <li>La app abre el chat de cada uno, de uno en uno. El botón de enviar lo pulsas tú en WhatsApp.</li>
-<li><b>Si un enlace se ha reenviado a otra persona,</b> pulsa <b>Anular el enlace y crear otro</b> en su ficha y envíale el nuevo.</li>
+<li><b>Si un enlace se ha reenviado a otra persona,</b> abre su ficha y pulsa <b>Más opciones</b> → <b>Anular el enlace y crear otro</b>. Después envíale el nuevo.</li>
 </ul>"""),
 ("cerrar", "Cerrar la lista", """
 <ul>
-<li>Cuando esté todo pagado, la app te propone <b>Cerrar la lista</b>. También puedes cerrarla cuando lo consideres, aunque falte alguien.</li>
+<li>Cuando esté todo pagado, la app te propone <b>Cerrar la lista</b>. También puedes cerrarla cuando lo consideres, en <b>Más opciones</b>, aunque falte alguien.</li>
 <li>Con la lista cerrada, los participantes pueden ver sus pagos, pero no apuntar más. Tú puedes seguir confirmando los que estuvieran pendientes.</li>
 <li>Los datos y justificantes se borran a los <b>90 días</b>. La fecha sale en el evento. Hasta entonces puedes pulsar <b>Reabrir la lista</b>.</li>
 <li>Si no la cierras, se cierra sola 60 días después del evento.</li>
 </ul>
 <h3>Guardar como plantilla</h3>
 <ul>
-<li>En el evento, toca <b>Guardar como plantilla</b>. Se guardan en tu móvil la gente, sus móviles, los conceptos, los importes y los tipos de persona. No se guardan fechas, pagos ni justificantes.</li>
+<li>En el evento, toca <b>Más opciones</b> → <b>Guardar como plantilla</b>. Se guardan en tu móvil la gente, sus móviles, los conceptos, los importes y los tipos de persona. No se guardan fechas, pagos ni justificantes.</li>
 <li>La plantilla sigue en tu móvil aunque el evento se borre a los 90 días o lo quites del dispositivo.</li>
 <li>Al crear un evento nuevo, elige la plantilla en <b>Empezar desde una plantilla</b>, pon las fechas y revisa los importes.</li>
 <li>Las plantillas no se suben a ningún servidor. Si cambias de móvil, no pasan al nuevo: guarda antes una copia de seguridad de los eventos que quieras conservar.</li>
 </ul>"""),
 ("exportar", "Exportar y copia de seguridad", """
 <ul>
-<li><b>Exportar:</b> saca el listado en PDF o Excel, con los totales por persona y por concepto y todos los pagos. Tus notas privadas solo salen en el Excel.</li>
-<li><b>Copiar evento:</b> crea otro con la misma gente, conceptos y plazos, sin los pagos. Cambia las fechas y envía los enlaces nuevos.</li>
+<li><b>Guardar en PDF o Excel</b> (en Más opciones): saca el listado, con los totales por persona y por concepto y todos los pagos. Tus notas privadas solo salen en el Excel.</li>
+<li><b>Copiar evento</b> (en Más opciones): crea otro con la misma gente, conceptos y plazos, sin los pagos. Cambia las fechas y envía los enlaces nuevos.</li>
 <li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador. Si compartes un evento, guarda una copia nueva después: la anterior no lleva la llave de los móviles cifrados.</li>
 </ul>
 <p class="tip">Quien tenga el archivo de la copia puede gestionar tus eventos. No lo compartas.</p>"""),
 ("participantes", "Si participas en un evento", """
 <ol class="howto">
 <li>Abre el enlace que te han enviado. Verás tu total, los plazos y lo que llevas pagado. No hace falta instalar nada.</li>
-<li>Paga como siempre. Si quien organiza ha puesto sus datos, los tienes en <b>Cómo pagar</b>. Después pulsa <b>Apuntar un pago</b>. Pon el importe, la fecha y cómo has pagado.</li>
+<li>Paga como siempre. Si quien organiza ha puesto sus datos, los tienes en <b>Cómo pagar</b>. Después pulsa <b>Ya he pagado</b>. Pon el importe, la fecha y cómo has pagado.</li>
 <li>Añade el justificante: una foto o un PDF de hasta 5 MB. Puedes tapar tu número de cuenta.</li>
 <li>El pago queda <b>Por confirmar</b> hasta que lo revisen. Vuelve al mismo enlace para ver cómo está.</li>
 </ol>
-<p>Si ya pagaste antes o no te toca pagar, pulsa <b>Ya he pagado antes o no voy a pagar</b> y explícalo en el comentario. Verás ahí la respuesta.</p>
+<p>Si ya pagaste antes o no te toca pagar, pulsa <b>No me toca pagar, o ya pagué antes</b> y explícalo en el comentario. Verás ahí la respuesta.</p>
 <p class="tip">El enlace es personal: quien lo tenga puede ver tus pagos. No lo reenvíes.</p>"""),
 ("datos", "Qué pasa con los datos", """
 <ul>
