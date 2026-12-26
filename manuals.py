@@ -299,6 +299,7 @@ M["shoplist360"] = {
 <li>Pon el precio al añadir o al tachar. Cuando todo tiene precio, la app calcula <b>quién paga a quién</b>.</li>
 <li>Puedes incluir <b>personas sin app</b> (la abuela, un amigo…) solo para esa cesta.</li>
 <li>En las cestas de <b>Gastos de viaje</b> apuntas gastos en cualquier moneda y la app los pasa a euros con el cambio oficial del BCE.</li>
+<li><b>¿Hay que reunir dinero antes de salir?</b> Usa <a href="/apps/paylist360/">PayList360</a>. Tienes el enlace en la cesta de viaje mientras esté vacía. Al acabar, PayList360 te abre aquí la cesta con el nombre y la fecha del viaje.</li>
 </ul>"""),
 ("grupos", "Grupos, invitaciones y avisos", """
 <ul>
@@ -682,10 +683,10 @@ M["paylist360"] = {
 ("viajes", "Viajes: antes y durante", """
 <ul>
 <li><b>Antes de salir,</b> usa PayList360 para reunir el dinero: hotel, autobús, inscripción…</li>
-<li><b>Durante el viaje,</b> usa <a href="/apps/shoplist360/">ShopList360</a> para repartir lo que surja: gasolina, peajes, entradas… Crea una cesta de <b>Gastos de viaje</b>, invita al grupo y la app calcula quién paga a quién.</li>
+<li><b>Durante el viaje,</b> usa <a href="/apps/shoplist360/">ShopList360</a> para repartir lo que surja: gasolina, peajes, entradas… Se abre con la cesta de <b>Gastos de viaje</b> preparada: revísala, créala, invita al grupo y la app calcula quién paga a quién.</li>
 <li>Si tu evento parece un viaje, la app te lo propone cuando se acerca la fecha y, con todo pagado, lo deja a mano hasta el viaje. También está en <b>Más opciones</b> → <b>Repartir gastos del viaje</b>.</li>
 </ul>
-<p class="tip">Es solo un enlace: PayList360 no pasa a ShopList360 ningún dato de tu evento.</p>"""),
+<p class="tip">El enlace solo lleva el nombre y la fecha del evento, para dejar la cesta preparada. La lista de personas y los pagos no se comparten.</p>"""),
 ("reclamar", "Enviar enlaces y recordar pagos", """
 <ul>
 <li><b>Recordar el pago:</b> en la ficha de una persona o, para todos los que van con retraso, en <b>Ahora toca</b>. El mensaje ya lleva lo que falta, la fecha y su enlace, y puedes cambiarlo.</li>
