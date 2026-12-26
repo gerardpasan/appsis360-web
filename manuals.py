@@ -347,7 +347,7 @@ M["nextstop360"] = {
 <p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla. Si la instalaste antes del 19 de diciembre de 2026 desde gerardpasan.github.io, desinstálala y vuelve a instalarla desde nextstop360.appsis360.com: para el móvil son dos apps distintas.</p>"""),
 ("ir", "Ir a un sitio", """
 <ol class="howto">
-<li>En «¿A dónde vas?», escribe <b>cualquier dirección</b> de Mallorca (por ejemplo, «Carrer d'Aragó 215»), un lugar, una parada o una estación, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…). Si la dirección no sale mientras escribes, pulsa <b>Intro</b> para buscarla con más detalle.</li>
+<li>En «¿Dónde vamos hoy?», escribe <b>cualquier dirección</b> de Mallorca (por ejemplo, «Carrer d'Aragó 215»), un lugar, una parada o una estación, márcalo con <b>Elegir en el mapa</b> o toca uno de los destinos frecuentes (aeropuerto, hospitales, universidad…). Si la dirección no sale mientras escribes, pulsa <b>Intro</b> para buscarla con más detalle.</li>
 <li>El punto de partida es <b>tu ubicación</b>; puedes cambiarlo.</li>
 <li>La app te recomienda la mejor opción en EMT Palma, TIB, metro, tren o BiciPalma, con transbordos o un tramo en bici si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
 <li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
@@ -372,8 +372,8 @@ M["nextstop360"] = {
 <li>Toca <b>Ir hasta…</b> para planificar el trayecto hasta la parada donde la TAD enlaza con el resto de la red. Ese tramo sí lleva aviso de parada.</li>
 </ul>
 <p class="tip">La EMT no publica las paradas de las TAD, así que en el tramo en bus a demanda no hay aviso de parada. La app no sabe qué días son festivo: en las líneas que no funcionan esos días lo verás indicado.</p>"""),
-("ya-voy", "Ya voy en el bus, metro o tren", """
-<p>Si ya estás dentro, toca <b>Ya voy en el bus, metro o tren</b>, elige tu línea y tu parada y la app solo te avisa al llegar. En el metro, sin GPS, sigue tu viaje con el horario.</p>"""),
+("ya-voy", "¿Ya estás dentro?", """
+<p>Si ya vas en el bus, el metro o el tren, toca <b>¿Ya estás dentro?</b> en la pantalla de inicio, elige tu línea y tu parada y la app solo te avisa al llegar. En el metro, sin GPS, sigue tu viaje con el horario.</p>"""),
 ("compartir", "Que sepan que llegas bien", """
 <ul>
 <li>Al activar el aviso, elige a quién avisar (de tu agenda o añadiéndolo a mano).</li>
