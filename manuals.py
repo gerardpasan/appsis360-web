@@ -649,6 +649,7 @@ M["paylist360"] = {
 <li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
 <li>El móvil es opcional y solo sirve para abrir directamente su chat de WhatsApp. Se queda en tu dispositivo; si compartes la gestión del evento, se guarda cifrado para que solo lo lean quienes lo gestionan contigo. Los que no son españoles van con prefijo: +33, +44…</li>
 <li>Caben hasta 150 personas por evento.</li>
+<li><b>Cambiar el nombre o el móvil:</b> toca a la persona en la lista y después toca su nombre o su móvil. El enlace que ya le enviaste sigue funcionando.</li>
 <li><b>Quitar a varias a la vez:</b> en el evento, <b>Más opciones</b> → <b>Quitar personas</b>. Tócalas y confirma. También se borran sus pagos y justificantes, y no se puede deshacer.</li>
 </ul>"""),
 ("importes", "Importes y plazos", """
