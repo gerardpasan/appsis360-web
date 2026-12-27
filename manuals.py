@@ -355,6 +355,14 @@ M["nextstop360"] = {
 <li>La app te recomienda la mejor opción en EMT Palma, TIB, metro, tren o BiciPalma, con transbordos o un tramo en bici si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
 <li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
 </ol>"""),
+("taxi", "Cuando no hay transporte cerca", """
+<ul>
+<li>Si cerca de donde estás no hay ninguna combinación de bus, metro o tren hasta tu destino, la app te propone ir en <b>taxi o coche</b> hasta la parada más práctica y seguir desde allí en transporte público.</li>
+<li>Si tu destino queda lejos de cualquier parada (una cala, por ejemplo), te propone acabar en taxi o coche desde la última parada.</li>
+<li>Si no hay transporte público posible, te enseña cuánto se tarda en taxi o coche y puedes abrir la ruta en Google Maps.</li>
+<li>Durante el tramo en bus, metro o tren, el aviso de parada funciona como siempre. En el tramo en coche no hay paradas, así que no suena ninguna alarma.</li>
+</ul>
+<p class="tip">El tiempo en taxi o coche es una estimación por distancia: depende del tráfico.</p>"""),
 ("bici", "Combinar con la bici (BiciPalma)", """
 <p>En Palma, la app también tiene en cuenta las estaciones de <b>BiciPalma</b>, y te propone la bici cuando así llegas antes.</p>
 <ul>
