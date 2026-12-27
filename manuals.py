@@ -714,6 +714,22 @@ M["paylist360"] = {
 <li><b>Enviar solo un texto:</b> manda el resumen escrito, sin PDF.</li>
 </ul>
 <p class="tip">Con nombres, todo el que lo reciba verá lo que ha pagado y lo que debe cada persona. Para un grupo, valora enviar solo los totales.</p>"""),
+("dispositivos", "Usar la app en varios dispositivos", """
+<p>Ten los mismos eventos en el móvil, la tableta y el ordenador, sin cuentas ni contraseñas.</p>
+<ol class="howto">
+<li>En el dispositivo donde tienes tus eventos, abre <b>Ayuda</b> → <b>Usar en varios dispositivos</b> → <b>Añadir otro dispositivo</b>. Sale un código QR.</li>
+<li>Con el otro móvil, abre la cámara, apunta al código y toca el enlace. Si no tiene cámara, abre PayList360 en él, entra en <b>Ayuda</b> → <b>Usar en varios dispositivos</b> y escribe el código.</li>
+<li>Pulsa <b>Unir este dispositivo</b>. Tus eventos aparecen en los dos.</li>
+</ol>
+<ul>
+<li><b>Todo se pasa solo:</b> eventos nuevos, pagos, teléfonos y plantillas. Con la app abierta, en menos de un minuto.</li>
+<li><b>El código</b> vale una sola vez y 10 minutos. No se lo enseñes a nadie: quien lo use tendrá todos tus eventos.</li>
+<li><b>¿Has perdido un dispositivo?</b> Desde otro, entra en <b>Mis dispositivos</b> y pulsa <b>Quitar</b>. Ya no podrá abrir tus eventos. Después guarda una copia de seguridad nueva, porque las anteriores dejan de servir.</li>
+<li><b>Los avisos</b> se activan en cada dispositivo.</li>
+<li><b>En iPhone,</b> si usas la app instalada, ábrela y escribe el código en <b>Ayuda</b>. Safari y la app guardan los datos por separado.</li>
+<li>Puedes unir hasta 8 dispositivos.</li>
+</ul>
+<p class="tip">Es para tus propios dispositivos. Para que otra persona lleve un evento contigo, usa <b>Gestionar con otros</b>.</p>"""),
 ("compartida", "Gestionar el evento con otros", """
 <p>Varias personas pueden llevar el mismo evento, cada una desde su dispositivo y sin crear cuentas.</p>
 <ol class="howto">
@@ -761,13 +777,13 @@ M["paylist360"] = {
 <li>En el evento, toca <b>Más opciones</b> → <b>Guardar como plantilla</b>. Se guardan en tu móvil la gente, sus móviles, los conceptos, los importes y los tipos de persona. No se guardan fechas, pagos ni justificantes.</li>
 <li>La plantilla sigue en tu móvil aunque el evento se borre a los 90 días o lo quites del dispositivo.</li>
 <li>Al crear un evento nuevo, elige la plantilla en <b>Empezar desde una plantilla</b>, pon las fechas y revisa los importes.</li>
-<li>Las plantillas no se suben a ningún servidor. Si cambias de móvil, no pasan al nuevo: guarda antes una copia de seguridad de los eventos que quieras conservar.</li>
+<li>Las plantillas se quedan en tu dispositivo. Si unes varios en <b>Mis dispositivos</b>, se pasan cifradas.</li>
 </ul>"""),
 ("exportar", "Exportar y copia de seguridad", """
 <ul>
 <li><b>Guardar en PDF o Excel</b> (en Más opciones): saca el listado, con los totales por persona y por concepto y todos los pagos. Tus notas privadas solo salen en el Excel.</li>
 <li><b>Copiar evento</b> (en Más opciones): crea otro con la misma gente, conceptos y plazos, sin los pagos. Cambia las fechas y envía los enlaces nuevos.</li>
-<li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos están solo en tu dispositivo. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador. Si compartes un evento, guarda una copia nueva después: la anterior no lleva la llave de los móviles cifrados.</li>
+<li><b>Copia de seguridad</b> (en Ayuda): las claves de tus eventos están solo en tus dispositivos. Guarda la copia para recuperarlos en otro móvil o si borras los datos del navegador. Si compartes un evento, guarda una copia nueva después: la anterior no lleva la llave de los móviles cifrados.</li>
 </ul>
 <p class="tip">Quien tenga el archivo de la copia puede gestionar tus eventos. No lo compartas.</p>"""),
 ("participantes", "Si participas en un evento", """
@@ -786,7 +802,7 @@ M["paylist360"] = {
 <li>En su enlace, cada participante ve solo lo suyo. Quien organiza puede compartir un resumen de la lista. Los justificantes los ven quien los sube, quien organiza y las personas con las que comparte la gestión.</li>
 <li>Se borran solos 90 días después de cerrar la lista. Quien organiza puede borrarlos antes con <b>Borrar evento</b>.</li>
 <li>No se usan para hacer perfiles de nadie. Sin cuentas, sin anuncios y sin cookies de seguimiento.</li>
-<li>Las plantillas que guardas se quedan solo en tu móvil.</li>
+<li>Las plantillas que guardas se quedan en tu dispositivo. Si unes varios, se pasan cifradas.</li>
 </ul>
 <p>Más información en la <a href="/privacidad">política de privacidad</a>.</p>"""),
 ("problemas", "Si algo no va bien", """
@@ -797,6 +813,7 @@ M["paylist360"] = {
 <li><b>«Este evento se ha cambiado a la vez en dos sitios»:</b> sale pocas veces, cuando los cambios no se pueden juntar. Elige con qué versión te quedas.</li>
 <li><b>«Esta invitación ya no vale» o «ya se ha usado»:</b> pide otra a quien organiza.</li>
 <li><b>«Faltan los móviles y los enlaces»:</b> recupera una copia de seguridad más reciente o pide otra invitación.</li>
+<li><b>No veo en el móvil lo que hice en el ordenador:</b> une los dos en <b>Ayuda</b> → <b>Usar en varios dispositivos</b>.</li>
 <li><b>No aparecen mis eventos:</b> en iPhone, Safari y la app instalada guardan los datos por separado. Recupéralos con la copia de seguridad.</li>
 </ul>"""),
 ("actualizaciones", "Actualizaciones", """
