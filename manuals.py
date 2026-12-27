@@ -306,6 +306,7 @@ M["shoplist360"] = {
 <li>En <b>Grupos</b> invitas por WhatsApp o directamente a alguien que conoces, ves los miembros y sales o quitas a alguien.</li>
 <li>La <b>campana</b> muestra los cambios de los demás desde tu última visita, y <b>Actividad</b> guarda todo lo que ha pasado.</li>
 <li><b>Recordatorios:</b> en una cesta, ⏰ Recordar avisa a ti o a todo el grupo el día y la hora que elijas.</li>
+<li><b>Recordatorios de temporada:</b> en <b>Grupos</b> → <b>Avisos en el móvil</b> puedes encender unos pocos avisos al año para preparar con tiempo la compra de Navidad, el verano, la vuelta al cole o Todos los Santos. Vienen apagados, nunca llegan de noche y no te llegan si ya has usado la app esos días.</li>
 <li><b>Enviar</b> una cesta en PDF o como texto, para quien no tenga la app.</li>
 </ul>"""),
 ("datos", "Sin cobertura, varios móviles y copias", """
