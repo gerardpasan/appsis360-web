@@ -391,6 +391,13 @@ M["nextstop360"] = {
 <li>Quien sigue tu viaje ve que tu móvil no envía la posición y la app le enseña dónde deberías ir según el horario. Si 5 minutos después de la hora prevista no has llegado, le llega un aviso.</li>
 </ul>
 <p class="tip">Para que suene la alarma fuerte y tu familia vea tu posición exacta, deja la app abierta con la pantalla encendida durante el viaje.</p>"""),
+("casa", "Volver a casa", """
+<ul>
+<li>Busca tu casa como cualquier destino y pulsa <b>🏠 Guardar como mi casa</b>. Saldrá la primera en <b>Guardados</b>.</li>
+<li>Por la tarde y por la noche, si abres la app lejos de casa, arriba aparece <b>Volver a casa</b> con la mejor opción. Tócalo y tendrás la ruta.</li>
+<li>Solo aparece si ya has dejado que la app use tu ubicación. Tu casa se guarda solo en tu móvil y tu ubicación no se envía a ningún sitio.</li>
+<li>Para cambiarla, guarda otra. Para quitarla, abre tu casa y pulsa <b>Es tu casa · Quitar</b>.</li>
+</ul>"""),
 ("temporada", "Recordatorios de temporada", """
 <ul>
 <li>Al final de la pantalla de inicio puedes encender <b>Recordatorios de temporada</b>: unos pocos avisos al año para animarte a moverte en transporte público y en bici (Sant Sebastià, Día de la Tierra, la playa, la Semana de la Movilidad, la Navidad…).</li>
@@ -544,6 +551,13 @@ M["secretgift360"] = {
 <li><b>Cambiar la fecha, el lugar u otro detalle</b> no anula el sorteo: en Detalles, pulsa <b>Cambiar los detalles</b>. Después puedes avisar al grupo por WhatsApp.</li>
 <li>Los enlaces que ya enviaste seguirán mostrando el resultado antiguo: avisa a todos y manda los nuevos.</li>
 <li>Los datos están solo en tu dispositivo. Si borras los datos del navegador, se pierden.</li>
+</ul>"""),
+("temporada", "Recordatorios de temporada", """
+<ul>
+<li>Al final de la pantalla de inicio puedes pulsar <b>Encender los recordatorios</b>: unos pocos avisos al año para organizar con tiempo el amigo invisible, la carta a los Reyes, San Valentín, Sant Jordi o el regalo del profe.</li>
+<li>Vienen apagados. Llegan a las 11 de la mañana, nunca más de uno por semana, y no te llegan si ya has usado la app esos días.</li>
+<li>Para quitarlos, pulsa <b>Apagar los recordatorios</b>. Al apagarlos se borra tu suscripción del servidor.</li>
+<li>En iPhone, solo llegan con la app instalada en la pantalla de inicio (iOS 16.4 o posterior).</li>
 </ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
