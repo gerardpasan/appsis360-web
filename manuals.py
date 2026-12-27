@@ -370,6 +370,13 @@ M["nextstop360"] = {
 <li>Durante el tramo en bus, metro o tren, el aviso de parada funciona como siempre. En el tramo en coche no hay paradas, así que no suena ninguna alarma.</li>
 </ul>
 <p class="tip">El tiempo en taxi o coche es una estimación por distancia: depende del tráfico.</p>"""),
+("pasa", "¿Cuándo pasa el bus?", """
+<ul>
+<li>Cada opción de viaje te dice cuándo pasan los <b>próximos</b> buses, metros o trenes por tu parada y a qué hora llegas, contando la espera.</li>
+<li>Las opciones se ordenan por la hora a la que llegas. Si una línea no pasa hasta dentro de horas (el metro en domingo, por ejemplo) y hay otras, no te la propone.</li>
+<li>Al preparar el aviso verás las tres próximas salidas y el botón <b>Ver en tiempo real</b>: abre la app de la EMT, «Próximas salidas» de la web del TIB o la circulación en tiempo real de SFM. Debajo tienes el <b>número de parada</b> para buscarla allí.</li>
+</ul>
+<p class="tip">Las horas salen del horario oficial y no tienen en cuenta retrasos. Para saber si va con retraso, usa el botón de tiempo real.</p>"""),
 ("bici", "Combinar con la bici (BiciPalma)", """
 <p>En Palma, la app también tiene en cuenta las estaciones de <b>BiciPalma</b>, y te propone la bici cuando así llegas antes.</p>
 <ul>
