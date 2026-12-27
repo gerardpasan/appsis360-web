@@ -391,6 +391,12 @@ M["nextstop360"] = {
 <li>Quien sigue tu viaje ve que tu móvil no envía la posición y la app le enseña dónde deberías ir según el horario. Si 5 minutos después de la hora prevista no has llegado, le llega un aviso.</li>
 </ul>
 <p class="tip">Para que suene la alarma fuerte y tu familia vea tu posición exacta, deja la app abierta con la pantalla encendida durante el viaje.</p>"""),
+("temporada", "Recordatorios de temporada", """
+<ul>
+<li>Al final de la pantalla de inicio puedes encender <b>Recordatorios de temporada</b>: unos pocos avisos al año para animarte a moverte en transporte público y en bici (Sant Sebastià, Día de la Tierra, la playa, la Semana de la Movilidad, la Navidad…).</li>
+<li>Vienen apagados. Llegan a las 11 de la mañana, nunca más de uno por semana, y no te llegan si ya has usado la app esos días.</li>
+<li>Para quitarlos, desmarca la casilla. Al apagarlos se borra tu suscripción del servidor.</li>
+</ul>"""),
 ("consejos", "Consejos", """
 <ul>
 <li>Funciona mejor con la <b>pantalla encendida</b>; si se apaga, te avisa igualmente con una notificación (mira «Con la pantalla apagada»).</li>
