@@ -355,6 +355,13 @@ M["nextstop360"] = {
 <li>La app te recomienda la mejor opción en EMT Palma, TIB, metro, tren o BiciPalma, con transbordos o un tramo en bici si así llegas antes, y te dice <b>en qué parada bajar</b>.</li>
 <li>Activa el aviso y sube al autobús: te avisa <b>una parada antes</b> y suena una <b>alarma al llegar</b>.</li>
 </ol>"""),
+("transbordos", "Rutas con 2 transbordos", """
+<ul>
+<li>Normalmente la app te propone trayectos directos o con un transbordo.</li>
+<li>Si marcas <b>Mostrar rutas con 2 transbordos</b>, encima de las opciones de viaje, también busca combinaciones con dos cambios de línea. Te las enseña cuando no hay otra opción o cuando llegas antes.</li>
+<li>En cada transbordo te avisamos para bajar y te decimos a qué línea subir.</li>
+<li>La app recuerda tu elección. Desmárcalo para volver a ver solo rutas directas o con un transbordo.</li>
+</ul>"""),
 ("taxi", "Cuando no hay transporte cerca", """
 <ul>
 <li>Si cerca de donde estás no hay ninguna combinación de bus, metro o tren hasta tu destino, la app te propone ir en <b>taxi o coche</b> hasta la parada más práctica y seguir desde allí en transporte público.</li>
