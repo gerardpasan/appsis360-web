@@ -642,6 +642,7 @@ M["paylist360"] = {
 <li><b>Elegir de mi agenda:</b> en Android con Chrome puedes marcar varios contactos a la vez.</li>
 <li>El móvil es opcional y solo sirve para abrir directamente su chat de WhatsApp. Se queda en tu dispositivo; si compartes la gestión del evento, se guarda cifrado para que solo lo lean quienes lo gestionan contigo. Los que no son españoles van con prefijo: +33, +44…</li>
 <li>Caben hasta 150 personas por evento.</li>
+<li><b>Quitar a varias a la vez:</b> en el evento, <b>Más opciones</b> → <b>Quitar personas</b>. Tócalas y confirma. También se borran sus pagos y justificantes, y no se puede deshacer.</li>
 </ul>"""),
 ("importes", "Importes y plazos", """
 <ul>
@@ -672,7 +673,9 @@ M["paylist360"] = {
 </ol>
 <ul>
 <li>¿Te has equivocado? Pulsa <b>Deshacer</b> en el aviso o, en la ficha de la persona, <b>Volver a «Por confirmar»</b>.</li>
-<li><b>Ha pagado:</b> en la ficha de la persona, para apuntarlo tú: si te paga en efectivo, no tiene móvil o así lo consideras. Eliges todo, solo el plazo que toca u otra cantidad. Queda confirmado directamente y se puede quitar después.</li>
+<li><b>Marcar pagos:</b> si ya hay pagos hechos o te pagan en efectivo, pulsa <b>Marcar pagos</b> encima de la lista. Sale todo el mundo con sus plazos: toca los que estén pagados. También puedes tocar los plazos en la ficha de cada persona.</li>
+<li><b>¿Te has equivocado?</b> Toca el plazo otra vez y se desmarca.</li>
+<li><b>Ha pagado:</b> en la ficha de la persona, si quieres poner la forma de pago, la fecha u otra cantidad. Queda confirmado directamente y se puede quitar después.</li>
 </ul>"""),
 ("notas", "Información y notas", """
 <ul>
