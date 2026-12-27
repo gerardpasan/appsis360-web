@@ -577,9 +577,10 @@ M["secretgift360"] = {
 </ul>"""),
 ("temporada", "Recordatorios de temporada", """
 <ul>
-<li>Al final de la pantalla de inicio puedes pulsar <b>Encender los recordatorios</b>: unos pocos avisos al año para organizar con tiempo el amigo invisible, la carta a los Reyes, San Valentín, Sant Jordi o el regalo del profe.</li>
-<li>Vienen apagados. Llegan a las 11 de la mañana, nunca más de uno por semana, y no te llegan si ya has usado la app esos días.</li>
-<li>Para quitarlos, pulsa <b>Apagar los recordatorios</b>. Al apagarlos se borra tu suscripción del servidor.</li>
+<li>Unos pocos avisos al año para organizar con tiempo el amigo invisible, la carta a los Reyes, San Valentín, Sant Jordi o el regalo del profe.</li>
+<li>Vienen <b>activados</b>, pero solo llegan si has permitido los avisos de SecretGift360. La app te lo pregunta una vez, tras un sorteo o al crear una lista; también puedes pulsar <b>Permitir avisos</b> al final del inicio.</li>
+<li>Llegan a las 11 de la mañana, nunca más de uno por semana, y no te llegan si ya has usado la app esos días.</li>
+<li>Para quitarlos, desmarca <b>Recordatorios de temporada</b> al final de la pantalla de inicio. Tu suscripción se borra del servidor. Puedes volver a marcarlo cuando quieras.</li>
 <li>En iPhone, solo llegan con la app instalada en la pantalla de inicio (iOS 16.4 o posterior).</li>
 </ul>"""),
 ("problemas", "Si algo no va bien", """
