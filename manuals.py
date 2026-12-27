@@ -411,6 +411,13 @@ M["nextstop360"] = {
 <li>Los datos de paradas y líneas se actualizan cada semana.</li>
 <li>Tu ubicación se usa en tu dispositivo para calcular la ruta y no se guarda. Solo si compartes un viaje se guarda temporalmente para quien lo sigue.</li>
 </ul>"""),
+("temporada", "Recordatorios de temporada", """
+<p>Unos pocos avisos al año para animarte a moverte en transporte público y en bici: Sant Sebastià, la playa, la Semana de la Movilidad, la Navidad…</p>
+<ul>
+<li>Vienen <b>activados</b>, pero solo llegan si has permitido los avisos de NextStop360.</li>
+<li>Nunca llegan de noche, y no te llegan si ya has usado la app esos días.</li>
+<li>Para no recibirlos, desmarca <b>Recordatorios de temporada</b> al final de la pantalla de inicio. Puedes volver a marcarlo cuando quieras.</li>
+</ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
 <li><b>No encuentra una dirección:</b> escríbela con calle y número y pulsa <b>Intro</b>. Si sigue sin salir, busca un lugar cercano o márcala con <b>Elegir en el mapa</b>. La búsqueda solo incluye Mallorca.</li>
