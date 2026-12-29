@@ -65,11 +65,11 @@ M["cupplan360"] = {
 "sections": [
 ("empezar", "Primeros pasos", """
 <p class="tip">CupPlan360 está en <b>beta abierta</b>. Si solo quieres probarla, usa datos ficticios: jugadores, equipos y partidos inventados.</p>
-<p>Al abrir la app, elige quién eres:</p>
+<p>El torneo lo crea el organizador. Los demás entran con el enlace que él les envía. Al abrir la app, elige qué quieres hacer:</p>
 <ul>
-<li><b>Soy organizador:</b> crea tu torneo o entra en el que ya tienes con tu clave.</li>
-<li><b>Entrenador o familia:</b> pega el enlace o el código que te ha enviado el organizador. Si tocas el enlace directamente, entras sin más pasos.</li>
-<li><b>Solo mis estadísticas:</b> lleva los minutos y partidos de tu equipo, sin torneo online.</li>
+<li><b>Organizar un torneo:</b> pulsa <b>Crear un torneo</b>, o <b>Ya tengo un torneo creado</b> para entrar con tu clave.</li>
+<li><b>Me han invitado a un torneo</b> (entrenadores, anotadores y familias): pega el enlace o el código que te ha enviado el organizador. Si tocas el enlace directamente, entras sin más pasos.</li>
+<li><b>Usarla sin torneo online:</b> para entrenadores que solo quieren repartir los minutos de su equipo.</li>
 </ul>"""),
 ("instalar", "Instalar la app", """
 <ul>
@@ -79,16 +79,17 @@ M["cupplan360"] = {
 </ul>
 <p>Las familias no necesitan instalar nada.</p>"""),
 ("organizador", "Organizar un torneo", """
+<p>Al crear el torneo, un asistente te guía en 7 pasos. Con <b>Atrás</b> y <b>Siguiente</b> te mueves por ellos, y con <b>Ver todo</b> sales al resumen. Puedes seguir otro día: se guarda solo.</p>
 <ol class="howto">
-<li><b>Crea el torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙.</li>
-<li><b>Marca:</b> pon tu logotipo y tus colores.</li>
+<li><b>Torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙.</li>
+<li><b>Imagen (opcional):</b> pon tu logotipo y tus colores.</li>
 <li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y puntos.</li>
 <li><b>Equipos:</b> añádelos de uno en uno, varios a la vez o con <b>Importar Excel</b> (solo se leen dorsal, nombre y club). Reparte los grupos a mano o con <b>Sorteo de grupos</b>.</li>
 <li><b>Partidos:</b> usa <b>Generar liguilla</b> y <b>Horarios</b>, o añade partidos a mano.</li>
 <li><b>Anotadores:</b> añade a cada persona, envíale su enlace y asígnale partidos.</li>
-<li><b>Invitar:</b> envía a cada equipo su enlace por WhatsApp.</li>
-<li>En <b>Partidos</b>, pulsa <b>Publicar el torneo</b> y comparte el <b>enlace público</b> con las familias.</li>
+<li><b>Invitar y publicar:</b> envía a cada equipo su enlace por WhatsApp, pulsa <b>Publicar el torneo</b> y comparte el <b>enlace público</b> con las familias.</li>
 </ol>
+<p>La pestaña <b>Torneo</b> muestra qué está hecho y qué falta, y desde ahí puedes volver a abrir el asistente.</p>
 <p class="tip">Cuando todos los equipos hayan enviado su plantilla, pulsa <b>Cerrar todas</b> en Equipos: los dorsales quedan fijos y solo tú puedes cambiarlos.</p>
 <p>Toca un partido para corregir el resultado o leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
 ("nombres", "Mostrar u ocultar los nombres de los jugadores", """
@@ -115,9 +116,9 @@ M["cupplan360"] = {
 ("familias", "Familias: seguir el torneo", """
 <p>Abre el enlace público que te envíe el organizador o tu entrenador. Verás los partidos, los resultados en directo, la clasificación y los goleadores, y puedes filtrar por categoría y equipo. Toca un partido para ver sus goles y tarjetas.</p>"""),
 ("estadisticas", "Usarla solo para tu equipo", """
-<p>En la pantalla de entrada elige <b>Solo mis estadísticas</b> y sigue los tres pasos:</p>
+<p>En la pantalla de entrada elige <b>Usarla sin torneo online</b> y sigue los tres pasos. Es privado y no crea ningún torneo:</p>
 <ol class="howto">
-<li><b>El torneo:</b> nombre, modalidad, número de partes y minutos de cada una.</li>
+<li><b>Los partidos que juegas:</b> competición, modalidad, número de partes y minutos de cada una.</li>
 <li><b>La plantilla:</b> pega la lista de jugadores, uno por línea, con dorsal y posición si quieres (<i>1 Hugo Martín POR</i>). También puedes importarla de StatBench360.</li>
 <li><b>Tu equipo y el calendario:</b> escribe el nombre de tu equipo y pega el calendario del organizador. Admite el formato habitual: grupo, día y partidos con hora y campo.</li>
 </ol>
