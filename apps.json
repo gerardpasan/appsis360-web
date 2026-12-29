@@ -60,7 +60,7 @@
       "Anotadores: acta del partido en el móvil (cronómetro, goles, tarjetas, MVP), también sin conexión",
       "Clasificación automática con desempate por enfrentamiento directo, diferencia de goles y goles a favor",
       "Entrenadores: plantilla, alineación con plazo y plan de cambios para repartir los minutos",
-      "Familias: enlace público con resultados en directo, goleadores y clasificación, sin datos personales de los jugadores",
+      "Familias: enlace público con resultados en directo, goleadores y clasificación; el organizador puede ocultar los nombres y dejar solo el dorsal",
       "Próximamente: fases finales y eliminatorias, sanciones y avisos con la app cerrada"
     ],
     "seo_title": "App para organizar torneos de fútbol base: partidos, cambios y resultados en directo",
@@ -85,7 +85,7 @@
       },
       {
         "q": "¿Cómo siguen las familias los resultados?",
-        "a": "Con un enlace público de solo lectura con resultados en directo, goleadores y clasificación. No muestra datos personales de los jugadores."
+        "a": "Con un enlace público de solo lectura con resultados en directo, goleadores y clasificación. Muestra el nombre y el dorsal en goles, tarjetas y MVP; el organizador puede ocultar los nombres y dejar solo el dorsal."
       },
       {
         "q": "¿Cómo se calcula la clasificación?",

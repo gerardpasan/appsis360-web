@@ -65,11 +65,61 @@ M["cupplan360"] = {
 "sections": [
 ("empezar", "Primeros pasos", """
 <p class="tip">CupPlan360 está en <b>beta abierta</b>. Si solo quieres probarla, usa datos ficticios: jugadores, equipos y partidos inventados.</p>
+<p>Al abrir la app, elige quién eres:</p>
+<ul>
+<li><b>Soy organizador:</b> crea tu torneo o entra en el que ya tienes con tu clave.</li>
+<li><b>Entrenador o familia:</b> pega el enlace o el código que te ha enviado el organizador. Si tocas el enlace directamente, entras sin más pasos.</li>
+<li><b>Solo mis estadísticas:</b> lleva los minutos y partidos de tu equipo, sin torneo online.</li>
+</ul>"""),
+("instalar", "Instalar la app", """
+<ul>
+<li><b>Android (Chrome):</b> pulsa <b>Instalar la app</b> o, en el menú ⋮, «Instalar aplicación».</li>
+<li><b>iPhone o iPad:</b> ábrela en Safari, pulsa Compartir y «Añadir a pantalla de inicio». Después abre la app instalada y pega dentro tu enlace en «Tengo un enlace o código».</li>
+<li><b>Ordenador (Chrome o Edge):</b> pulsa el icono de instalar de la barra de direcciones. Es lo más cómodo para organizar.</li>
+</ul>
+<p>Las familias no necesitan instalar nada.</p>"""),
+("organizador", "Organizar un torneo", """
 <ol class="howto">
-<li><b>Paso 1 · El torneo:</b> nombre, modalidad (Fútbol 8 o 11), número de partes y minutos de cada una.</li>
-<li><b>Paso 2 · La plantilla:</b> pega la lista de jugadores, uno por línea, con dorsal y posición si quieres (<i>1 Hugo Martín POR</i>). También puedes importarla de StatBench360.</li>
-<li><b>Paso 3 · Tu equipo y el calendario:</b> escribe el nombre de tu equipo y pega el calendario del organizador. Admite el formato habitual: grupo, día y partidos con hora y campo.</li>
-<li>Pulsa <b>Terminar</b>. En Inicio verás el próximo partido y los que quedan por planificar.</li>
+<li><b>Crea el torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙.</li>
+<li><b>Marca:</b> pon tu logotipo y tus colores.</li>
+<li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y puntos.</li>
+<li><b>Equipos:</b> añádelos de uno en uno, varios a la vez o con <b>Importar Excel</b> (solo se leen dorsal, nombre y club). Reparte los grupos a mano o con <b>Sorteo de grupos</b>.</li>
+<li><b>Partidos:</b> usa <b>Generar liguilla</b> y <b>Horarios</b>, o añade partidos a mano.</li>
+<li><b>Anotadores:</b> añade a cada persona, envíale su enlace y asígnale partidos.</li>
+<li><b>Invitar:</b> envía a cada equipo su enlace por WhatsApp.</li>
+<li>En <b>Partidos</b>, pulsa <b>Publicar el torneo</b> y comparte el <b>enlace público</b> con las familias.</li>
+</ol>
+<p class="tip">Cuando todos los equipos hayan enviado su plantilla, pulsa <b>Cerrar todas</b> en Equipos: los dorsales quedan fijos y solo tú puedes cambiarlos.</p>
+<p>Toca un partido para corregir el resultado o leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
+("nombres", "Mostrar u ocultar los nombres de los jugadores", """
+<p>El enlace público muestra el nombre y el dorsal en goles, tarjetas, MVP y goleadores. Si prefieres que solo se vea el dorsal, entra como organizador en <b>Partidos → Publicación</b> y pulsa <b>Ocultar los nombres (solo dorsal)</b>. Puedes volver a mostrarlos cuando quieras.</p>
+<p class="tip">Si los jugadores son menores, asegúrate de tener permiso antes de mostrar sus nombres.</p>"""),
+("equipo", "Entrenadores: tu equipo en el torneo", """
+<ol class="howto">
+<li>Abre el enlace de tu equipo.</li>
+<li>Crea la <b>plantilla</b> con dorsal y nombre. Puedes cambiarla hasta que el organizador la cierre.</li>
+<li>En Partidos, toca uno de los tuyos y <b>envía la alineación</b>. Puedes cambiarla hasta que el anotador la cierre, normalmente 15 minutos antes.</li>
+<li>Cuando se cierra, los dos entrenadores ven las dos alineaciones.</li>
+</ol>
+<p>Con <b>Estadísticas y minutos</b> planificas los cambios y sigues tu partido. Es privado: no se publica en el torneo.</p>
+<p class="tip">El enlace de tu equipo permite cambiar la plantilla. Compártelo solo con tu cuerpo técnico; para las familias está el enlace de seguimiento.</p>"""),
+("anotador", "Anotadores: llevar el acta", """
+<ol class="howto">
+<li>Abre tu enlace: verás todo el calendario y podrás entrar en los partidos que te han asignado.</li>
+<li>Revisa las alineaciones. Si un equipo no la ha enviado, escríbela tú.</li>
+<li>Unos 15 minutos antes, pulsa <b>Cerrar alineaciones</b>.</li>
+<li>Pulsa <b>Empezar el partido</b> y anota goles y tarjetas. Los cambios son opcionales.</li>
+<li>Con <b>Finalizar partido</b> eliges el MVP y apuntas las incidencias, que solo veis el organizador y tú.</li>
+</ol>
+<p class="tip">Sin cobertura puedes seguir anotando: se guarda en el móvil y se envía al recuperar la conexión. Para guardar o cerrar alineaciones sí hace falta conexión.</p>"""),
+("familias", "Familias: seguir el torneo", """
+<p>Abre el enlace público que te envíe el organizador o tu entrenador. Verás los partidos, los resultados en directo, la clasificación y los goleadores, y puedes filtrar por categoría y equipo. Toca un partido para ver sus goles y tarjetas.</p>"""),
+("estadisticas", "Usarla solo para tu equipo", """
+<p>En la pantalla de entrada elige <b>Solo mis estadísticas</b> y sigue los tres pasos:</p>
+<ol class="howto">
+<li><b>El torneo:</b> nombre, modalidad, número de partes y minutos de cada una.</li>
+<li><b>La plantilla:</b> pega la lista de jugadores, uno por línea, con dorsal y posición si quieres (<i>1 Hugo Martín POR</i>). También puedes importarla de StatBench360.</li>
+<li><b>Tu equipo y el calendario:</b> escribe el nombre de tu equipo y pega el calendario del organizador. Admite el formato habitual: grupo, día y partidos con hora y campo.</li>
 </ol>
 <p class="tip">Ejemplo de calendario:<br><code>Grupo A<br>Sábado 19/12<br>09:00 CD Son Ferrer - CE Andratx (Campo 1)</code></p>"""),
 ("planificar", "Planificar los minutos de un partido", """
@@ -102,11 +152,26 @@ M["cupplan360"] = {
 <ul>
 <li><b>Reglas de cambios:</b> ilimitados o máximo de 3, 5, 7 o 9, y si el sustituido puede volver a entrar.</li>
 <li><b>Duración</b> configurable por torneo, por fase y por partido.</li>
-<li><b>Online para familias</b> (opcional): un enlace de solo lectura con resultados y clasificación. Nunca publica jugadores ni minutos.</li>
+<li><b>Online para familias</b> (opcional): un enlace de solo lectura con los resultados y la clasificación que llevas tú. Este enlace nunca publica jugadores ni minutos; es distinto del enlace público del organizador.</li>
 <li><b>Invitar al cuerpo técnico</b> (opcional): comparte plantilla, planes y partidos entre los móviles del equipo.</li>
 </ul>"""),
 ("datos", "Tus datos", """
-<p>Los datos se guardan en tu dispositivo. Exporta una copia del torneo (.json) de vez en cuando para no perderla y para pasarla a otro móvil.</p>"""),
+<ul>
+<li><b>Tus estadísticas y minutos</b> se guardan en tu dispositivo. Exporta una copia (.json) de vez en cuando para no perderla y para pasarla a otro móvil.</li>
+<li><b>El torneo online</b> (equipos, plantillas, partidos, alineaciones y actas) se guarda en la nube. El organizador puede borrarlo desde la app; si pasa 12 meses sin ningún cambio, se borra solo.</li>
+</ul>
+<p>Tienes todos los detalles en la <a href="/privacidad#cupplan360">política de privacidad</a>.</p>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>«Enlace no válido» o «Código incorrecto»:</b> el organizador ha cambiado el código o el enlace llegó cortado. Pídele uno nuevo.</li>
+<li><b>«Demasiados códigos equivocados desde esta conexión»:</b> es una protección. Espera 15 minutos. Si estás en una wifi compartida, prueba con los datos del móvil.</li>
+<li><b>«El anotador ya ha cerrado las alineaciones»:</b> ya no puedes cambiar la tuya. Habla con él antes de que empiece el partido.</li>
+<li><b>«El organizador ha cerrado las plantillas»:</b> solo él puede cambiarlas. Pídele la corrección.</li>
+<li><b>Hay partidos pendientes de enviar:</b> no cierres la sesión del anotador; se enviarán solos al volver la conexión.</li>
+<li><b>No llega el aviso de 15 minutos:</b> solo funciona con la app abierta.</li>
+</ul>"""),
+("actualizaciones", "Actualizaciones", """
+<p>La app se actualiza sola. Al entrar después de un cambio te avisa y puedes tocar <b>Ver novedades</b>. La versión que usas aparece en el pie.</p>"""),
 ],
 }
 
