@@ -68,7 +68,7 @@ M["cupplan360"] = {
 <p>El torneo lo crea el organizador. Los demás entran con el enlace que él les envía. Al abrir la app, elige qué quieres hacer:</p>
 <ul>
 <li><b>Organizar un torneo:</b> pulsa <b>Crear un torneo</b>, o <b>Ya tengo un torneo creado</b> para entrar con tu clave.</li>
-<li><b>Me han invitado a un torneo</b> (entrenadores, anotadores y familias): pega el enlace o el código que te ha enviado el organizador. Si tocas el enlace directamente, entras sin más pasos.</li>
+<li><b>Me han invitado a un torneo</b> (entrenadores, anotadores y familias): pega el enlace o el código que te ha enviado el organizador. La app reconoce de qué es. Si tocas el enlace directamente, entras sin más pasos.</li>
 <li><b>Usarla sin torneo online:</b> para entrenadores que solo quieren repartir los minutos de su equipo.</li>
 </ul>"""),
 ("instalar", "Instalar la app", """
@@ -77,11 +77,12 @@ M["cupplan360"] = {
 <li><b>iPhone o iPad:</b> ábrela en Safari, pulsa Compartir y «Añadir a pantalla de inicio». Después abre la app instalada y pega dentro tu enlace en «Tengo un enlace o código».</li>
 <li><b>Ordenador (Chrome o Edge):</b> pulsa el icono de instalar de la barra de direcciones. Es lo más cómodo para organizar.</li>
 </ul>
-<p>Las familias no necesitan instalar nada.</p>"""),
+<p>Las familias no necesitan instalar nada.</p>
+<p><b>Con el logotipo del torneo:</b> si instalas la app después de abrir el enlace de un torneo, puede quedar en tu móvil con el logotipo y el nombre de ese torneo. Lo decide el organizador en <b>Imagen → Usarlo como icono de la app</b>. Si ya tenías CupPlan360 instalada, ese icono no cambia: abre el enlace en el navegador e instálala desde ahí.</p>"""),
 ("organizador", "Organizar un torneo", """
 <p>Al crear el torneo, un asistente te guía en 7 pasos. Con <b>Atrás</b> y <b>Siguiente</b> te mueves por ellos, y con <b>Ver todo</b> sales al resumen. Puedes seguir otro día: se guarda solo.</p>
 <ol class="howto">
-<li><b>Torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙.</li>
+<li><b>Torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙. Para abrir tu torneo en otro dispositivo solo necesitas esa clave, sin ningún enlace.</li>
 <li><b>Imagen (opcional):</b> pon tu logotipo y tus colores.</li>
 <li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y reglas de clasificación.</li>
 <li><b>Equipos:</b> añádelos de uno en uno, varios a la vez o con <b>Importar Excel</b> (solo se leen dorsal, nombre y club). Reparte los grupos a mano o con <b>Sorteo de grupos</b>.</li>
