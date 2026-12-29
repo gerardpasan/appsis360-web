@@ -85,13 +85,31 @@ M["cupplan360"] = {
 <li><b>Imagen (opcional):</b> pon tu logotipo y tus colores.</li>
 <li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y puntos.</li>
 <li><b>Equipos:</b> añádelos de uno en uno, varios a la vez o con <b>Importar Excel</b> (solo se leen dorsal, nombre y club). Reparte los grupos a mano o con <b>Sorteo de grupos</b>.</li>
-<li><b>Partidos:</b> usa <b>Generar liguilla</b> y <b>Horarios</b>, o añade partidos a mano.</li>
+<li><b>Partidos:</b> pulsa <b>Generar liguilla</b>, indica tus <b>Campos y días</b> y pulsa <b>Repartir horarios</b>. También puedes añadir partidos a mano.</li>
 <li><b>Anotadores:</b> añade a cada persona, envíale su enlace y asígnale partidos.</li>
 <li><b>Invitar y publicar:</b> envía a cada equipo su enlace por WhatsApp, pulsa <b>Publicar el torneo</b> y comparte el <b>enlace público</b> con las familias.</li>
 </ol>
 <p>La pestaña <b>Torneo</b> muestra qué está hecho y qué falta, y desde ahí puedes volver a abrir el asistente.</p>
 <p class="tip">Cuando todos los equipos hayan enviado su plantilla, pulsa <b>Cerrar todas</b> en Equipos: los dorsales quedan fijos y solo tú puedes cambiarlos.</p>
-<p>Toca un partido para corregir el resultado o leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
+<p>¿Un equipo no puede enviar su plantilla? Toca el equipo y pulsa <b>Crear la plantilla yo</b>. Puedes pegar la lista completa.</p>
+<p>En Partidos, toca uno para corregir el resultado o leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
+("calendario", "Organizador: campos, días y horarios", """
+<ol class="howto">
+<li>En Partidos, pulsa <b>Campos y días</b>. Escribe el nombre de cada campo y marca a qué se juega en él (F7, F8 o F11).</li>
+<li>Añade los días con su hora de inicio y de fin, y los campos disponibles en cada uno. Un día puede ser solo para grupos o para la fase final.</li>
+<li>Ajusta las reglas: margen entre partidos, máximo de partidos por equipo y día, y descanso mínimo de un equipo.</li>
+<li>Pulsa <b>Repartir horarios</b>. La app coloca los partidos de todas las categorías a la vez, sin que coincidan en campo ni en equipo. La duración sale de cada categoría.</li>
+<li>Si algún partido no cabe, te lo dice: añade otro día o campo, o amplía las horas.</li>
+</ol>
+<p>Para mover un partido suelto, tócalo y cambia el día, la hora o el campo. Si choca con otro, la app te avisa.</p>
+<p>Cuando esté listo, pulsa <b>Cerrar</b> en «Cerrar el calendario». Ya no se podrán generar ni borrar partidos por error, pero sí mover uno suelto y cambiar su anotador.</p>
+<p class="tip">Los partidos ya jugados no se tocan al generar la liguilla ni al repartir horarios.</p>"""),
+("seguimiento", "Organizador: anotadores, alineaciones y seguimiento", """
+<ul>
+<li><b>Asignar anotadores:</b> por campo (si marcas a varias personas, se reparten los partidos) o por partidos, eligiéndolos de una lista. Cada partido lo lleva una sola persona.</li>
+<li><b>Pedir alineaciones:</b> elige el día o la jornada. Los entrenadores ven el aviso al abrir la app, y puedes enviarles por WhatsApp un enlace que abre directamente la alineación de ese partido.</li>
+<li><b>Seguimiento:</b> todos los partidos en una pantalla. Verás qué alineaciones faltan, cuáles están en juego y cómo han quedado. Toca un partido para ver goles, tarjetas, MVP, alineaciones e incidencias.</li>
+</ul>"""),
 ("nombres", "Mostrar u ocultar los nombres de los jugadores", """
 <p>El enlace público muestra el nombre y el dorsal en goles, tarjetas, MVP y goleadores. Si prefieres que solo se vea el dorsal, entra como organizador en <b>Partidos → Publicación</b> y pulsa <b>Ocultar los nombres (solo dorsal)</b>. Puedes volver a mostrarlos cuando quieras.</p>
 <p class="tip">Si los jugadores son menores, asegúrate de tener permiso antes de mostrar sus nombres.</p>"""),
@@ -99,17 +117,19 @@ M["cupplan360"] = {
 <ol class="howto">
 <li>Abre el enlace de tu equipo.</li>
 <li>Crea la <b>plantilla</b> con dorsal y nombre. Puedes cambiarla hasta que el organizador la cierre.</li>
-<li>En Partidos, toca uno de los tuyos y <b>envía la alineación</b>. Puedes cambiarla hasta que el anotador la cierre, normalmente 15 minutos antes.</li>
+<li>En uno de tus partidos, pulsa <b>Alineación</b>, elige titulares y banquillo y pulsa <b>Enviar alineación</b>. Mientras no la envíes, se guarda como propuesta en tu móvil. Después puedes cambiarla hasta que el anotador la cierre, normalmente 15 minutos antes.</li>
 <li>Cuando se cierra, los dos entrenadores ven las dos alineaciones.</li>
 </ol>
-<p>Con <b>Estadísticas y minutos</b> planificas los cambios y sigues tu partido. Es privado: no se publica en el torneo.</p>
+<p><b>Minutos y cambios</b> es otra pantalla, opcional: ves al equipo en el campo, planificas los cambios y sigues los minutos de cada jugador en todo el torneo. Empieza con la alineación que ya hayas hecho, y lo que cambies ahí no modifica la oficial. Es privado: no se publica en el torneo.</p>
 <p class="tip">El enlace de tu equipo permite cambiar la plantilla. Compártelo solo con tu cuerpo técnico; para las familias está el enlace de seguimiento.</p>"""),
 ("anotador", "Anotadores: llevar el acta", """
 <ol class="howto">
 <li>Abre tu enlace: verás todo el calendario y podrás entrar en los partidos que te han asignado.</li>
-<li>Revisa las alineaciones. Si un equipo no la ha enviado, escríbela tú.</li>
+<li>Revisa las alineaciones: 🟢 recibida, ⚪ falta. Si un equipo no la ha enviado, escríbela tú.</li>
 <li>Unos 15 minutos antes, pulsa <b>Cerrar alineaciones</b>.</li>
 <li>Pulsa <b>Empezar el partido</b> y anota goles y tarjetas. Los cambios son opcionales.</li>
+<li>Al acabar cada parte, pulsa <b>Terminar</b>. La siguiente empieza en su minuto: con partes de 20, la segunda en el 20. Un gol en el añadido aparece como 20+2.</li>
+<li>Si hay empate y la categoría lo permite, verás <b>Jugar la prórroga</b> y <b>Tanda de penaltis</b>. El resultado se muestra como 1 – 1 (3-2). La tanda no suma goles ni goleadores.</li>
 <li>Con <b>Finalizar partido</b> eliges el MVP y apuntas las incidencias, que solo veis el organizador y tú.</li>
 </ol>
 <p class="tip">Sin cobertura puedes seguir anotando: se guarda en el móvil y se envía al recuperar la conexión. Para guardar o cerrar alineaciones sí hace falta conexión.</p>"""),
