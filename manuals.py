@@ -83,7 +83,7 @@ M["cupplan360"] = {
 <ol class="howto">
 <li><b>Torneo:</b> escribe el nombre y tu <b>clave de organizador</b> (mínimo 12 letras y números). Guárdala: si la pierdes no se puede recuperar. La tienes siempre en el menú ⚙.</li>
 <li><b>Imagen (opcional):</b> pon tu logotipo y tus colores.</li>
-<li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y puntos.</li>
+<li><b>Categorías:</b> crea una por cada competición (Fútbol 7, 8 u 11), con su duración, tamaño de plantilla y reglas de clasificación.</li>
 <li><b>Equipos:</b> añádelos de uno en uno, varios a la vez o con <b>Importar Excel</b> (solo se leen dorsal, nombre y club). Reparte los grupos a mano o con <b>Sorteo de grupos</b>.</li>
 <li><b>Partidos:</b> pulsa <b>Generar liguilla</b>, indica tus <b>Campos y días</b> y pulsa <b>Repartir horarios</b>. También puedes añadir partidos a mano.</li>
 <li><b>Anotadores:</b> añade a cada persona, envíale su enlace y asígnale partidos.</li>
@@ -104,6 +104,15 @@ M["cupplan360"] = {
 <p>Para mover un partido suelto, tócalo y cambia el día, la hora o el campo. Si choca con otro, la app te avisa.</p>
 <p>Cuando esté listo, pulsa <b>Cerrar</b> en «Cerrar el calendario». Ya no se podrán generar ni borrar partidos por error, pero sí mover uno suelto y cambiar su anotador.</p>
 <p class="tip">Los partidos ya jugados no se tocan al generar la liguilla ni al repartir horarios.</p>"""),
+("fasefinal", "Organizador: clasificación y fase final", """
+<ul>
+<li><b>Reglas de la clasificación:</b> en Categorías, pulsa <b>Editar</b>. Elige los puntos y el orden de los desempates: uno ya preparado (Habitual, Santa Ponsa Cup o Primero la diferencia de goles) o a medida. Puedes aplicarlas a todas las categorías a la vez.</li>
+<li><b>Empates sin resolver:</b> si las reglas no separan a dos equipos cuando termina el grupo, la app te avisa en Partidos. Ordénalos tú o por sorteo.</li>
+<li><b>Fase final:</b> en Partidos, pulsa <b>Crear la fase final</b>, elige cuántos equipos se clasifican y si hay partido por el tercer puesto. Después reparte sus horarios.</li>
+<li><b>Los cruces se rellenan solos</b> al terminar cada grupo y cada ronda. Para que los equipos puedan enviar su alineación, abre un momento la app como organizador: es cuando se guardan los cruces.</li>
+<li><b>Cambiar un cruce:</b> toca el partido y elige otra plaza o un equipo fijo.</li>
+</ul>
+<p>El cuadro se ve en Clasificación y lo ven todos los que tienen el enlace público.</p>"""),
 ("seguimiento", "Organizador: anotadores, alineaciones y seguimiento", """
 <ul>
 <li><b>Asignar anotadores:</b> por campo (si marcas a varias personas, se reparten los partidos) o por partidos, eligiéndolos de una lista. Cada partido lo lleva una sola persona.</li>
