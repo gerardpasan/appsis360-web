@@ -93,7 +93,16 @@ M["cupplan360"] = {
 <p>La pestaña <b>Torneo</b> muestra qué está hecho y qué falta, y desde ahí puedes volver a abrir el asistente.</p>
 <p class="tip">Cuando todos los equipos hayan enviado su plantilla, pulsa <b>Cerrar todas</b> en Equipos: los dorsales quedan fijos y solo tú puedes cambiarlos.</p>
 <p>¿Un equipo no puede enviar su plantilla? Toca el equipo y pulsa <b>Crear la plantilla yo</b>. Puedes pegar la lista completa.</p>
-<p>En Partidos, toca uno para corregir el resultado o leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
+<p>En Partidos, toca uno para ver el resultado y leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
+("organizadores", "Organizador: varios organizadores y registro", """
+<ul>
+<li><b>Invitar a otro organizador:</b> en Torneo, pulsa <b>Invitar a un organizador</b>, escribe su nombre y envíale su enlace. Podrá configurar el torneo como tú. El enlace se muestra una sola vez; si lo pierde, crea uno nuevo.</li>
+<li><b>Permisos:</b> invitar a otros y borrar el torneo solo puedes hacerlo tú, salvo que lo marques al invitarle. Toca su nombre para cambiarlo o quitarle el acceso.</li>
+<li><b>Resultados:</b> solo los cambia el anotador. Si quieres llevarlo tú, abre el partido y pulsa <b>Anotar yo este partido</b>.</li>
+<li><b>Partidos terminados:</b> no se pueden volver a empezar. El anotador puede corregir el acta. Si se finalizó por error, abre el partido y pulsa <b>Reabrir el partido</b>.</li>
+<li><b>Registro de cambios:</b> en Seguimiento ves qué se cambió, quién y cuándo. Si alguien corrige un resultado, te sale un aviso.</li>
+</ul>
+<p class="tip">Si dos organizadores cambian cosas a la vez, se conservan las dos. Si cambian justo lo mismo, vale lo último que se guarde.</p>"""),
 ("calendario", "Organizador: campos, días y horarios", """
 <ol class="howto">
 <li>En Partidos, pulsa <b>Campos y días</b>. Escribe el nombre de cada campo y marca a qué se juega en él (F7, F8 o F11).</li>
@@ -110,7 +119,7 @@ M["cupplan360"] = {
 <li><b>Reglas de la clasificación:</b> en Categorías, pulsa <b>Editar</b>. Elige los puntos y el orden de los desempates: uno ya preparado (Habitual, Santa Ponsa Cup o Primero la diferencia de goles) o a medida. Puedes aplicarlas a todas las categorías a la vez.</li>
 <li><b>Empates sin resolver:</b> si las reglas no separan a dos equipos cuando termina el grupo, la app te avisa en Partidos. Ordénalos tú o por sorteo.</li>
 <li><b>Fase final:</b> en Partidos, pulsa <b>Crear la fase final</b>, elige cuántos equipos se clasifican y si hay partido por el tercer puesto. Después reparte sus horarios.</li>
-<li><b>Los cruces se rellenan solos</b> al terminar cada grupo y cada ronda. Para que los equipos puedan enviar su alineación, abre un momento la app como organizador: es cuando se guardan los cruces.</li>
+<li><b>Los cruces se rellenan solos</b> al terminar cada grupo y cada ronda. Los equipos ya pueden enviar su alineación.</li>
 <li><b>Cambiar un cruce:</b> toca el partido y elige otra plaza o un equipo fijo.</li>
 </ul>
 <p>El cuadro se ve en Clasificación y lo ven todos los que tienen el enlace público.</p>"""),
@@ -141,6 +150,7 @@ M["cupplan360"] = {
 <li>Al acabar cada parte, pulsa <b>Terminar</b>. La siguiente empieza en su minuto: con partes de 20, la segunda en el 20. Un gol en el añadido aparece como 20+2.</li>
 <li>Si hay empate y la categoría lo permite, verás <b>Jugar la prórroga</b> y <b>Tanda de penaltis</b>. El resultado se muestra como 1 – 1 (3-2). La tanda no suma goles ni goleadores.</li>
 <li>Con <b>Finalizar partido</b> eliges el MVP y apuntas las incidencias, que solo veis el organizador y tú.</li>
+<li>¿Un error después de finalizar? Pulsa <b>Corregir el acta</b>, cámbialo y guarda. El partido no se puede volver a empezar y el organizador verá el cambio.</li>
 </ol>
 <p class="tip">Sin cobertura puedes seguir anotando: se guarda en el móvil y se envía al recuperar la conexión. Para guardar o cerrar alineaciones sí hace falta conexión.</p>"""),
 ("familias", "Familias: seguir el torneo", """
