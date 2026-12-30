@@ -830,7 +830,7 @@ M["paylist360"] = {
 <ul>
 <li><b>Todo se pasa solo:</b> eventos nuevos, pagos, teléfonos y plantillas. Con la app abierta, en menos de un minuto.</li>
 <li><b>El código</b> vale una sola vez y 10 minutos. No se lo enseñes a nadie: quien lo use tendrá todos tus eventos.</li>
-<li><b>¿Has perdido un dispositivo?</b> Desde otro, entra en <b>Mis dispositivos</b> y pulsa <b>Quitar</b>. Ya no podrá abrir tus eventos. Después guarda una copia de seguridad nueva, porque las anteriores dejan de servir.</li>
+<li><b>¿Has perdido un dispositivo?</b> Desde otro, entra en <b>Mis dispositivos</b> y pulsa <b>Quitar</b>. Ya no podrá abrir tus eventos. Después guarda una copia de seguridad nueva, porque las anteriores dejan de servir. Si crees que alguien lo tiene desbloqueado, crea también enlaces nuevos para todos los participantes: en cada evento, <b>Más opciones</b> → <b>Gestionar con otros</b>.</li>
 <li><b>Los avisos</b> se activan en cada dispositivo.</li>
 <li><b>En iPhone,</b> si usas la app instalada, ábrela y escribe el código en <b>Ayuda</b>. Safari y la app guardan los datos por separado.</li>
 <li>Puedes unir hasta 8 dispositivos.</li>
@@ -857,7 +857,9 @@ M["paylist360"] = {
 <li><b>Quitar el acceso:</b> en <b>Gestión compartida</b>, pulsa <b>Quitar acceso</b>. El evento desaparece de su app cuando la abra con conexión. Lo que ya haya visto o copiado, como los enlaces de los participantes, no se puede borrar. Si no te fías, crea enlaces nuevos en la ficha de cada persona.</li>
 <li><b>En iPhone,</b> si usas la app instalada, copia el enlace, ábrela y pulsa <b>Me han invitado a gestionar un evento</b>.</li>
 </ul>
-<p class="tip">Invita solo a personas de confianza: verán los nombres, los pagos y los justificantes de todos.</p>"""),
+<p class="tip">Invita solo a personas de confianza: verán los nombres, los pagos y los justificantes de todos.</p>
+<p><b>Si dejas de fiarte de alguien:</b> quítale el acceso y después pulsa <b>Crear enlaces nuevos para todos</b>, en la misma pantalla. Los enlaces de antes dejan de funcionar y tendrás que enviar los nuevos. Los pagos se conservan.</p>
+<p>Si activas los avisos, te llega uno cuando un gestor cambia los datos para el ingreso.</p>"""),
 ("viajes", "Viajes: antes y durante", """
 <ul>
 <li><b>Antes de salir,</b> usa PayList360 para reunir el dinero: hotel, autobús, inscripción…</li>
@@ -913,6 +915,7 @@ M["paylist360"] = {
 <p>Más información en la <a href="/privacidad">política de privacidad</a>.</p>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
+<li><b>No reconoces a quien te pide el dinero:</b> los datos para el ingreso los escribe quien organiza, no PayList360. Si algo no te cuadra, pregúntale por teléfono antes de pagar.</li>
 <li><b>«Este enlace ya no funciona»:</b> quien organiza ha creado otro, te ha quitado de la lista o los datos ya se han borrado. Pídele el actual.</li>
 <li><b>El justificante no se ha subido:</b> el pago sí está apuntado. Pulsa <b>Añadir justificante</b> en tu pago.</li>
 <li><b>Sin conexión:</b> quien organiza puede seguir trabajando. Los cambios se envían solos al recuperar la conexión. Para apuntar un pago desde un enlace sí hace falta conexión.</li>
