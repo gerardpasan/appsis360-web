@@ -78,7 +78,8 @@ M["cupplan360"] = {
 <li><b>Ordenador (Chrome o Edge):</b> pulsa el icono de instalar de la barra de direcciones. Es lo más cómodo para organizar.</li>
 </ul>
 <p>Las familias no necesitan instalar nada.</p>
-<p><b>Con el logotipo del torneo:</b> si instalas la app después de abrir el enlace de un torneo, puede quedar en tu móvil con el logotipo y el nombre de ese torneo. Lo decide el organizador en <b>Imagen → Usarlo como icono de la app</b>. Si ya tenías CupPlan360 instalada, ese icono no cambia: abre el enlace en el navegador e instálala desde ahí.</p>"""),
+<p><b>La app de un torneo, aparte:</b> abre en el navegador el enlace que te han enviado y pulsa <b>Instalar</b>. Queda como una app distinta, solo con ese torneo y con su logotipo, aunque ya tengas CupPlan360. Puedes tener varias, una por torneo, y cada una guarda lo suyo. Si eres organizador, lo encuentras en la pestaña <b>Torneo</b> de tu torneo: <b>Instalar como app aparte</b>. El organizador decide si se usa su logotipo en <b>Imagen → Usarlo como icono de la app</b>.</p>
+<p class="tip">¿El enlace se abre dentro de CupPlan360 y no te deja instalarlo? Desinstala CupPlan360 y vuelve a instalarla una vez: las versiones antiguas ocupaban todos los enlaces. Antes, comprueba que tienes tu clave de organizador o tu enlace.</p>"""),
 ("organizador", "Organizar un torneo", """
 <p>Al crear el torneo, un asistente te guía en 7 pasos. Con <b>Atrás</b> y <b>Siguiente</b> te mueves por ellos, y con <b>Ver todo</b> sales al resumen. Puedes seguir otro día: se guarda solo.</p>
 <ol class="howto">
@@ -90,7 +91,7 @@ M["cupplan360"] = {
 <li><b>Anotadores:</b> añade a cada persona, envíale su enlace y asígnale partidos.</li>
 <li><b>Invitar y publicar:</b> envía a cada equipo su enlace por WhatsApp, pulsa <b>Publicar el torneo</b> y comparte el <b>enlace público</b> con las familias.</li>
 </ol>
-<p>La pestaña <b>Torneo</b> muestra qué está hecho y qué falta, y desde ahí puedes volver a abrir el asistente.</p>
+<p>La pestaña <b>Torneo</b> muestra qué está hecho y qué falta. Mientras falte algo, verás <b>Seguir con el asistente</b>. Con el torneo publicado, la app se abre en <b>Seguimiento</b>.</p>
 <p class="tip">Cuando todos los equipos hayan enviado su plantilla, pulsa <b>Cerrar todas</b> en Equipos: los dorsales quedan fijos y solo tú puedes cambiarlos.</p>
 <p>¿Un equipo no puede enviar su plantilla? Toca el equipo y pulsa <b>Crear la plantilla yo</b>. Puedes pegar la lista completa.</p>
 <p>En Partidos, toca uno para ver el resultado y leer las <b>incidencias</b> que apuntó el anotador. Para borrar el torneo y todos sus datos, abre el menú ⚙.</p>"""),
@@ -127,7 +128,7 @@ M["cupplan360"] = {
 <ul>
 <li><b>Asignar anotadores:</b> por campo (si marcas a varias personas, se reparten los partidos) o por partidos, eligiéndolos de una lista. Cada partido lo lleva una sola persona.</li>
 <li><b>Pedir alineaciones:</b> elige el día o la jornada. Los entrenadores ven el aviso al abrir la app, y puedes enviarles por WhatsApp un enlace que abre directamente la alineación de ese partido.</li>
-<li><b>Seguimiento:</b> todos los partidos en una pantalla. Verás qué alineaciones faltan, cuáles están en juego y cómo han quedado. Toca un partido para ver goles, tarjetas, MVP, alineaciones e incidencias.</li>
+<li><b>Seguimiento:</b> con <b>Partidos</b>, <b>Resultados</b> y <b>Clasificación</b> cambias de vista. Elige la categoría arriba o busca un equipo por su nombre. Verás qué alineaciones faltan, qué partidos están en juego y cómo va cada grupo. Toca un partido para ver goles, tarjetas, MVP, alineaciones e incidencias.</li>
 </ul>"""),
 ("nombres", "Mostrar u ocultar los nombres de los jugadores", """
 <p>El enlace público muestra el nombre y el dorsal en goles, tarjetas, MVP y goleadores. Si prefieres que solo se vea el dorsal, entra como organizador en <b>Partidos → Publicación</b> y pulsa <b>Ocultar los nombres (solo dorsal)</b>. Puedes volver a mostrarlos cuando quieras.</p>
@@ -154,7 +155,17 @@ M["cupplan360"] = {
 </ol>
 <p class="tip">Sin cobertura puedes seguir anotando: se guarda en el móvil y se envía al recuperar la conexión. Para guardar o cerrar alineaciones sí hace falta conexión.</p>"""),
 ("familias", "Familias: seguir el torneo", """
-<p>Abre el enlace público que te envíe el organizador o tu entrenador. Verás los partidos, los resultados en directo, la clasificación y los goleadores, y puedes filtrar por categoría y equipo. Toca un partido para ver sus goles y tarjetas.</p>"""),
+<p>Abre el enlace público que te envíe el organizador o tu entrenador. Verás los partidos, los resultados en directo, la clasificación y los goleadores, y puedes filtrar por categoría y equipo. Toca un partido para ver sus goles y tarjetas.</p>
+<p><b>Busca tu equipo</b> y tócalo: la app lo recuerda y te enseña solo sus partidos. Con <b>Quitar</b> vuelves a verlos todos.</p>"""),
+("avisosmovil", "Avisos en el móvil", """
+<p>Llegan aunque tengas la app cerrada. Pulsa <b>Activar avisos</b> en tu pantalla principal (en Seguimiento, si eres organizador), elige cuáles quieres y acepta el permiso del móvil.</p>
+<ul>
+<li><b>Organizador:</b> actas corregidas después del final, partidos reabiertos e incidencias.</li>
+<li><b>Anotador:</b> cerrar las alineaciones 15 minutos antes, y partidos nuevos o que cambian.</li>
+<li><b>Entrenador:</b> alineación pendiente o pedida, y cambios de día, hora o campo.</li>
+<li><b>Familias:</b> inicio, goles y final de los equipos que elijas.</li>
+</ul>
+<p class="tip">Solo avisan los torneos publicados. Pueden tardar un minuto. En iPhone funcionan con la app instalada en la pantalla de inicio. Para quitarlos: <b>Cambiar los avisos → Desactivar</b>.</p>"""),
 ("estadisticas", "Usarla solo para tu equipo", """
 <p>En la pantalla de entrada elige <b>Usarla sin torneo online</b> y sigue los tres pasos. Es privado y no crea ningún torneo:</p>
 <ol class="howto">
@@ -209,7 +220,7 @@ M["cupplan360"] = {
 <li><b>«El anotador ya ha cerrado las alineaciones»:</b> ya no puedes cambiar la tuya. Habla con él antes de que empiece el partido.</li>
 <li><b>«El organizador ha cerrado las plantillas»:</b> solo él puede cambiarlas. Pídele la corrección.</li>
 <li><b>Hay partidos pendientes de enviar:</b> no cierres la sesión del anotador; se enviarán solos al volver la conexión.</li>
-<li><b>No llega el aviso de 15 minutos:</b> solo funciona con la app abierta.</li>
+<li><b>No llegan los avisos:</b> comprueba que siguen activados en la app y que el móvil permite las notificaciones. El ahorro de batería puede retrasarlos.</li>
 </ul>"""),
 ("actualizaciones", "Actualizaciones", """
 <p>La app se actualiza sola. Al entrar después de un cambio te avisa y puedes tocar <b>Ver novedades</b>. La versión que usas aparece en el pie.</p>"""),
