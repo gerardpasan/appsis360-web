@@ -409,7 +409,13 @@ M["shoplist360"] = {
 <li>Toca el nombre de un producto para cambiar cantidad, nota, precio o <b>quién lo compra</b>. El filtro «Lo mío» muestra solo lo que te toca.</li>
 </ul>"""),
 ("recetas", "Recetas", """
-<p>En la pestaña <b>Recetas</b> busca un plato, pega el enlace de la receta y pulsa «Leer ingredientes». La app ajusta las cantidades a las personas que digas y desmarca lo que suele haber en casa. Después eliges a qué cesta van.</p>"""),
+<ul>
+<li><b>Desde un enlace:</b> en la pestaña <b>Recetas</b> busca un plato en Internet, pega el enlace de la receta y pulsa «Leer ingredientes».</li>
+<li><b>Del recetario:</b> elige entre más de 100 recetas que funcionan sin conexión, con los platos típicos de cada zona: escudella, sopes mallorquines, fabada, pulpo a la gallega, marmitako, papas arrugadas…</li>
+<li><b>Típico estos días:</b> elige tu zona y verás los platos de temporada. Toca uno para abrir su receta.</li>
+<li>La app ajusta las cantidades a las personas que digas, desmarca lo que suele haber en casa y tú eliges a qué cesta van los ingredientes.</li>
+</ul>
+"""),
 ("gastos", "Gastos y reparto", """
 <ul>
 <li>Activa «Apuntar precios y repartir gastos» al crear la cesta o en Más….</li>

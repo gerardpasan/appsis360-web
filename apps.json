@@ -194,22 +194,28 @@
   },
   {
     "slug": "shoplist360",
-    "combina": {"app": "paylist360", "texto": "¿Hay que reunir el dinero antes del viaje o de la fiesta? Con PayList360 cada persona recibe un enlace por WhatsApp, ve lo que le toca y avisa cuando ha pagado. Después, los gastos del camino los repartes con ShopList360."},
+    "combina": {
+      "app": "paylist360",
+      "texto": "¿Hay que reunir el dinero antes del viaje o de la fiesta? Con PayList360 cada persona recibe un enlace por WhatsApp, ve lo que le toca y avisa cuando ha pagado. Después, los gastos del camino los repartes con ShopList360."
+    },
     "name": "ShopList360",
     "category": "Hogar",
     "color": "#2E6B4F",
     "url": "https://shoplist360.appsis360.com/",
-    "tagline": "La lista de la compra que comparte toda la familia.",
-    "description": "Una lista para la compra de siempre y cestas especiales para regalos, fiestas o viajes. Compártelas con tu grupo, mira quién compra qué y reparte los gastos sin hojas de cálculo.",
+    "tagline": "La lista de la compra de toda la familia, con recetas y platos de temporada.",
+    "description": "La lista de la compra de siempre y cestas especiales para fiestas, regalos o viajes, compartidas con tu familia, tu piso o tus amigos. Saca los ingredientes de cualquier receta, elige entre más de 100 recetas del recetario —con los platos típicos de cada zona y época— y reparte los gastos sin hojas de cálculo.",
     "features": [
-      "Compra semanal y cestas especiales",
-      "Grupos: familia, piso, amigos…",
+      "Compra semanal y cestas especiales, compartidas con tu grupo",
+      "Recetas: pega un enlace o elige del recetario y los ingredientes van a la lista",
+      "Platos típicos de temporada de tu zona: escudella, sopes, fabada…",
+      "Dicta los productos y la app te sugiere lo que toca comprar",
       "Quién lo añadió, quién lo compró y a qué precio",
-      "Reparto de gastos opcional: quién paga a quién",
+      "Reparto de gastos y gastos de viaje en cualquier moneda",
+      "Recordatorios y avisos al móvil cuando alguien cambia la lista",
       "Funciona sin cobertura y se instala en el móvil"
     ],
-    "seo_title": "Lista de la compra compartida en familia con reparto de gastos",
-    "keywords": "lista de la compra compartida, familia, piso compartido, reparto de gastos",
+    "seo_title": "Lista de la compra compartida en familia, con recetas y reparto de gastos",
+    "keywords": "lista de la compra compartida, lista de la compra familia, recetas, ingredientes de una receta, platos típicos, piso compartido, reparto de gastos",
     "shots": [
       {
         "src": "img/capturas/shoplist360-1.webp",
@@ -236,7 +242,15 @@
       },
       {
         "q": "¿Saca los ingredientes de una receta?",
-        "a": "Sí. Pega el enlace de la receta y pulsa «Leer ingredientes»: ajusta las cantidades a las personas que digas y desmarca lo que suele haber en casa."
+        "a": "Sí. Pega el enlace de cualquier receta y pulsa «Leer ingredientes», o elige una de las más de 100 del recetario. La app ajusta las cantidades a las personas que digas, desmarca lo que suele haber en casa y tú eliges a qué cesta van."
+      },
+      {
+        "q": "¿Qué son los platos típicos de temporada?",
+        "a": "En Recetas eliges tu zona (Cataluña, Baleares, Galicia, Andalucía…) y la app te propone los platos típicos de estos días, como la escudella en invierno o el tumbet en verano, con su receta lista para pasar a la compra. La zona se guarda en tu móvil."
+      },
+      {
+        "q": "¿Me avisa cuando alguien cambia la lista?",
+        "a": "Sí, si activas los avisos: te llega un aviso cuando otros añaden o compran algo, y puedes programar recordatorios para ti o para todo el grupo. También hay unos pocos recordatorios de temporada al año, que puedes desactivar."
       }
     ]
   },
@@ -356,7 +370,10 @@
   },
   {
     "slug": "paylist360",
-    "combina": {"app": "shoplist360", "texto": "¿Organizas un viaje en grupo? Con PayList360 recaudas antes de salir: hotel, autobús, inscripción. Con ShopList360 repartís lo que se gasta por el camino: gasolina, entradas o la compra, en cualquier moneda, y la app dice quién paga a quién."},
+    "combina": {
+      "app": "shoplist360",
+      "texto": "¿Organizas un viaje en grupo? Con PayList360 recaudas antes de salir: hotel, autobús, inscripción. Con ShopList360 repartís lo que se gasta por el camino: gasolina, entradas o la compra, en cualquier moneda, y la app dice quién paga a quién."
+    },
     "name": "PayList360",
     "category": "Celebraciones",
     "color": "#5B2C6F",
@@ -371,8 +388,8 @@
       "Datos para el ingreso u otras indicaciones en el enlace de cada persona, con botón para copiarlos",
       "Dar por pagado a quien no tiene móvil o cuando tú lo decidas",
       "Aviso en tu móvil cuando alguien apunta un pago o te contesta",
-        "Los mismos eventos en el móvil y en el ordenador: se unen con un código QR, sin cuentas",
-        "Llevar el evento entre varios: tú decides quién solo mira, quién confirma pagos y quién lo cambia todo",
+      "Los mismos eventos en el móvil y en el ordenador: se unen con un código QR, sin cuentas",
+      "Llevar el evento entre varios: tú decides quién solo mira, quién confirma pagos y quién lo cambia todo",
       "El participante puede decir que ya pagó o que no va a pagar, con un comentario",
       "Reclamar por WhatsApp a quien falta, con el mensaje ya escrito",
       "Compartir por WhatsApp un PDF con el estado de los pagos, con nombres, solo los pendientes o solo totales",
