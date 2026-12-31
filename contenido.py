@@ -216,36 +216,44 @@ BLOG = [
 """,
     },
     {
-        "slug": "repartir-minutos-futbol-base-todos-jueguen",
+        "slug": "gestion-partido-futbol-base-convocatoria-acta",
         "fecha": "2026-12-31",
         "tema": "futbol-base",
         "apps": ["statbench360"],
-        "titulo": "Cómo repartir los minutos en fútbol base para que todos jueguen",
-        "desc": "Un método sencillo para que cada jugador sume minutos a lo largo de la temporada: convocatoria, plan de cambios y un repaso mensual con datos.",
-        "emoji": "⏱️",
+        "titulo": "Cómo gestionar un partido de fútbol base como un profesional: de la convocatoria al acta",
+        "desc": "El partido completo en un solo sitio: calendario, convocatoria, alineación, sucesos en directo, acta en PDF y estadísticas de toda la temporada. Así se profesionaliza el seguimiento de un equipo de fútbol base.",
+        "emoji": "📋",
         "cuerpo": """
-<p>En fútbol base, jugar es la mejor forma de aprender. Pero en mitad de un partido igualado es fácil que los mismos se queden en el campo y otros apenas salgan. Repartir bien los minutos no depende de la buena voluntad del momento: depende de llevar un plan.</p>
+<p>En los equipos profesionales, cada partido sigue el mismo proceso: se prepara la convocatoria, se registra todo lo que pasa y al final queda un acta y unos datos con los que trabajar. En fútbol base, muchas veces todo eso vive en un grupo de WhatsApp, una libreta y la memoria del entrenador. Ordenarlo no exige más tiempo: exige hacerlo siempre igual y en un solo sitio.</p>
 
-<h2>Antes del partido: decide el reparto</h2>
+<h2>1. Antes del partido: calendario y datos</h2>
+<p>Empieza por tener el calendario de la temporada a mano, con rival, jornada, fecha y campo de cada partido. Si la federación lo publica en PDF, cárgalo una vez y no tendrás que volver a escribirlo. Cada partido debería tener sus datos básicos antes de empezar: local o visitante, competición, jornada y duración.</p>
+
+<h2>2. La convocatoria</h2>
 <ul>
-<li><b>Cuenta los minutos que hay.</b> Multiplica la duración del partido por los jugadores que hay en el campo. Ese total es lo que vas a repartir entre toda la convocatoria.</li>
-<li><b>Pon un mínimo para cada uno.</b> Por ejemplo, que nadie juegue menos de una parte. Algunas federaciones y clubes tienen normas de minutos mínimos en las categorías pequeñas: consulta las tuyas.</li>
-<li><b>Planifica los cambios por bloques.</b> Decide de antemano en qué minutos entrarán y saldrán los suplentes. Así no dependes de acordarte en plena jugada.</li>
+<li><b>Decide titulares, banquillo y no convocados</b> y elige al capitán.</li>
+<li><b>Colócalos en la pizarra</b> según la formación: así el equipo sabe su posición antes de llegar.</li>
+<li><b>Envíala igual cada semana</b>, por ejemplo como imagen por WhatsApp con el campo, los dorsales, el banquillo y el capitán. Una convocatoria clara evita llamadas y malentendidos con las familias.</li>
+<li><b>Planifica los cambios</b> con el minuto previsto, para no improvisar en plena jugada.</li>
 </ul>
 
-<h2>Durante el partido: apunta cada cambio</h2>
-<p>Lo importante es registrar el minuto de cada entrada y salida. Con eso, los minutos de cada jugador salen solos y no hace falta calcular nada en la banda. Si el partido lo pide, puedes saltarte el plan, pero lo verás reflejado y podrás compensarlo en el siguiente.</p>
+<h2>3. Durante el partido: todo con su minuto</h2>
+<p>Cronómetro, goles, asistencias, tarjetas, cambios y notas, cada suceso con el minuto en el que pasa. Es la base de todo lo demás. Dos reglas lo hacen posible desde la banda: que apuntar cueste un toque y que cualquier error se pueda corregir después sin rehacer el partido. En fútbol 8, añade el control por cuartos: quién juega cada cuarto y quién no llega al mínimo.</p>
 
-<h2>Después: repasa la temporada, no solo el partido</h2>
-<p>Un partido suelto puede ser desigual. Lo que importa es el total: revisa cada mes cuántos minutos lleva cada jugador y quién va por detrás. Con ese dato, en el siguiente partido le das más protagonismo a quien menos ha jugado.</p>
+<h2>4. Al terminar: el acta</h2>
+<p>Al pitido final, el partido debería quedar cerrado con su acta: resultado, alineación, goleadores, asistencias, tarjetas, cambios y minutos de cada jugador. Un acta en PDF se comparte con el club, el cuerpo técnico o las familias, y deja constancia de lo que pasó sin depender de la memoria de nadie.</p>
+
+<h2>5. La temporada: datos para decidir</h2>
 <ul>
-<li>Compara también los minutos por posición: un jugador puede sumar minutos pero siempre en el mismo sitio.</li>
-<li>Comparte los datos con tu cuerpo técnico: decidir con números evita discusiones.</li>
-<li>Explícaselo a las familias al principio de la temporada: saber que hay un plan da tranquilidad.</li>
+<li><b>Balance del equipo:</b> victorias, empates, derrotas y goles a favor y en contra.</li>
+<li><b>Acumulados por jugador:</b> minutos, goles, asistencias y tarjetas, por competición.</li>
+<li><b>Informe de temporada:</b> un resumen para el club o para la reunión de final de curso.</li>
+<li><b>Datos compartidos:</b> que el segundo entrenador o el delegado vean lo mismo que tú, con permiso del club, porque son datos de menores.</li>
 </ul>
+<p>Con todo esto, las conversaciones con jugadores, familias y club se basan en datos y no en impresiones. Esa es la diferencia entre llevar un equipo y gestionarlo.</p>
 
 <h2>Una app para hacerlo</h2>
-<p><b>StatBench360</b> tiene un planificador de rotaciones: preparas los cambios antes del partido y te avisa cuando toca hacer cada uno. Registras los cambios en dos toques desde la banda y calcula solo los minutos de cada jugador, por partido y por temporada. Funciona sin cobertura y es gratis.</p>
+<p><b>StatBench360</b> reúne todo el proceso en el móvil: carga el calendario de la federación en PDF, prepara la convocatoria en la pizarra y la envía por WhatsApp, registra el partido en directo con un toque y planifica los cambios con aviso. Al terminar genera el acta en PDF y la hoja de cálculo, y guarda las estadísticas e informes de toda la temporada. Funciona sin cobertura, sirve para fútbol 11 y fútbol 8 y es gratis.</p>
 """,
     },
     {
