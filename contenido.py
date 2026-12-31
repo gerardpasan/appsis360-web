@@ -215,4 +215,104 @@ BLOG = [
 <p><b>SecretGift360</b> te permite hacer tu lista de deseos con fotos, tienda, talla o color y enviarla al grupo en un solo enlace de WhatsApp. Cada uno reserva en secreto lo que regala, solo o entre varios, y nadie repite. Quien la recibe no instala nada ni crea cuenta, y la lista se conserva de un año a otro. Es gratis.</p>
 """,
     },
+    {
+        "slug": "repartir-minutos-futbol-base-todos-jueguen",
+        "fecha": "2026-12-31",
+        "tema": "futbol-base",
+        "apps": ["statbench360"],
+        "titulo": "Cómo repartir los minutos en fútbol base para que todos jueguen",
+        "desc": "Un método sencillo para que cada jugador sume minutos a lo largo de la temporada: convocatoria, plan de cambios y un repaso mensual con datos.",
+        "emoji": "⏱️",
+        "cuerpo": """
+<p>En fútbol base, jugar es la mejor forma de aprender. Pero en mitad de un partido igualado es fácil que los mismos se queden en el campo y otros apenas salgan. Repartir bien los minutos no depende de la buena voluntad del momento: depende de llevar un plan.</p>
+
+<h2>Antes del partido: decide el reparto</h2>
+<ul>
+<li><b>Cuenta los minutos que hay.</b> Multiplica la duración del partido por los jugadores que hay en el campo. Ese total es lo que vas a repartir entre toda la convocatoria.</li>
+<li><b>Pon un mínimo para cada uno.</b> Por ejemplo, que nadie juegue menos de una parte. Algunas federaciones y clubes tienen normas de minutos mínimos en las categorías pequeñas: consulta las tuyas.</li>
+<li><b>Planifica los cambios por bloques.</b> Decide de antemano en qué minutos entrarán y saldrán los suplentes. Así no dependes de acordarte en plena jugada.</li>
+</ul>
+
+<h2>Durante el partido: apunta cada cambio</h2>
+<p>Lo importante es registrar el minuto de cada entrada y salida. Con eso, los minutos de cada jugador salen solos y no hace falta calcular nada en la banda. Si el partido lo pide, puedes saltarte el plan, pero lo verás reflejado y podrás compensarlo en el siguiente.</p>
+
+<h2>Después: repasa la temporada, no solo el partido</h2>
+<p>Un partido suelto puede ser desigual. Lo que importa es el total: revisa cada mes cuántos minutos lleva cada jugador y quién va por detrás. Con ese dato, en el siguiente partido le das más protagonismo a quien menos ha jugado.</p>
+<ul>
+<li>Compara también los minutos por posición: un jugador puede sumar minutos pero siempre en el mismo sitio.</li>
+<li>Comparte los datos con tu cuerpo técnico: decidir con números evita discusiones.</li>
+<li>Explícaselo a las familias al principio de la temporada: saber que hay un plan da tranquilidad.</li>
+</ul>
+
+<h2>Una app para hacerlo</h2>
+<p><b>StatBench360</b> tiene un planificador de rotaciones: preparas los cambios antes del partido y te avisa cuando toca hacer cada uno. Registras los cambios en dos toques desde la banda y calcula solo los minutos de cada jugador, por partido y por temporada. Funciona sin cobertura y es gratis.</p>
+""",
+    },
+    {
+        "slug": "regalo-san-valentin-acertar-lista-de-deseos",
+        "fecha": "2026-12-31",
+        "tema": "celebraciones",
+        "apps": ["secretgift360"],
+        "titulo": "San Valentín: cómo acertar con el regalo gracias a una lista de deseos",
+        "desc": "Pistas para acertar sin preguntar directamente, cómo usar una lista de deseos en pareja sin perder la sorpresa y qué hacer si se te echa el tiempo encima.",
+        "emoji": "💘",
+        "cuerpo": """
+<p>El regalo de San Valentín tiene una dificultad especial: quieres acertar, pero sin preguntar «¿qué quieres?», que quita toda la gracia. Una lista de deseos bien usada resuelve las dos cosas.</p>
+
+<h2>Empieza por las pistas</h2>
+<ul>
+<li><b>Fíjate en lo que comenta.</b> Ese libro que quiere leer, la crema que se le acabó o el sitio al que le apetece ir.</li>
+<li><b>Mira lo que usa a diario.</b> Unos auriculares gastados o una funda rota son una pista clarísima.</li>
+<li><b>Piensa en planes, no solo en cosas.</b> Una cena, una escapada o una entrada para un concierto también cuentan, y se recuerdan más.</li>
+</ul>
+
+<h2>Una lista de deseos en pareja</h2>
+<p>Muchas parejas tienen una lista de deseos siempre abierta: cada uno apunta lo que le gustaría tener, con la talla, el color o la tienda, y el otro elige de ahí cuando quiere. La sorpresa sigue existiendo porque no sabes qué ni cuándo te lo van a regalar.</p>
+<p>Si además la compartís con la familia, sirve para el cumpleaños y para Reyes, y nadie repite regalo.</p>
+
+<h2>Si se te echa el tiempo encima</h2>
+<ul>
+<li>Un plan reservado para ese día vale tanto como un regalo.</li>
+<li>Una nota escrita a mano con un detalle pequeño suele emocionar más que algo caro.</li>
+<li>Apunta ya en el calendario la fecha del año que viene, con dos semanas de margen.</li>
+</ul>
+
+<h2>Una app para hacerlo</h2>
+<p><b>SecretGift360</b> te permite hacer tu lista de deseos con fotos, tienda, talla o color, y compartirla con un solo enlace por WhatsApp. Quien la recibe reserva en secreto lo que va a regalar, sin instalar nada ni crear cuenta, y la lista se conserva para otras fechas. Es gratis.</p>
+""",
+    },
+    {
+        "slug": "dividir-gastos-cena-viaje-grupo-sin-discusiones",
+        "fecha": "2026-12-31",
+        "tema": "celebraciones",
+        "apps": ["paylist360"],
+        "titulo": "Cómo dividir los gastos de una cena o un viaje de grupo sin discusiones",
+        "desc": "Reglas claras antes de empezar, plazos de pago y un control sencillo de quién ha pagado: así se organizan las cuentas de un grupo sin perseguir a nadie.",
+        "emoji": "💶",
+        "cuerpo": """
+<p>Organizar la cena de empresa, el viaje con los amigos o el regalo del grupo es lo fácil. Lo difícil viene después: saber quién ha pagado, recordárselo a quien falta y que nadie se sienta incómodo. Con unas reglas claras desde el principio, las cuentas dejan de ser un problema.</p>
+
+<h2>1. Deja claras las cuentas antes de empezar</h2>
+<ul>
+<li><b>Cuánto paga cada uno.</b> A partes iguales, o distinto si hay niños, quien no bebe o quien solo va a una parte del viaje.</li>
+<li><b>Qué incluye.</b> La cena, las bebidas, el alojamiento, la gasolina… Que nadie se lleve sorpresas.</li>
+<li><b>Cómo se paga.</b> Transferencia, Bizum o en mano, y a qué cuenta o a qué móvil.</li>
+</ul>
+
+<h2>2. Pon plazos, sobre todo en los viajes</h2>
+<p>En un viaje suele haber una señal para reservar y el resto más adelante. Divídelo en plazos con fecha límite: una parte para la reserva y otra unas semanas antes de salir. Así nadie tiene que adelantar todo el dinero.</p>
+
+<h2>3. Pide el justificante</h2>
+<p>Cuando hay muchas personas, es fácil confundir quién ha pagado. Pedir una captura de la transferencia o del Bizum evita dudas y discusiones al final.</p>
+
+<h2>4. Recuerda los pagos sin perseguir a nadie</h2>
+<p>Un recordatorio amable, unos días antes del plazo, funciona mejor que un mensaje en el grupo señalando a quien falta. Y compartir un resumen con el estado de los pagos, solo con totales si se prefiere, mantiene a todos informados sin exponer a nadie.</p>
+
+<h2>5. Cierra las cuentas</h2>
+<p>Cuando todo esté pagado, avisa y cierra la lista. Si sobra dinero, decide entre todos qué hacer con él: devolverlo o guardarlo para la próxima.</p>
+
+<h2>Una app para hacerlo</h2>
+<p><b>PayList360</b> está pensada para quien organiza y acaba persiguiendo pagos. Pones a la gente, cuánto paga cada uno y los plazos. Cada persona recibe un enlace por WhatsApp, ve solo lo suyo y apunta su pago con el justificante, y tú lo confirmas. Ves de un vistazo quién está al día y puedes reclamar a quien falta con el mensaje ya escrito. Los participantes no instalan nada y es gratis.</p>
+""",
+    },
 ]

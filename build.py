@@ -11,6 +11,7 @@ from contenido import TEMAS, BLOG, CATS
 from datetime import date
 
 DOMINIO = "https://appsis360.com"
+INSTAGRAM = "https://www.instagram.com/appsis360/"
 EMAIL = "soporte@appsis360.com"
 # Datos del titular. Añade "nif" y "domicilio" cuando los tengas (la LSSI los exige).
 TITULAR = {
@@ -79,7 +80,8 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 </main>
 <footer><div class="wrap">
   <div><a class="brand" href="/"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
-  <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
+  <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p>
+  <p style="margin:8px 0 0"><a href="{INSTAGRAM}" rel="me noopener" target="_blank">📸 Síguenos en Instagram: @appsis360</a></p></div>
   <nav aria-label="Legal">
     <a href="/blog/">Blog</a><a href="/futbol-base/">Fútbol base</a><a href="/regalos-y-eventos/">Regalos y eventos</a><a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
     <a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
@@ -149,7 +151,7 @@ def build_index():
                 body, current="apps", ld={
                     "@context": "https://schema.org", "@graph": [
                         {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/",
-                         "logo": DOMINIO + "/img/logo.svg", "email": EMAIL},
+                         "logo": DOMINIO + "/img/logo.svg", "email": EMAIL, "sameAs": [INSTAGRAM]},
                         {"@type": "WebSite", "name": "Appsis360", "url": DOMINIO + "/", "inLanguage": "es"},
                         {"@type": "ItemList", "itemListElement": [
                             {"@type": "ListItem", "position": i + 1, "url": f"{DOMINIO}/apps/{a['slug']}/", "name": a["name"]}
@@ -227,6 +229,7 @@ def build_app(a):
       <p style="margin:14px 0 0"><a class="btn btn-dark" href="{a['url']}">Abrir la app</a></p>
     </div>
     <div class="panel"><h3>Tus datos</h3><p style="margin:0;color:var(--muted)">{e(DATOS.get(a['slug'], ''))} <a href="/privacidad">Más información</a>.</p></div>
+    <div class="panel"><h3>Consejos y novedades</h3><p style="margin:0 0 14px;color:var(--muted)">Trucos para sacarle partido a {e(a['name'])} y las mejoras de cada versión.</p><a class="btn btn-dark" href="{INSTAGRAM}" rel="noopener" target="_blank">Síguenos en Instagram</a></div>
     <div class="panel"><h3>¿Una idea para {e(a['name'])}?</h3><p style="margin:0 0 14px;color:var(--muted)">Las mejoras salen de lo que proponen quienes la usan.</p><a class="btn btn-dark" href="/ideas?app={a['slug']}">Propón una mejora</a></div>
   </aside>
 </div></section>
