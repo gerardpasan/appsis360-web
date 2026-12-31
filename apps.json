@@ -5,17 +5,21 @@
     "category": "Fútbol",
     "color": "#002B66",
     "url": "https://statbench360.appsis360.com/",
-    "tagline": "Estadísticas de tus partidos de fútbol, en directo y desde la banda.",
-    "description": "Para entrenadores de Fútbol 11 y Fútbol 8 que quieren llevar el partido al detalle sin papel ni libreta: marcador, goles, asistencias, tarjetas, cambios y minutos de cada jugador, todo desde el móvil.",
+    "tagline": "Gestiona cada partido de fútbol base como un profesional: de la convocatoria al acta.",
+    "description": "Para entrenadores de fútbol 11 y fútbol 8 que quieren dejar la libreta y el grupo de WhatsApp desordenado. Prepara la convocatoria en la pizarra y envíala por WhatsApp, lleva el partido en directo desde la banda con un toque y termina con el acta en PDF y las estadísticas de cada jugador para toda la temporada. Todo en el móvil y sin cobertura.",
     "features": [
-      "Cronómetro, marcador y registro de goles y tarjetas con un toque",
-      "Cambios en dos toques y planificador de rotaciones con aviso",
-      "Minutos jugados y estadísticas por jugador y temporada",
-      "Cronología editable: todo se recalcula solo",
+      "Calendario de la federación desde su PDF: rival, jornada, fecha y campo solos",
+      "Convocatoria en la pizarra con banquillo y capitán, enviada como imagen por WhatsApp",
+      "Cronómetro, goles, asistencias, tarjetas y cambios con un toque desde la banda",
+      "Planificador de cambios con aviso, y control de cuartos en fútbol 8",
+      "Acta del partido en PDF y en hoja de cálculo al pitido final",
+      "Minutos, goles y tarjetas por jugador e informe de temporada en PDF",
+      "Mi club: nombre y escudo en la app, las actas y las imágenes",
+      "Equipo compartido con otro entrenador o el delegado, con un código",
       "Funciona sin cobertura y se instala como app"
     ],
-    "seo_title": "App de estadísticas de fútbol base para entrenadores",
-    "keywords": "fútbol base, estadísticas, minutos jugados, entrenador, fútbol 7, fútbol 8, fútbol 11",
+    "seo_title": "App para entrenadores de fútbol base: convocatoria, estadísticas y acta del partido",
+    "keywords": "app entrenador fútbol base, estadísticas fútbol base, convocatoria fútbol, acta partido fútbol, minutos jugados, fútbol 8, fútbol 11",
     "shots": [
       {
         "src": "img/capturas/statbench360-1.webp",
@@ -37,8 +41,16 @@
         "a": "Sí. Al empezar eliges Fútbol 11 o Fútbol 8. En Fútbol 8 se juega por cuartos, dos por parte, con la duración que elijas, y la app avisa de quién no llega al mínimo de cuartos."
       },
       {
+        "q": "¿Puedo enviar la convocatoria por WhatsApp?",
+        "a": "Sí. Preparas la convocatoria en la pizarra (titulares, banquillo, no convocados y capitán) y la envías como imagen por WhatsApp, con el escudo de tu club si lo has puesto en «Mi club»."
+      },
+      {
         "q": "¿Qué estadísticas guarda de cada jugador?",
         "a": "Minutos, goles, asistencias y tarjetas de cada partido, y los acumulados de la temporada con filtro por competición. El acta del partido y el informe de temporada se sacan en PDF."
+      },
+      {
+        "q": "¿Puedo compartir el equipo con otro entrenador?",
+        "a": "Sí. Con «Invitar a otro entrenador» le envías por WhatsApp un mensaje con la app, el equipo y los pasos para entrar. El equipo compartido tiene un código de edición para entrenadores y otro de solo lectura para delegados y familias."
       },
       {
         "q": "¿Cuánto cuesta y hay que registrarse?",
@@ -52,19 +64,21 @@
     "category": "Fútbol",
     "color": "#0B1A33",
     "url": "https://cupplan360.appsis360.com/",
-    "tagline": "La app para organizar un torneo de fútbol base: partidos, equipos y resultados en directo para todos.",
-    "description": "Pensada para organizadores de torneos de fútbol base con partidos cortos y varios encuentros el mismo día. El organizador crea categorías, equipos y grupos, genera el calendario con horarios por campo e invita a cada equipo con su enlace. Los anotadores llevan el acta de cada partido desde el móvil, la clasificación se calcula sola y las familias siguen resultados, goleadores y clasificación en directo con un enlace público. Los entrenadores envían su plantilla y su alineación, y planifican sus cambios para que todos sumen minutos.",
+    "tagline": "Organiza tu torneo de fútbol base sin papeles: calendario, actas y resultados en directo para las familias.",
+    "description": "Para organizadores de torneos de fútbol base con muchos partidos cortos el mismo día. Un asistente paso a paso te guía para crear categorías, equipos y grupos; la app reparte los partidos por campos y horarios sin que coincidan; los anotadores llevan el acta desde el móvil; la clasificación y la fase final se rellenan solas, y las familias siguen el torneo en directo con un enlace. Los entrenadores envían su plantilla y su alineación.",
     "features": [
-      "Organizador: categorías, equipos, grupos por sorteo, calendario con horarios por campo, logotipo y colores del torneo",
-      "Invitación por enlace a cada equipo; importar los listados de jugadores desde Excel",
-      "Anotadores: acta del partido en el móvil (cronómetro, goles, tarjetas, MVP), también sin conexión",
-      "Clasificación automática con desempate por enfrentamiento directo, diferencia de goles y goles a favor",
-      "Entrenadores: plantilla, alineación con plazo y plan de cambios para repartir los minutos",
-      "Familias: enlace público con resultados en directo, goleadores y clasificación; el organizador puede ocultar los nombres y dejar solo el dorsal",
-      "Próximamente: fases finales y eliminatorias, sanciones y avisos con la app cerrada"
+      "Asistente de 7 pasos: torneo, imagen, categorías, equipos, partidos, anotadores e invitaciones",
+      "Calendario automático por campos y días, sin que coincidan los partidos",
+      "Varios organizadores y anotadores, cada uno con su enlace",
+      "Acta del partido en el móvil: cronómetro, goles, tarjetas y MVP, también sin conexión",
+      "Clasificación automática con tus reglas de puntos y desempate",
+      "Fase final en un paso: los cruces se rellenan solos y el cuadro lo ve todo el mundo",
+      "Seguimiento en directo: alineaciones pendientes, partidos en juego y resultados",
+      "Familias: resultados, goleadores y clasificación con un enlace; se pueden ocultar los nombres",
+      "El torneo se instala como su propia app, con su logotipo y su nombre"
     ],
-    "seo_title": "App para organizar torneos de fútbol base: partidos, cambios y resultados en directo",
-    "keywords": "organizar torneo fútbol base, app torneos fútbol, resultados en directo torneo, clasificación torneo, cambios y minutos",
+    "seo_title": "App para organizar torneos de fútbol base: calendario, actas, clasificación y fase final",
+    "keywords": "organizar torneo fútbol base, app torneos fútbol, calendario torneo, clasificación automática, fase final, resultados en directo",
     "shots": [
       {
         "src": "img/capturas/cupplan360-1.webp",
@@ -77,11 +91,15 @@
     ],
     "beta": true,
     "demo_note": "Los torneos, jugadores y partidos de las capturas son ficticios. Para probarla puedes usar datos inventados.",
-    "dev_note": "CupPlan360 sigue en desarrollo. El modo organizador ya permite montar el torneo, el calendario, los anotadores y el enlace público para las familias. En próximas versiones, en las que ya estamos trabajando, llegarán las fases finales y eliminatorias, las sanciones y los avisos con la app cerrada.",
+    "dev_note": "CupPlan360 está en beta abierta: ya puedes organizar un torneo completo, del calendario a la fase final. Seguimos mejorándola con lo que nos cuentan los organizadores.",
     "faq": [
       {
         "q": "¿Quién usa CupPlan360 en un torneo?",
         "a": "El organizador crea categorías, equipos, grupos y calendario; los anotadores llevan el acta de cada partido desde el móvil; los entrenadores envían plantilla y alineación, y las familias siguen el torneo en directo."
+      },
+      {
+        "q": "¿Hace el calendario por mí?",
+        "a": "Sí. Defines tus campos y los días del torneo y la app reparte los partidos de todas las categorías sin que coincidan. Después puedes retocarlo y cerrarlo."
       },
       {
         "q": "¿Cómo siguen las familias los resultados?",
@@ -89,7 +107,7 @@
       },
       {
         "q": "¿Cómo se calcula la clasificación?",
-        "a": "Sola, al finalizar cada partido. Los empates se deshacen por enfrentamiento directo, diferencia de goles y goles a favor."
+        "a": "Sola, al terminar cada partido, con las reglas de puntos y desempate que elijas para cada torneo o categoría. Si un empate no se resuelve, el organizador decide el orden o lo sortea, y la fase final se rellena sola."
       },
       {
         "q": "¿Se pueden cargar los jugadores desde Excel?",
@@ -103,17 +121,20 @@
     "category": "Fútbol",
     "color": "#0E3A6B",
     "url": "https://pitchplan360.appsis360.com/",
-    "tagline": "El planificador de entrenos de tu club de fútbol base.",
-    "description": "Organiza el uso de los campos durante toda la temporada: define el horario tipo una vez y ajusta cada semana según partidos, festivos o equipos que no entrenan. Comparte el resultado en PDF o por WhatsApp.",
+    "tagline": "Reparte los campos y vestuarios de tu club en minutos y avisa a entrenadores y familias.",
+    "description": "Para coordinadores de clubes de fútbol base que cada semana rehacen el puzle de campos y horarios. Defines el horario tipo de la temporada una vez y cada semana solo ajustas lo que cambia: partidos, festivos o equipos que no entrenan. La app asigna los vestuarios y prepara el PDF y el mensaje de WhatsApp para entrenadores y familias, con lo que cambia esa semana.",
     "features": [
-      "Horario tipo de temporada por equipo y campo",
+      "Horario tipo de temporada por equipo, campo y franja",
       "Ajustes semana a semana con propuestas automáticas",
-      "Gestión de partidos, festivos y ausencias",
-      "Exportación a PDF y envío por WhatsApp",
+      "Partidos, festivos y ausencias, con propuestas para recolocar los entrenos",
+      "Vestuarios asignados sin repetir entre equipos que entrenan seguidos",
+      "PDF por equipos, hoja de cambios de la semana y PDF para las familias",
+      "Mensaje de WhatsApp listo para entrenadores y familias",
+      "Carga tu horario o tus equipos desde Excel",
       "Funciona sin conexión"
     ],
-    "seo_title": "Planificador de entrenamientos y campos para clubes de fútbol base",
-    "keywords": "horario entrenamientos, campos de fútbol, club fútbol base, planificador",
+    "seo_title": "Planificador de entrenamientos, campos y vestuarios para clubes de fútbol base",
+    "keywords": "planificar entrenamientos fútbol base, horario campos club, vestuarios, coordinador fútbol base, horario entrenos WhatsApp",
     "shots": [
       {
         "src": "img/capturas/pitchplan360-1.webp",
@@ -136,8 +157,8 @@
         "a": "Sí. Desde el menú Más, «Cargar horario desde Excel» acepta archivos .xlsx, .xls, .ods o .csv. También hay una plantilla para cargar equipos y campos."
       },
       {
-        "q": "¿Cómo envío el horario a los entrenadores?",
-        "a": "La app genera el horario de la semana en PDF, listo para imprimir o enviar, y prepara un mensaje de WhatsApp con los entrenos y los cambios."
+        "q": "¿Cómo envío el horario a los entrenadores y a las familias?",
+        "a": "La app genera el PDF de la semana por equipos, una hoja con lo que cambia y por qué, y un PDF para las familias. También prepara el mensaje de WhatsApp con los entrenos, los días sin entreno y los partidos, que puedes retocar antes de enviarlo."
       },
       {
         "q": "¿Dónde se guardan los datos?",
@@ -151,8 +172,8 @@
     "category": "Productividad",
     "color": "#002B66",
     "url": "https://time360.appsis360.com/",
-    "tagline": "Controla tus horas por proyecto y lo que realmente te cuestan.",
-    "description": "Para profesionales y pequeños equipos que trabajan por proyectos: cuenta el tiempo en tiempo real, planifica con el calendario laboral y prepara propuestas profesionales para tus clientes.",
+    "tagline": "Descubre en qué se te va el tiempo y cuánto te cuesta de verdad cada proyecto.",
+    "description": "Para autónomos, profesionales y pequeños equipos que trabajan por proyectos y no saben si les salen a cuenta. Cuenta las horas con un toque, calcula el coste real de cada proyecto con tus tarifas, planifica con el calendario laboral de tu comunidad y prepara propuestas profesionales para tus clientes.",
     "features": [
       "Contador por proyecto con un solo toque",
       "Coste real de cada proyecto según tus tarifas",
@@ -260,18 +281,21 @@
     "category": "Movilidad",
     "color": "#2457D6",
     "url": "https://nextstop360.appsis360.com/",
-    "tagline": "Muévete por Mallorca en transporte público y en bici sin pasarte de parada.",
-    "description": "Te dice cómo llegar en metro, tren, autobús o BiciPalma por Mallorca, combinándolos si así llegas antes, y te avisa con una alarma cuando llegas a tu parada. También puedes compartir tu viaje en directo con quien te espera.",
+    "tagline": "Muévete por Mallorca sin coche: la mejor ruta, cuándo pasa tu bus y aviso antes de tu parada.",
+    "description": "Para moverte por Mallorca en metro, tren, autobús o BiciPalma sin estrés. Te dice la mejor combinación y cuándo pasan los próximos buses, metros o trenes por tu parada, con la hora a la que llegas. Te avisa antes de bajar, te propone volver a casa con un toque y puedes compartir tu viaje en directo con quien te espera.",
     "features": [
-      "Rutas con EMT Palma y TIB (metro, tren y autobús)",
-      "BiciPalma sola o combinada con bus y metro, con bicis libres en directo",
-      "Alarma al acercarte a tu parada",
+      "Rutas con EMT Palma y TIB: metro, tren, autobús y bus a demanda",
+      "Cuándo pasan los próximos buses, metros o trenes y a qué hora llegas",
+      "BiciPalma sola o combinada, con bicis libres en directo",
+      "Alarma antes de tu parada, también en cada transbordo",
+      "Volver a casa con un toque cuando estás fuera",
+      "Rutas con dos transbordos o con un tramo en taxi cuando no hay otra opción",
       "Viaje en directo para compartir con quien te espera",
-      "Datos de paradas y líneas actualizados cada semana",
+      "El tiempo en la portada y consejos para moverte",
       "Se instala en el móvil como una app"
     ],
-    "seo_title": "App de transporte público y BiciPalma en Mallorca con alarma de parada",
-    "keywords": "transporte público Mallorca, EMT Palma, TIB, metro, tren, autobús, BiciPalma, bici Palma, alarma parada",
+    "seo_title": "Bus, metro, tren y BiciPalma en Mallorca: rutas, próximas salidas y alarma de parada",
+    "keywords": "bus Mallorca, EMT Palma, TIB, metro Palma, tren Mallorca, BiciPalma, alarma parada bus, cuándo pasa el bus",
     "shots": [
       {
         "src": "img/capturas/nextstop360-1.webp",
@@ -289,6 +313,10 @@
         "a": "Metro, tren y autobús de EMT Palma y TIB, el bus a demanda de la EMT y las bicis de BiciPalma, solas o combinadas con bus y metro cuando así llegas antes."
       },
       {
+        "q": "¿Me dice cuándo pasa el bus?",
+        "a": "Sí. Cada opción de viaje muestra cuándo pasan los próximos buses, metros o trenes por tu parada según el horario y a qué hora llegas, y tiene un botón para ver el tiempo real en la app de la EMT o en las webs del TIB y SFM."
+      },
+      {
         "q": "¿Me avisa cuando llego a mi parada?",
         "a": "Sí. Te avisa al acercarte a tu parada. Si se apaga la pantalla, te llegan dos notificaciones: «Prepárate para bajar» una parada antes y «¡Bájate ya!»."
       },
@@ -298,7 +326,7 @@
       },
       {
         "q": "¿Guarda mi ubicación?",
-        "a": "No. La ubicación se usa en tu dispositivo para calcular la ruta y avisarte en tu parada, y no se guarda."
+        "a": "No. La ubicación se usa en tu dispositivo para calcular la ruta, avisarte en tu parada y proponerte la vuelta a casa, y no se guarda. Si guardas tu casa, se queda solo en tu móvil."
       }
     ]
   },
@@ -308,7 +336,7 @@
     "category": "Celebraciones",
     "color": "#A81529",
     "url": "https://secretgift360.appsis360.com/",
-    "tagline": "Amigo invisible, Roba un regalo y lista de deseos, por WhatsApp y sin registro.",
+    "tagline": "Amigo invisible, Roba un regalo y lista de deseos por WhatsApp: sin regalos repetidos y sin que nadie instale nada.",
     "description": "Para quien siempre acaba organizando los regalos. Sortea el amigo invisible sin que nadie vea el resultado, ni siquiera tú; juega a robar regalos con turnos sorteados; o haz tu lista de deseos y mándala al grupo para que cada uno reserve en secreto lo que te regala. Los demás no instalan nada: abren un enlace de WhatsApp.",
     "features": [
       "Lista de deseos con fotos, tienda, talla o color: un solo enlace para todo el grupo",
@@ -378,7 +406,7 @@
     "category": "Celebraciones",
     "color": "#5B2C6F",
     "url": "https://paylist360.appsis360.com/",
-    "tagline": "Controla quién ha pagado y quién falta en tu evento.",
+    "tagline": "Se acabó perseguir pagos: cada uno ve lo que le toca y tú sabes quién ha pagado y quién falta.",
     "description": "Para quien organiza eventos, torneos, fiestas, viajes de grupo o regalos y acaba persiguiendo pagos. Pones a la gente, cuánto paga cada uno y los plazos. Cada persona recibe un enlace por WhatsApp, apunta su pago con el justificante y tú lo confirmas. Los participantes no instalan nada.",
     "features": [
       "Lista de personas escrita, pegada o desde la agenda del móvil (Android)",

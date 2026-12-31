@@ -214,3 +214,8 @@ a.crumb:hover,a.crumb:focus-visible{background:rgba(127,127,127,.15)}
 .doc article h2,.doc h2{scroll-margin-top:80px}
 .card.post .post-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .filters a.chip{text-decoration:none}
+.card.problema{border-top:3px solid var(--tc)}
+.card.problema .pr-ico{font-size:30px;line-height:1}
+.card.problema h3{font-size:19px}
+.card.problema p{color:var(--muted)}
+.card.problema .more{margin-top:auto;font-weight:700;color:var(--accent)}

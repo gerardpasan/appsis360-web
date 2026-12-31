@@ -117,6 +117,7 @@ def build_index():
   <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
 
+{problemas_portada()}
 <section id="apps"><div class="wrap">
   <p class="eyebrow">Catálogo</p>
   <h2>Todas nuestras apps</h2>
@@ -430,6 +431,33 @@ def post_card(b, up="/"):
   <p>{e(b['desc'])}</p>
   <span class="post-meta">{fecha_txt(b['fecha'])} · {minutos(b['cuerpo'])} min de lectura</span>
 </a>"""
+
+
+PROBLEMAS = [
+    ("🛒", "«¿Qué faltaba?» en el súper", "Una lista que toda la familia ve y tacha al momento, con las recetas de la semana.", "shoplist360"),
+    ("🎁", "Dos regalos iguales en Reyes", "Tu lista de deseos por WhatsApp: cada uno reserva en secreto y nadie repite.", "secretgift360"),
+    ("💶", "Perseguir a quien no ha pagado", "Cada uno ve lo que le toca en su enlace y tú sabes quién falta.", "paylist360"),
+    ("🚌", "Pasarte de parada o no saber cuándo pasa el bus", "La mejor ruta por Mallorca, las próximas salidas y un aviso antes de bajar.", "nextstop360"),
+    ("⚽", "La libreta de los partidos, llena de tachones", "Convocatoria, partido en directo y acta en PDF desde la banda.", "statbench360"),
+    ("📋", "Rehacer cada semana el horario de los campos", "El horario tipo una vez, y cada semana solo lo que cambia.", "pitchplan360"),
+    ("🏆", "Un torneo con papeles y familias preguntando", "Calendario automático, actas en el móvil y resultados en directo.", "cupplan360"),
+    ("⏱️", "No saber si un proyecto te sale a cuenta", "Cuenta tus horas con un toque y mira lo que te cuesta de verdad.", "time360"),
+]
+
+
+def problemas_portada():
+    A = {a["slug"]: a for a in apps}
+    c = "".join(f"""<a class="card problema" href="/apps/{slug}/" style="--tc:{A[slug]['color']}">
+  <span class="pr-ico" aria-hidden="true">{ico}</span>
+  <h3>{e(pr)}</h3>
+  <p>{e(sol)}</p>
+  <span class="more">{e(A[slug]['name'])} →</span>
+</a>""" for ico, pr, sol, slug in PROBLEMAS)
+    return f"""<section style="padding-bottom:0"><div class="wrap">
+  <p class="eyebrow">¿Te suena?</p>
+  <h2>Problemas de cada día, resueltos en un minuto</h2>
+  <div class="grid problemas" style="margin-top:20px">{c}</div>
+</div></section>"""
 
 
 def temas_portada():

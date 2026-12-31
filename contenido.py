@@ -106,7 +106,7 @@ BLOG = [
 <p>Un buen hábito es planificar los cambios antes del partido para repartir los minutos, y revisar cada mes el total de minutos por jugador.</p>
 
 <h2>Una app para hacerlo desde el móvil</h2>
-<p><b>StatBench360</b> está pensada justo para esto: cronómetro, marcador, goles, asistencias, tarjetas y cambios con un toque desde la banda, y los minutos de cada jugador se calculan solos. Tiene un planificador de rotaciones que te avisa cuando toca hacer un cambio y guarda las estadísticas de toda la temporada. Funciona sin cobertura y es gratis.</p>
+<p><b>StatBench360</b> está pensada justo para esto: cronómetro, marcador, goles, asistencias, tarjetas y cambios con un toque desde la banda, y los minutos de cada jugador se calculan solos. Tiene un planificador de cambios que te avisa cuando toca hacer uno, genera el acta del partido en PDF y guarda las estadísticas de toda la temporada. Funciona sin cobertura y es gratis.</p>
 """,
     },
     {
@@ -149,7 +149,7 @@ BLOG = [
 </ul>
 
 <h2>Una app para organizarlo</h2>
-<p><b>CupPlan360</b> está pensada para organizadores de torneos de fútbol base: creas categorías, equipos y grupos, generas el calendario con horarios por campo e invitas a cada equipo con su enlace. Los anotadores llevan el acta desde el móvil, la clasificación se calcula sola y las familias siguen el torneo en directo. Está en beta abierta y es gratis.</p>
+<p><b>CupPlan360</b> está pensada para organizadores de torneos de fútbol base. Un asistente paso a paso te guía para crear categorías, equipos y grupos; la app reparte los partidos por campos y horarios sin que coincidan, e invitas a cada equipo, anotador y coorganizador con su enlace. Los anotadores llevan el acta desde el móvil, la clasificación se calcula con tus reglas de desempate, la fase final se rellena sola y las familias siguen el torneo en directo. Está en beta abierta y es gratis.</p>
 """,
     },
     {
@@ -181,7 +181,7 @@ BLOG = [
 <p>Un entrenador quiere cambiar un día, otro necesita medio campo más… Recoge esas peticiones en un único sitio y respóndelas, en vez de resolverlas por mensajes privados que luego nadie recuerda.</p>
 
 <h2>Una app para hacerlo</h2>
-<p><b>PitchPlan360</b> es el planificador de entrenamientos de tu club: defines el horario tipo de temporada una vez, lo ajustas cada semana según partidos, festivos o equipos que no entrenan, y lo compartes en PDF o por WhatsApp. Si ya lo tienes en Excel, puedes cargarlo. Está en beta abierta y es gratis.</p>
+<p><b>PitchPlan360</b> es el planificador de entrenamientos de tu club: defines el horario tipo de temporada una vez y lo ajustas cada semana según partidos, festivos o equipos que no entrenan. Asigna los vestuarios sin repetir entre equipos que entrenan seguidos y prepara el PDF por equipos, la hoja de cambios de la semana, el PDF para las familias y el mensaje de WhatsApp. Si ya tienes el horario en Excel, puedes cargarlo. Está en beta abierta y es gratis.</p>
 """,
     },
     {
