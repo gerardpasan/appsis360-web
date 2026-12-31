@@ -198,3 +198,19 @@ a.crumb:hover,a.crumb:focus-visible{background:rgba(127,127,127,.15)}
 /* Enlaces «← Volver»: grandes y fáciles de tocar */
 a.crumb{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px 6px 10px;margin-left:-10px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none}
 a.crumb:hover,a.crumb:focus-visible{background:rgba(127,127,127,.15)}
+/* Páginas por temática y blog */
+.tema-banner{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:22px 24px;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(120deg,color-mix(in srgb,var(--tc) 55%,transparent),var(--card) 75%);text-decoration:none;color:var(--ink)}
+.tema-banner:hover{border-color:var(--accent)}
+.tema-banner .tema-ico{font-size:38px;line-height:1}
+.tema-banner span:nth-child(2){flex:1;min-width:220px;color:var(--muted)}
+.tema-banner b{color:var(--ink);font-size:18px}
+.tema-banner .more{font-weight:700;color:var(--accent)}
+.card.post .post-emoji{font-size:34px;line-height:1}
+.post-meta{font-size:14px;color:var(--muted)}
+.card.post .post-meta{margin-top:auto}
+.post-app{display:flex;gap:16px;align-items:flex-start;margin:32px 0 8px}
+.post-app img{border-radius:14px;flex:none}
+.doc a.btn{text-decoration:none}
+.doc article h2,.doc h2{scroll-margin-top:80px}
+.card.post .post-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.filters a.chip{text-decoration:none}

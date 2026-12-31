@@ -7,6 +7,7 @@ Los datos del titular (aviso legal) están en TITULAR, más abajo.
 """
 import json, html, os
 from manuals import M as MANUALES
+from contenido import TEMAS, BLOG, CATS
 from datetime import date
 
 DOMINIO = "https://appsis360.com"
@@ -37,10 +38,10 @@ YEAR = date.today().year
 
 def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og.png"):
     up = "../" * depth
-    nav = [("Apps", "/#apps", "apps"), ("Ideas", "/ideas", "ideas"),
+    nav = [("Apps", "/#apps", "apps"), ("Blog", "/blog/", "blog"), ("Ideas", "/ideas", "ideas"),
            ("Soporte", "/soporte", "soporte"), ("Privacidad", "/privacidad", "privacidad")]
     navh = "".join(
-        f'<a href="{h}"{" aria-current=page" if k == current else ""}{" class=hide-sm" if k == "privacidad" else ""}>{t}</a>'
+        f'<a href="{h}"{" aria-current=page" if k == current else ""}{" class=hide-sm" if k in ("privacidad", "ideas") else ""}>{t}</a>'
         for t, h, k in nav)
     return f"""<!doctype html>
 <html lang="es">
@@ -59,6 +60,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
 <meta property="og:site_name" content="Appsis360">
 <meta name="twitter:card" content="summary_large_image">
 {'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' if ld else ''}
+<link rel="alternate" type="application/rss+xml" title="Blog de Appsis360" href="{DOMINIO}/blog/feed.xml">
 <meta name="theme-color" content="#07080A">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon-v2.svg" type="image/svg+xml">
@@ -79,7 +81,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
   <div><a class="brand" href="/"><img src="{up}img/logo.svg" alt="" width="28" height="28">Appsis360</a>
   <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p></div>
   <nav aria-label="Legal">
-    <a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
+    <a href="/blog/">Blog</a><a href="/futbol-base/">Fútbol base</a><a href="/regalos-y-eventos/">Regalos y eventos</a><a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
     <a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
   </nav>
 </div></footer>
@@ -121,6 +123,8 @@ def build_index():
   <div class="grid" id="catalogo">{"".join(card(a) for a in apps)}</div>
 </div></section>
 
+{temas_portada()}
+{blog_portada()}
 <section class="why"><div class="wrap">
   <p class="eyebrow">Por qué Appsis360</p>
   <h2>Hechas para usarse, no para complicarte</h2>
@@ -227,6 +231,7 @@ def build_app(a):
   </aside>
 </div></section>
 {combina_html(a)}
+{guias_app(a)}
 {faq_html(a)}
 <section style="padding-top:0"><div class="wrap">
   <h2 style="font-size:26px">También te puede interesar</h2>
@@ -396,6 +401,193 @@ def build_404():
     return page("Página no encontrada · Appsis360", "Página no encontrada.", body)
 
 
+# ---------- Páginas por temática y blog ----------
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+POSTS = sorted([b for b in BLOG if b["fecha"] <= date.today().isoformat()], key=lambda b: (b["fecha"], b["slug"]), reverse=True)
+APP = {a["slug"]: a for a in apps}
+CAT = {k: {"nombre": n, "pagina": pg} for k, n, pg in CATS}
+CATS_VIVAS = [k for k, n, pg in CATS if any(b["tema"] == k for b in POSTS)]
+
+
+def fecha_txt(f):
+    y, m, d = f.split("-")
+    return f"{int(d)} de {MESES[int(m) - 1]} de {y}"
+
+
+def minutos(html_txt):
+    import re
+    return max(2, round(len(re.sub("<[^>]+>", " ", html_txt).split()) / 200))
+
+
+def post_card(b, up="/"):
+    tag = f'<span class="tag">{e(CAT[b["tema"]]["nombre"])}</span>' if b.get("tema") in CAT else ""
+    return f"""<a class="card post" href="/blog/{b['slug']}/">
+  <div class="post-head"><span class="post-emoji" aria-hidden="true">{b.get('emoji', '📝')}</span>{tag}</div>
+  <h3>{e(b['titulo'])}</h3>
+  <p>{e(b['desc'])}</p>
+  <span class="post-meta">{fecha_txt(b['fecha'])} · {minutos(b['cuerpo'])} min de lectura</span>
+</a>"""
+
+
+def temas_portada():
+    b = "".join(f"""<a class="tema-banner" href="/{slug}/" style="--tc:{t['color']}">
+  <span class="tema-ico" aria-hidden="true">{t['ico']}</span>
+  <span><b>{e(t['banner'][0])}</b><br>{e(t['banner'][1])}</span>
+  <span class="more">{e(t['banner'][2])} →</span>
+</a>""" for slug, t in TEMAS.items())
+    return f'<section style="padding-top:0"><div class="wrap" style="display:grid;gap:16px">{b}</div></section>' 
+
+
+def blog_portada():
+    if not POSTS:
+        return ""
+    return f"""<section style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Blog</p>
+  <h2>Guías para el día a día</h2>
+  <div class="grid" style="margin-top:20px">{"".join(post_card(b) for b in POSTS[:3])}</div>
+  <p style="margin-top:20px"><a class="btn btn-dark" href="/blog/">Ver todos los artículos</a></p>
+</div></section>"""
+
+
+def guias_app(a):
+    rel = [b for b in POSTS if a["slug"] in b["apps"]][:3]
+    if not rel:
+        return ""
+    return f"""<section style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:26px">Guías relacionadas</h2>
+  <div class="grid" style="margin-top:20px">{"".join(post_card(b) for b in rel)}</div>
+</div></section>"""
+
+
+def build_tema(slug, t):
+    perfiles = "".join(f"""<div class="panel"><div class="ico" aria-hidden="true">{ico}</div><h3>{e(tit)}</h3><p style="color:var(--muted)">{e(txt)}</p>
+  <a class="more" href="/apps/{app}/">{e(APP[app]['name'])} →</a></div>""" for ico, tit, txt, app in t["perfiles"])
+    guias = [b for b in POSTS if b["tema"] == t["cat"]]
+    faq = "".join(f'<div class="faq-item"><h3>{e(q)}</h3><p>{e(r)}</p></div>' for q, r in t["faq"])
+    body = f"""
+<div class="app-hero" style="background:linear-gradient(135deg,{t['color']} 0%,var(--navy) 85%)"><div class="wrap" style="display:block">
+  <a class="crumb" href="/#apps">← Todas las apps</a>
+  <h1>{t['h1']}</h1>
+  <p style="max-width:760px">{e(t['intro'])}</p>
+  <div class="row"><a class="btn btn-gold" href="#apps-tema">Ver las apps</a>{'<a class="btn btn-ghost" href="#guias">Leer las guías</a>' if guias else ''}</div>
+</div></div>
+<section id="apps-tema"><div class="wrap">
+  <p class="eyebrow">Las apps</p>
+  <h2>{e(t['titulo'])}</h2>
+  <div class="grid" style="margin-top:20px">{"".join(card(APP[x], '/') for x in t['apps'])}</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Para quién</p>
+  <h2>{e(t['papeles'])}</h2>
+  <div class="grid" style="margin-top:20px">{perfiles}</div>
+</div></section>
+{f"""<section id="guias" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Guías</p>
+  <h2>Aprende a sacarles partido</h2>
+  <div class="grid" style="margin-top:20px">{"".join(post_card(b) for b in guias)}</div>
+  <p style="margin-top:20px"><a class="btn btn-dark" href="/blog/{t['cat']}/">Todos los artículos de {e(CAT[t['cat']]['nombre'])}</a></p>
+</div></section>""" if guias else ""}
+<section style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:26px">Preguntas frecuentes</h2>
+  <div class="faq">{faq}</div>
+  <p style="margin-top:24px"><a class="btn btn-dark" href="/ideas">¿Echas algo en falta? Propón una idea</a></p>
+</div></section>"""
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": t["titulo"], "description": t["desc"], "url": f"{DOMINIO}/{slug}/", "inLanguage": "es",
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "url": f"{DOMINIO}/apps/{x}/", "name": APP[x]["name"]} for i, x in enumerate(t["apps"])]}},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in t["faq"]]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
+            {"@type": "ListItem", "position": 2, "name": t["titulo"], "item": f"{DOMINIO}/{slug}/"}]}]}
+    return page(t["seo"], t["desc"], body, depth=1, path=f"{slug}/", ld=ld)
+
+
+def blog_filtros(actual=""):
+    def chip(k, n, href):
+        return f'<a class="chip" href="{href}" aria-pressed="{"true" if k == actual else "false"}"{" aria-current=page" if k == actual else ""}>{e(n)}</a>'
+    return '<nav class="filters" aria-label="Temáticas del blog">' + chip("", "Todos", "/blog/") + "".join(
+        chip(k, CAT[k]["nombre"], f"/blog/{k}/") for k in CATS_VIVAS) + "</nav>"
+
+
+def build_blog_index(cat=""):
+    lista = [b for b in POSTS if not cat or b["tema"] == cat]
+    if cat:
+        c = CAT[cat]
+        pag = TEMAS.get(c["pagina"]) if c["pagina"] else None
+        titulo, lead = f"Blog · {c['nombre']}", f"Guías prácticas de {c['nombre'].lower()}." + (f' Las apps de esta temática, en <a href="/{c["pagina"]}/">{e(pag["titulo"].lower())}</a>.' if pag else "")
+        path, seo = f"blog/{cat}/", f"Blog de {c['nombre']} · Guías prácticas | Appsis360"
+        desc = f"Artículos y guías prácticas de {c['nombre'].lower()} del blog de Appsis360."
+        crumb = '<a class="crumb" href="/blog/">← Todo el blog</a>'
+    else:
+        titulo, lead = "Blog de Appsis360", "Guías prácticas para entrenadores, familias y cualquiera que quiera organizarse mejor: fútbol base, compras, celebraciones, cuentas compartidas y movilidad."
+        path, seo = "blog/", "Blog · Guías prácticas | Appsis360"
+        desc = "Guías prácticas de Appsis360: estadísticas y torneos de fútbol base, compras en familia, regalos, cuentas compartidas y movilidad."
+        crumb = '<a class="crumb" href="/">← Volver al inicio</a>'
+    body = f"""<section><div class="wrap">
+  {crumb}
+  <h1 style="margin-top:12px">{e(titulo)}</h1>
+  <p class="lead">{lead}</p>
+  {blog_filtros(cat)}
+  <div class="grid" style="margin-top:24px">{"".join(post_card(b) for b in lista)}</div>
+</div></section>"""
+    ld = {"@context": "https://schema.org", "@type": "Blog" if not cat else "CollectionPage", "name": titulo, "url": f"{DOMINIO}/{path}", "inLanguage": "es",
+          ("blogPost" if not cat else "hasPart"): [{"@type": "BlogPosting", "headline": b["titulo"], "url": f"{DOMINIO}/blog/{b['slug']}/", "datePublished": b["fecha"]} for b in lista]}
+    return page(seo, desc, body, depth=2 if cat else 1, current="blog", path=path, ld=ld)
+
+
+def build_post(b):
+    rel = [APP[x] for x in b["apps"] if x in APP]
+    otros = [x for x in POSTS if x["slug"] != b["slug"] and (x["tema"] == b["tema"] and b["tema"])][:3] or \
+            [x for x in POSTS if x["slug"] != b["slug"]][:3]
+    tema = CAT.get(b["tema"])
+    app_box = "".join(f"""<div class="panel post-app"><img src="/img/{a['slug']}.png" alt="" width="56" height="56">
+  <div><h3 style="margin:0">{e(a['name'])}</h3><p style="margin:4px 0 12px;color:var(--muted)">{e(a['tagline'])}</p>
+  <a class="btn btn-gold" href="{a['url']}">Probar {e(a['name'])} gratis →</a> <a class="btn btn-ghost" href="/apps/{a['slug']}/">Ver la app</a></div></div>""" for a in rel)
+    body = f"""<article><section><div class="wrap doc">
+<a class="crumb" href="/blog/">← Blog</a>{f' <a class="crumb" href="/blog/{b["tema"]}/">· {e(tema["nombre"])}</a>' if tema else ''}
+<h1 style="margin-top:12px">{e(b['titulo'])}</h1>
+<p class="post-meta">{fecha_txt(b['fecha'])} · {minutos(b['cuerpo'])} min de lectura</p>
+<p class="lead">{e(b['desc'])}</p>
+{b['cuerpo']}
+{app_box}
+</div></section></article>
+<section style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:26px">Sigue leyendo</h2>
+  <div class="grid" style="margin-top:20px">{"".join(post_card(x) for x in otros)}</div>
+</div></section>"""
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
+              {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{DOMINIO}/blog/"},
+              {"@type": "ListItem", "position": 3, "name": b["titulo"], "item": f"{DOMINIO}/blog/{b['slug']}/"}]
+    if tema:
+        crumbs.insert(2, {"@type": "ListItem", "position": 3, "name": tema["nombre"], "item": f"{DOMINIO}/blog/{b['tema']}/"})
+        crumbs[3]["position"] = 4
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "BlogPosting", "headline": b["titulo"], "description": b["desc"], "datePublished": b["fecha"], "dateModified": b.get("actualizado", b["fecha"]),
+         "inLanguage": "es", "url": f"{DOMINIO}/blog/{b['slug']}/", "mainEntityOfPage": f"{DOMINIO}/blog/{b['slug']}/",
+         "image": f"{DOMINIO}/img/og/blog/{b['slug']}.png" if os.path.exists(f"public/img/og/blog/{b['slug']}.png") else f"{DOMINIO}/img/og.png",
+         "author": {"@type": "Organization", "name": "Appsis360", "url": DOMINIO + "/"},
+         "publisher": {"@type": "Organization", "name": "Appsis360", "logo": {"@type": "ImageObject", "url": DOMINIO + "/img/logo.svg"}},
+         "about": [{"@type": "SoftwareApplication", "name": a["name"], "url": a["url"]} for a in rel]},
+        {"@type": "BreadcrumbList", "itemListElement": crumbs}]}
+    og = f"img/og/blog/{b['slug']}.png"
+    return page(f"{b['titulo']} | Appsis360", b["desc"], body, depth=2, current="blog", path=f"blog/{b['slug']}/", ld=ld,
+                image=og if os.path.exists(f"public/{og}") else "img/og.png")
+
+
+def build_feed():
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    items = "".join(f"""  <item><title>{e(b['titulo'])}</title><link>{DOMINIO}/blog/{b['slug']}/</link><guid>{DOMINIO}/blog/{b['slug']}/</guid>
+    <pubDate>{format_datetime(datetime.fromisoformat(b['fecha']).replace(hour=9, tzinfo=timezone.utc))}</pubDate><description>{e(b['desc'])}</description></item>
+""" for b in POSTS)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Blog de Appsis360</title><link>{DOMINIO}/blog/</link><description>Guías prácticas de Appsis360</description><language>es</language>
+{items}</channel></rss>
+"""
+
+
 def write(path, content):
     path = os.path.join("public", path)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
@@ -408,10 +600,18 @@ write("ideas.html", build_ideas())
 write("privacidad.html", build_privacidad())
 write("aviso-legal.html", build_legal())
 write("404.html", build_404())
+for slug, t in TEMAS.items():
+    write(f"{slug}/index.html", build_tema(slug, t))
+write("blog/index.html", build_blog_index())
+for k in CATS_VIVAS:
+    write(f"blog/{k}/index.html", build_blog_index(k))
+write("blog/feed.xml", build_feed())
+for b in POSTS:
+    write(f"blog/{b['slug']}/index.html", build_post(b))
 for a in apps:
     write(f"apps/{a['slug']}/index.html", build_app(a))
     write(f"apps/{a['slug']}/manual/index.html", build_manual(a))
-urls = ["", "ideas", "soporte", "privacidad", "aviso-legal"] + [f"apps/{a['slug']}/" for a in apps] + [f"apps/{a['slug']}/manual/" for a in apps]
+urls = ["", "ideas", "soporte", "privacidad", "aviso-legal"] + [f"{t}/" for t in TEMAS] + ["blog/"] + [f"blog/{k}/" for k in CATS_VIVAS] + [f"blog/{b['slug']}/" for b in POSTS] + [f"apps/{a['slug']}/" for a in apps] + [f"apps/{a['slug']}/manual/" for a in apps]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMINIO}/{u}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")
