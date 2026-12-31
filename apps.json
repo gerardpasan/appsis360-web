@@ -22,12 +22,16 @@
     "keywords": "app entrenador fútbol base, estadísticas fútbol base, convocatoria fútbol, acta partido fútbol, minutos jugados, fútbol 8, fútbol 11",
     "shots": [
       {
-        "src": "img/capturas/statbench360-1.webp",
-        "caption": "Partido en directo: marcador, cronómetro y goles, tarjetas o cambios con un toque."
+        "src": "img/capturas/statbench360-2.webp",
+        "caption": "La convocatoria en la pizarra: titulares, banquillo y capitán, lista para enviar por WhatsApp."
       },
       {
-        "src": "img/capturas/statbench360-2.webp",
-        "caption": "Vista de campo con la formación y quién ha marcado cada gol."
+        "src": "img/capturas/statbench360-1.webp",
+        "caption": "Partido en directo: cronómetro, marcador y goles, tarjetas o cambios con un toque desde la banda."
+      },
+      {
+        "src": "img/capturas/statbench360-3.webp",
+        "caption": "Al terminar, el acta del partido con los minutos y las estadísticas de cada jugador, en PDF."
       }
     ],
     "beta": false,
@@ -82,11 +86,15 @@
     "shots": [
       {
         "src": "img/capturas/cupplan360-1.webp",
-        "caption": "Todos los partidos del torneo y la clasificación del grupo en una sola pantalla."
+        "caption": "El calendario del torneo por campos y horas, con los resultados al momento."
       },
       {
         "src": "img/capturas/cupplan360-2.webp",
-        "caption": "Para los entrenadores: plan de cambios con quién está en el campo y cuántos minutos lleva cada jugador."
+        "caption": "La clasificación de cada grupo se calcula sola, con tus reglas de desempate."
+      },
+      {
+        "src": "img/capturas/cupplan360-3.webp",
+        "caption": "La fase final se crea en un paso y los cruces se rellenan solos."
       }
     ],
     "beta": true,
@@ -138,7 +146,11 @@
     "shots": [
       {
         "src": "img/capturas/pitchplan360-1.webp",
-        "caption": "La semana de entrenos por campo y franja horaria, con avisos de lo que falta revisar."
+        "caption": "La semana de entrenos por campo y franja, con lo que queda por decidir."
+      },
+      {
+        "src": "img/capturas/pitchplan360-3.webp",
+        "caption": "El mensaje para las familias de cada equipo, con días, horas, campo y vestuario."
       },
       {
         "src": "img/capturas/pitchplan360-2.webp",
@@ -240,7 +252,15 @@
     "shots": [
       {
         "src": "img/capturas/shoplist360-1.webp",
-        "caption": "Tus cestas: la compra semanal compartida y cestas especiales, como los regalos de Navidad."
+        "caption": "Tus cestas compartidas y, arriba, un plato típico de estos días para inspirarte."
+      },
+      {
+        "src": "img/capturas/shoplist360-3.webp",
+        "caption": "Platos típicos de temporada de tu zona, con su receta lista."
+      },
+      {
+        "src": "img/capturas/shoplist360-4.webp",
+        "caption": "La receta con sus ingredientes: elige las personas y pásalos a tu lista."
       },
       {
         "src": "img/capturas/shoplist360-2.webp",
@@ -299,11 +319,15 @@
     "shots": [
       {
         "src": "img/capturas/nextstop360-1.webp",
-        "caption": "Elige destino y te propone la mejor opción en autobús, metro o tren."
+        "caption": "La mejor ruta en metro, tren o bus, y cuándo pasan los próximos por tu parada."
       },
       {
         "src": "img/capturas/nextstop360-2.webp",
         "caption": "Te avisa una parada antes y con alarma al llegar, aunque te hayas dormido."
+      },
+      {
+        "src": "img/capturas/nextstop360-3.webp",
+        "caption": "Por la tarde, «Volver a casa» con la mejor opción a un toque."
       }
     ],
     "beta": false,

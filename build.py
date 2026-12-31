@@ -361,9 +361,17 @@ def build_privacidad():
 </ul>
 <p>Cada app tiene en su pie un enlace «Privacidad» con este compromiso y lo que guarda esa app.</p>
 <h2>Esta web</h2>
-<p>appsis360.com no usa cookies ni publicidad. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
+<p>appsis360.com no usa cookies de publicidad ni de seguimiento, ni herramientas de analítica de terceros como Google Analytics. Nuestro proveedor de alojamiento (Cloudflare) puede registrar datos técnicos de la conexión, como la dirección IP, para servir la web y protegerla frente a ataques.</p>
 <h2 id="contador">Contador de uso</h2>
 <p>Esta web y las apps cuentan cuántas visitas, instalaciones y aperturas hay. Solo se guardan totales por app y día en Supabase, sin tu dirección IP, tu identidad ni nada de lo que haces en la app. Para no contarte dos veces, se guarda una marca en tu navegador, que no te identifica. Como en cualquier conexión a internet, Supabase puede registrar datos técnicos, como la dirección IP, en sus registros de servidor; no los usamos para medir el uso. Si no quieres que se te cuente, abre la web o la app añadiendo <code>?nocontar=1</code> al final de la dirección.</p>
+<h2 id="cookies">Cookies y almacenamiento en tu navegador</h2>
+<p>No mostramos un aviso de cookies porque no usamos ninguna que necesite tu consentimiento. Solo se guarda en tu navegador:</p>
+<ul>
+<li><b>Lo que necesitan las apps para funcionar</b>: tus listas, cestas, partidos, preferencias o colores, para que sigan ahí cuando vuelvas. Se quedan en tu dispositivo hasta que los borras.</li>
+<li><b>La marca del contador de uso</b>: la fecha de tu última visita a cada app, solo para no contarte dos veces el mismo día. No te identifica, no se comparte con nadie y solo sirve para saber cuántas visitas hay en total.</li>
+<li><b>Cookies técnicas de Cloudflare</b>, si las pone, para proteger la web frente a ataques.</li>
+</ul>
+<p>Si prefieres que no se cuenten tus visitas a esta web, <a href="/?nocontar=1">pulsa aquí</a> (para deshacerlo, <a href="/?nocontar=0">aquí</a>). En cada app funciona igual añadiendo <code>?nocontar=1</code> a su dirección. También puedes borrar estos datos desde la configuración de tu navegador.</p>
 <h2>Formulario de ideas</h2>
 <p>Si usas el formulario de <a href="/ideas">propuestas</a>, recibimos lo que escribes y, si los indicas, tu nombre y tu email. Se envía por correo electrónico al titular a través de Cloudflare y se usa solo para valorar la propuesta y, si hace falta, pedirte una aclaración. Se conserva el tiempo necesario para ello. No se usa para enviarte publicidad.</p>
 <h2>Las apps</h2>
