@@ -1143,6 +1143,15 @@ M["sofaclub360"] = {
 <li>Pulsa <b>Crear el enlace</b> y envíalo.</li>
 </ol>
 <p>Quien lo abre solo puede mirar: no ve tus listas ni lo que opinan los demás. Con <b>Quiero verla</b> se guarda un título en su propia lista. Se actualiza solo, y con <b>Dejar de compartir</b> el enlace deja de funcionar.</p>"""),
+("avisos", "Avisos en el móvil", """
+<p>Están apagados hasta que tú los enciendas, y nunca llega más de uno al día.</p>
+<ol class="howto">
+<li>Pulsa <b>Avisos</b>, al pie de la app.</li>
+<li>Deja marcados los que quieras: <b>Temporadas nuevas</b> de las series que sigues, <b>La propuesta del viernes</b> y <b>Ocasiones especiales</b>, unas seis al año.</li>
+<li>Pulsa <b>Encender los avisos</b> y acepta el permiso. Te llegará uno de bienvenida.</li>
+</ol>
+<p>Se encienden en cada dispositivo por separado. Para quitarlos, entra en el mismo sitio y pulsa <b>Apagar los avisos</b>.</p>
+<p class="tip">En el iPhone hay que instalar antes la app. La propuesta del viernes solo llega si has abierto la app en los últimos días y has puesto alguna nota.</p>"""),
 ("colores", "Colores y compartir la app", """
 <ul>
 <li><b>Colores:</b> toca la paleta de la cabecera y elige entre Terciopelo, Bosque, Mar y Noche, que es oscura. Se guarda en ese dispositivo.</li>
@@ -1154,6 +1163,7 @@ M["sofaclub360"] = {
 <li><b>«Este enlace ya no funciona»:</b> alguien ha cambiado el enlace o ha borrado la lista. Pide el nuevo y pégalo en esa pantalla.</li>
 <li><b>He abierto la app y está vacía:</b> las listas se recuerdan en cada dispositivo. Pega el enlace de la tuya y elige tu cojín.</li>
 <li><b>He perdido el enlace:</b> pídeselo a alguien de la lista. Si solo estabas tú y no la tienes en ningún dispositivo, no se puede recuperar.</li>
+<li><b>No me llegan los avisos:</b> entra en <b>Avisos</b> y mira que ponga «Encendidos en este dispositivo». Revisa también que el móvil permita las notificaciones de SofaClub360 y que no esté en «No molestar».</li>
 <li><b>La búsqueda no responde:</b> espera un momento o apunta el título a mano.</li>
 <li><b>No ha desaparecido lo que he borrado en otro móvil:</b> abre la lista con conexión y se pondrá al día en unos segundos.</li>
 <li><b>¿Echas algo de menos?</b> Propónlo en <a href="/ideas?app=sofaclub360">Ideas</a>.</li>
