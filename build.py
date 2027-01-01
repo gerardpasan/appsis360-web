@@ -644,7 +644,7 @@ write("soporte.html", build_soporte())
 write("ideas.html", build_ideas())
 write("privacidad.html", build_privacidad())
 write("aviso-legal.html", build_legal())
-write("404.html", build_404())
+write("404.html", build_404().replace('href="styles.css"', 'href="/styles.css"').replace('src="img/', 'src="/img/'))  # se sirve desde cualquier ruta
 for slug, t in TEMAS.items():
     write(f"{slug}/index.html", build_tema(slug, t))
 write("blog/index.html", build_blog_index())
