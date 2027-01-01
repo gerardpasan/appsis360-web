@@ -981,7 +981,8 @@ M["sporttext360"] = {
 <p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
 ("inicio", "El inicio: buscar y filtrar", """
 <ul>
-<li><b>¿Qué quieres ver?</b> Escribe un equipo, una competición o un canal: «Barça», «Liga Endesa», «DAZN»… Al buscar se mira toda la semana. También puedes escribir un <b>número de página</b>.</li>
+<li><b>Lo que no te puedes perder:</b> el recuadro con borde amarillo va pasando las finales y los grandes partidos que vienen. Toca uno para abrirlo, desliza para cambiar o páralo con el botón de pausa.</li>
+<li><b>¿Qué quieres ver?</b> Escribe un equipo, una competición o un canal: «Barça», «Liga Endesa», «DAZN»… Al buscar se mira toda la semana y las grandes citas que ya tienen fecha. También puedes escribir un <b>número de página</b>.</li>
 <li><b>Días:</b> la fila de días elige qué día ves. La rayita verde indica que ese día hay eventos.</li>
 <li><b>Deportes:</b> toca un deporte para ver solo ese. Tus favoritos salen primero.</li>
 <li><b>Solo gratis:</b> deja solo lo que se ve en abierto o gratis en alguna plataforma.</li>
