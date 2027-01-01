@@ -949,3 +949,81 @@ M["paylist360"] = {
 </ul>"""),
 ],
 }
+
+M["sporttext360"] = {
+"intro": "Cómo saber qué deporte hay hoy, a qué hora y en qué plataforma verlo: buscar, filtrar, guardar eventos y enviarlos por WhatsApp.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Abre <a href="https://sporttext360.appsis360.com/">sporttext360.appsis360.com</a>. La primera vez verás un <b>recorrido</b> de 5 pasos.</li>
+<li>En el inicio tienes lo que está <b>en directo</b> y lo que empieza después, con la hora de tu país.</li>
+<li>Toca un evento para ver <b>dónde verlo</b> y si es gratis o de pago.</li>
+<li>Pulsa <b>Ver en…</b> para abrir la plataforma y busca allí el evento.</li>
+</ol>
+<p class="tip">SportText360 no emite nada: te dice qué hay y dónde, y te lleva a la plataforma. Para lo de pago necesitas estar abonado.</p>
+<p class="tip">Para repetir el recorrido, pulsa «Recorrido» al pie de la app.</p>"""),
+("instalar", "Instalar la app", """
+<p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps.</p>
+<p><b>Android</b></p>
+<ol class="howto">
+<li>Abre <a href="https://sporttext360.appsis360.com/">sporttext360.appsis360.com</a> en <b>Chrome</b>.</li>
+<li>Pulsa <b>Instalar</b>. Si no sale, toca el menú <b>⋮</b> y elige <b>Instalar app</b> o <b>Añadir a pantalla de inicio</b>.</li>
+</ol>
+<p><b>iPhone</b></p>
+<ol class="howto">
+<li>Abre la dirección en <b>Safari</b>.</li>
+<li>Toca <b>Compartir</b> y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.</li>
+</ol>
+<p><b>Ordenador</b></p>
+<ol class="howto">
+<li>En <b>Chrome</b> o <b>Edge</b>, pulsa el icono de instalar de la barra de direcciones. En Safari de Mac, <b>Archivo</b> → <b>Añadir al Dock</b>.</li>
+</ol>
+<p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
+("inicio", "El inicio: buscar y filtrar", """
+<ul>
+<li><b>¿Qué quieres ver?</b> Escribe un equipo, una competición o un canal: «Barça», «Liga Endesa», «DAZN»… Al buscar se mira toda la semana.</li>
+<li><b>Días:</b> la fila de días elige qué día ves. La rayita verde indica que ese día hay eventos.</li>
+<li><b>Deportes:</b> toca un deporte para ver solo ese. Tus favoritos salen primero.</li>
+<li><b>Solo gratis:</b> deja solo lo que se ve en abierto o gratis en alguna plataforma.</li>
+<li><b>Quitar:</b> borra todos los filtros de una vez.</li>
+<li><b>Actualizar:</b> el botón de arriba descarga la última agenda publicada y te dice si ha cambiado algo.</li>
+<li>Arriba ves el número de página, como en el teletexto: 100 es el inicio, 200 todos los deportes y 700 el país.</li>
+</ul>"""),
+("evento", "La ficha de cada evento", """
+<ul>
+<li>Ves la hora, cuánto falta o si está <b>en directo</b>, y la competición.</li>
+<li><b>Dónde verlo:</b> cada plataforma con la etiqueta <b>GRATIS</b> o <b>DE PAGO</b> y su botón <b>Ver en…</b>, que abre su portada.</li>
+<li><b>Canal por confirmar:</b> si no hemos encontrado una fuente fiable, la app lo dice en vez de inventárselo.</li>
+<li><b>Mis eventos:</b> guarda el evento para tenerlo marcado y elige con cuánta antelación (10 min, 30 min o 1 hora). De momento el aviso no suena: solo queda guardado.</li>
+</ul>"""),
+("deportes", "Todos los deportes y favoritos", """
+<ul>
+<li>La tecla verde <b>Deportes</b> abre los 72 deportes, ordenados por familias: balón, raqueta, motor, combate, agua, nieve…</li>
+<li>Escribe el nombre o el número de página para ir directo. «Con eventos hoy» deja solo los que tienen algo hoy.</li>
+<li>Toca la <b>estrella</b> para que ese deporte salga primero en el inicio.</li>
+</ul>"""),
+("pais", "Tu país y los horarios", """
+<ul>
+<li>La tecla amarilla <b>País</b> (página 700) cambia dónde lo ves: España, Argentina, México, Estados Unidos, Reino Unido o Japón.</li>
+<li>Los horarios pasan a la hora de ese país. Los canales, de momento, son solo los de España.</li>
+<li>El primer país sale de la zona horaria de tu móvil. No usamos tu ubicación.</li>
+</ul>"""),
+("compartir", "Compartir por WhatsApp", """
+<ul>
+<li>La tecla azul <b>Compartir</b> abre un mensaje ya escrito. Desde la ficha de un evento puedes elegir <b>Este evento</b> (con la hora, la competición, el canal y si es gratis) o <b>Toda la app</b>.</li>
+<li>Pulsa <b>Enviar por WhatsApp</b>, usa el menú de compartir de tu móvil o cópialo para pegarlo donde quieras.</li>
+<li>El enlace de un evento lo abre directamente en la app, aunque quien lo recibe no la tenga instalada.</li>
+</ul>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>No sale un partido o ha cambiado la hora:</b> pulsa <b>Actualizar</b>, arriba en el inicio. La agenda se revisa a mano. Al pie ves cuándo se revisó; si pone «Agenda antigua», confírmalo en la plataforma.</li>
+<li><b>«No se ha podido cargar la agenda»:</b> revisa la conexión y pulsa <b>Probar otra vez</b>. Sin conexión verás la última agenda descargada.</li>
+<li><b>El botón me lleva a la portada:</b> es así a propósito. Las plataformas no tienen enlaces fijos para cada partido; busca allí el evento.</li>
+<li><b>Los horarios no cuadran:</b> mira en <b>País</b> que esté elegido el tuyo.</li>
+<li><b>¿Falta un deporte o un canal?</b> Propónlo en <a href="/ideas?app=sporttext360">Ideas</a>.</li>
+</ul>"""),
+("privacidad", "Tus datos", """
+<p>Sin cuentas ni datos en ningún servidor: tu país, tus deportes y tus eventos guardados se quedan en tu móvil. Más detalles en la <a href="/privacidad#sporttext360">política de privacidad</a>.</p>"""),
+("actualizaciones", "Actualizaciones", """
+<p>La app se actualiza sola y te avisa cuando hay una versión nueva, con sus novedades. La agenda se renueva sin que tengas que hacer nada.</p>"""),
+]}
