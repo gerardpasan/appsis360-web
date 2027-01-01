@@ -1058,3 +1058,96 @@ M["sporttext360"] = {
 ("actualizaciones", "Actualizaciones", """
 <p>La app se actualiza sola y te avisa cuando hay una versión nueva, con sus novedades. La agenda se renueva sin que tengas que hacer nada.</p>"""),
 ]}
+
+M["sofaclub360"] = {
+"intro": "Cómo apuntar las series y películas que queréis ver y las que ya habéis visto, compartir la lista con tu gente, poner notas, elegir qué ver esta noche y enseñar tu ranking.",
+"sections": [
+("empezar", "Primeros pasos", """
+<ol class="howto">
+<li>Abre <a href="https://sofaclub360.appsis360.com/">sofaclub360.appsis360.com</a>. La primera vez verás un <b>recorrido</b> de 5 pasos.</li>
+<li>Escribe tu nombre o apodo y pulsa <b>Crear mi primera lista</b>. No hay cuentas ni contraseñas.</li>
+<li>Pulsa <b>Añadir serie o película</b>, busca un título y elige dónde apuntarlo.</li>
+<li>Pulsa <b>Invitar</b> y manda el enlace a tu gente.</li>
+</ol>
+<p class="tip">¿Quieres mirar antes? Pulsa <b>Probar con un ejemplo</b>: los títulos y las personas son inventados y nada sale de tu dispositivo.</p>
+<p class="tip">Cada lista es un sofá, y cada persona tiene su cojín de color. Para repetir el recorrido, pulsa «Recorrido» al pie de la app.</p>"""),
+("instalar", "Instalar la app", """
+<p>Es gratis, tarda menos de un minuto y no hace falta ninguna tienda de apps.</p>
+<p><b>Android</b></p>
+<ol class="howto">
+<li>Abre <a href="https://sofaclub360.appsis360.com/">sofaclub360.appsis360.com</a> en <b>Chrome</b>.</li>
+<li>Toca el menú <b>⋮</b> y elige <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>.</li>
+</ol>
+<p><b>iPhone</b></p>
+<ol class="howto">
+<li>Si ya tienes una lista, copia antes su enlace: <b>Invitar</b> → <b>Copiar</b>.</li>
+<li>En <b>Safari</b>, toca <b>Compartir</b> y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.</li>
+<li>Abre la app desde su icono. Si está vacía, pega el enlace en <b>¿Ya tienes una lista?</b> y elige tu cojín.</li>
+</ol>
+<p><b>Ordenador</b></p>
+<ol class="howto">
+<li>En <b>Chrome</b> o <b>Edge</b>, pulsa el icono de instalar de la barra de direcciones.</li>
+</ol>
+<p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
+("compartir", "Compartir la lista", """
+<ul>
+<li><b>Invitar:</b> manda el enlace por WhatsApp o como quieras. Quien lo abre escribe su nombre y pulsa <b>Sentarme en el sofá</b>.</li>
+<li><b>En otro dispositivo tuyo:</b> abre el mismo enlace y elige tu cojín en <b>¿Ya estás en esta lista?</b></li>
+<li><b>Varias listas:</b> toca el nombre de la lista, arriba, para cambiar de una a otra o crear más.</li>
+<li><b>Ajustes:</b> en Invitar cambias el nombre de la lista, tu nombre y el color de tu cojín.</li>
+<li><b>Cambiar el enlace:</b> si se ha escapado, el antiguo deja de funcionar. Tendrás que mandar el nuevo a todos.</li>
+<li><b>Quitarla de este dispositivo:</b> la lista sigue para los demás. <b>Borrar la lista para todos</b> no se puede deshacer.</li>
+</ul>
+<p class="tip">Quien tiene el enlace puede ver, cambiar y borrar la lista. Mándalo solo a tu gente.</p>"""),
+("anadir", "Buscar y añadir", """
+<ol class="howto">
+<li>Pulsa <b>Añadir serie o película</b>, escribe el título y pulsa <b>Buscar</b>. Puedes ver solo series o solo películas.</li>
+<li>Pulsa <b>Añadir</b> y elige: <b>Pendiente</b>, <b>Viendo</b> o <b>Vista</b>.</li>
+<li>Si quieres, apunta quién la recomendó.</li>
+</ol>
+<p>Si no aparece, prueba con el título original o pulsa <b>apúntala a mano</b>. Para cambiarla de sitio, abre su ficha y toca otro estado: cambia para toda la lista.</p>"""),
+("opinar", "Notas y comentarios", """
+<ul>
+<li>Abre la ficha y pulsa <b>La he visto</b>, o <b>Valorar la serie</b>. Pon de 1 a 5 estrellas y, si quieres, la fecha, dónde la viste y un comentario.</li>
+<li>Marca <b>Pasarla a Vista</b> cuando ya la hayáis visto todos.</li>
+<li>La <b>media del sofá</b> se calcula con las notas de todos.</li>
+<li><b>Cambiar mi opinión</b> la corrige, y dentro tienes <b>Borrar mi opinión</b>.</li>
+</ul>"""),
+("series", "Series y capítulos", """
+<ul>
+<li>Elige la temporada y toca los capítulos que has visto. También puedes pulsar <b>He visto el capítulo…</b> para marcar el siguiente o <b>He visto toda la temporada</b>.</li>
+<li><b>Por dónde va cada uno</b> enseña el último capítulo de cada persona.</li>
+<li>Al marcar el primero, la serie pasa sola a <b>Viendo</b>.</li>
+<li>Si sale una temporada de una serie que llevabas al día, lo verás en <b>Viendo</b>.</li>
+</ul>"""),
+("noche", "¿Qué vemos esta noche?", """
+<ol class="howto">
+<li>En <b>Pendiente</b>, toca el botón azul <b>¿Qué vemos esta noche?</b></li>
+<li>Di quién está en el sofá. La app descarta lo que ya ha visto alguno.</li>
+<li>Filtra por película o serie, menos de 2 horas o plataforma.</li>
+<li>Pulsa <b>La vemos</b> o <b>Propón otra</b>.</li>
+</ol>"""),
+("ranking", "Mi ranking", """
+<p>Reúne lo que has valorado en todas tus listas, de mejor a peor. Lo abres desde <b>Vista</b> o desde <b>Mis listas</b>. Con la misma nota, va primero lo último que viste.</p>
+<ol class="howto">
+<li>Pulsa <b>Compartir mi ranking</b>.</li>
+<li>Elige si incluyes tus comentarios y de qué listas sale.</li>
+<li>Pulsa <b>Crear el enlace</b> y envíalo.</li>
+</ol>
+<p>Quien lo abre solo puede mirar: no ve tus listas ni lo que opinan los demás. Con <b>Quiero verla</b> se guarda un título en su propia lista. Se actualiza solo, y con <b>Dejar de compartir</b> el enlace deja de funcionar.</p>"""),
+("problemas", "Si algo no va bien", """
+<ul>
+<li><b>«Sin conexión»:</b> puedes seguir. Tus cambios se envían al volver la conexión.</li>
+<li><b>«Este enlace ya no funciona»:</b> alguien ha cambiado el enlace o ha borrado la lista. Pide el nuevo y pégalo en esa pantalla.</li>
+<li><b>He abierto la app y está vacía:</b> las listas se recuerdan en cada dispositivo. Pega el enlace de la tuya y elige tu cojín.</li>
+<li><b>He perdido el enlace:</b> pídeselo a alguien de la lista. Si solo estabas tú y no la tienes en ningún dispositivo, no se puede recuperar.</li>
+<li><b>La búsqueda no responde:</b> espera un momento o apunta el título a mano.</li>
+<li><b>No ha desaparecido lo que he borrado en otro móvil:</b> abre la lista con conexión y se pondrá al día en unos segundos.</li>
+<li><b>¿Echas algo de menos?</b> Propónlo en <a href="/ideas?app=sofaclub360">Ideas</a>.</li>
+</ul>"""),
+("privacidad", "Tus datos", """
+<p>Sin cuentas ni anuncios. La lista se guarda en nuestro servidor para que la vea quien tiene el enlace, y se borra si nadie la abre en 18 meses. Más detalles en la <a href="/privacidad#sofaclub360">política de privacidad</a>.</p>
+<p>SofaClub360 usa la API de TMDB, pero TMDB no la respalda ni la certifica. Los datos de plataformas son de JustWatch.</p>"""),
+("actualizaciones", "Actualizaciones", """
+<p>La app se actualiza sola y te avisa cuando hay una versión nueva, con sus novedades. Tus listas no se pierden.</p>"""),
+]}

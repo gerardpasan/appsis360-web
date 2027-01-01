@@ -561,5 +561,73 @@
     ],
     "demo_label": "Agenda de ejemplo.",
     "shots_note": "Capturas con la agenda de la semana del 2 de enero de 2027."
+  },
+  {
+    "slug": "sofaclub360",
+    "name": "SofaClub360",
+    "category": "Ocio",
+    "color": "#8F1D46",
+    "url": "https://sofaclub360.appsis360.com/",
+    "tagline": "Las series y pelis de tu gente, en una sola lista: lo pendiente, lo visto y qué nota le pone cada uno.",
+    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu pareja, tu familia o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. Sin cuentas y en español.",
+    "features": [
+      "Listas compartidas con un enlace: los demás entran sin instalar ni registrarse",
+      "Pendiente, Viendo y Vista, con series y películas en el mismo sitio",
+      "Nota de 1 a 5, comentario, fecha y dónde la visteis, de cada persona",
+      "Temporadas y capítulos: se ve por dónde va cada uno",
+      "«¿Qué vemos esta noche?»: propone algo que no haya visto nadie de los que estáis",
+      "Tu ranking, de mejor a peor, para compartirlo con o sin comentarios",
+      "Plataformas en España donde se puede ver cada título",
+      "Funciona sin conexión y se instala en el móvil",
+      "Gratis y sin anuncios"
+    ],
+    "seo_title": "Lista de series y películas compartida, gratis y sin registro",
+    "keywords": "lista de series y películas, series pendientes, apuntar películas vistas, lista compartida de series, qué ver esta noche, seguimiento de capítulos, ranking de películas, alternativa a TV Time en español",
+    "shots": [
+      {
+        "src": "img/capturas/sofaclub360-1.webp",
+        "caption": "La lista de casa: lo pendiente, quién lo recomienda y quién ya lo ha visto."
+      },
+      {
+        "src": "img/capturas/sofaclub360-2.webp",
+        "caption": "«¿Qué vemos esta noche?»: di quién está y la app propone."
+      },
+      {
+        "src": "img/capturas/sofaclub360-3.webp",
+        "caption": "En las series, por qué capítulo va cada uno."
+      },
+      {
+        "src": "img/capturas/sofaclub360-4.webp",
+        "caption": "Tu ranking, hecho con tus notas y listo para compartir."
+      }
+    ],
+    "beta": true,
+    "demo_note": "Los títulos y las personas de las capturas son inventados. Puedes probar la app con ese mismo ejemplo, sin crear nada.",
+    "faq": [
+      {
+        "q": "¿Cómo comparto la lista con mi gente?",
+        "a": "Pulsa «Invitar» y manda el enlace. Quien lo abre escribe su nombre y ya está dentro, sin instalar nada ni crear una cuenta. Los cambios se ven en los demás móviles en unos segundos."
+      },
+      {
+        "q": "¿Quién puede ver mi lista?",
+        "a": "Solo quien tiene el enlace. Ten en cuenta que también puede cambiarla y borrarla, así que mándalo solo a tu gente. Si se escapa, puedes cambiar el enlace y el antiguo deja de funcionar."
+      },
+      {
+        "q": "¿Puedo enseñar mis notas sin dejar que toquen la lista?",
+        "a": "Sí. En «Mi ranking» creas un enlace aparte que solo deja mirar tus notas y, si tú quieres, tus comentarios. Quien lo abre no ve tus listas ni lo que opinan los demás, y puedes dejar de compartirlo cuando quieras."
+      },
+      {
+        "q": "¿Se pueden ver las series y películas en la app?",
+        "a": "No. SofaClub360 sirve para apuntar, valorar y elegir. Te dice en qué plataformas de España está cada título, según JustWatch."
+      },
+      {
+        "q": "¿Cómo paso mi lista a otro móvil?",
+        "a": "Abre el enlace de la lista en el otro móvil y elige tu cojín. En el iPhone, copia el enlace antes de instalar la app, porque la app instalada puede empezar vacía."
+      },
+      {
+        "q": "¿Cuesta algo?",
+        "a": "No. Es gratis, sin anuncios y sin compras."
+      }
+    ]
   }
 ]
