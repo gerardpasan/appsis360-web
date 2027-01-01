@@ -86,7 +86,7 @@ def page(title, desc, body, depth=0, current="", path="", ld=None, image="img/og
   <p style="margin:10px 0 0">© {YEAR} Appsis360 · Apps sencillas que resuelven cosas reales.</p>
   <p style="margin:8px 0 0">Síguenos: <a href="{INSTAGRAM}" rel="me noopener" target="_blank">Instagram @appsis360</a> · <a href="{FACEBOOK}" rel="me noopener" target="_blank">Facebook</a></p></div>
   <nav aria-label="Legal">
-    <a href="/blog/">Blog</a><a href="/futbol-base/">Fútbol base</a><a href="/regalos-y-eventos/">Regalos y eventos</a><a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
+    <a href="/blog/">Blog</a><a href="/futbol-base/">Fútbol base</a><a href="/regalos-y-eventos/">Regalos y eventos</a><a href="/series-y-peliculas/">Series y pelis</a><a href="/ideas">Propón una idea</a><a href="/soporte">Soporte</a>
     <a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
   </nav>
 </div></footer>
@@ -115,7 +115,7 @@ def build_index():
     body = f"""
 <div class="hero"><div class="wrap">
   <h1>Apps sencillas para <em>tu día a día</em>.</h1>
-  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia, organizar el amigo invisible, saber quién ha pagado un evento o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
+  <p>Appsis360 reúne aplicaciones pensadas para resolver problemas concretos: entrenar y seguir partidos, controlar tu tiempo, hacer la compra en familia, organizar el amigo invisible, saber quién ha pagado un evento, decidir qué ver esta noche o moverte por Mallorca. Se abren en el navegador, se instalan en el móvil y funcionan sin conexión.</p>
   <div class="row"><a class="btn btn-gold" href="#apps">Ver las apps</a><a class="btn btn-ghost" href="/ideas">Propón una idea</a></div>
   <div class="hero-icons" aria-label="Apps de Appsis360">{icons}</div>
 </div></div>
@@ -544,7 +544,8 @@ def build_tema(slug, t):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Appsis360", "item": DOMINIO + "/"},
             {"@type": "ListItem", "position": 2, "name": t["titulo"], "item": f"{DOMINIO}/{slug}/"}]}]}
-    return page(t["seo"], t["desc"], body, depth=1, path=f"{slug}/", ld=ld)
+    return page(t["seo"], t["desc"], body, depth=1, path=f"{slug}/", ld=ld,
+                image=f"img/og/{slug}.png" if os.path.exists(f"public/img/og/{slug}.png") else "img/og.png")
 
 
 def blog_filtros(actual=""):
@@ -564,9 +565,9 @@ def build_blog_index(cat=""):
         desc = f"Artículos y guías prácticas de {c['nombre'].lower()} del blog de Appsis360."
         crumb = '<a class="crumb" href="/blog/">← Todo el blog</a>'
     else:
-        titulo, lead = "Blog de Appsis360", "Guías prácticas para entrenadores, familias y cualquiera que quiera organizarse mejor: fútbol base, compras, celebraciones, cuentas compartidas y movilidad."
+        titulo, lead = "Blog de Appsis360", "Guías prácticas para entrenadores, familias y cualquiera que quiera organizarse mejor: fútbol base, compras, celebraciones, cuentas compartidas, series y pelis."
         path, seo = "blog/", "Blog · Guías prácticas | Appsis360"
-        desc = "Guías prácticas de Appsis360: estadísticas y torneos de fútbol base, compras en familia, regalos, cuentas compartidas y movilidad."
+        desc = "Guías prácticas de Appsis360: estadísticas y torneos de fútbol base, compras en familia, regalos, cuentas compartidas, series y películas."
         crumb = '<a class="crumb" href="/">← Volver al inicio</a>'
     body = f"""<section><div class="wrap">
   {crumb}

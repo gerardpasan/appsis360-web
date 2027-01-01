@@ -16,6 +16,7 @@ CATS = [
     ("hogar", "Hogar", None),
     ("movilidad", "Movilidad", None),
     ("productividad", "Productividad", None),
+    ("series-y-pelis", "Series y pelis", "series-y-peliculas"),
 ]
 
 TEMAS = {
@@ -67,6 +68,32 @@ TEMAS = {
             ("¿Quien organiza el amigo invisible ve el resultado?", "No. El sorteo se hace en el móvil y cada persona ve solo a quién le ha tocado."),
             ("En la lista de deseos, ¿ve la persona lo que le van a regalar?", "No. Las reservas se mantienen en secreto hasta que indica que ha abierto los regalos."),
             ("¿Se paga a través de PayList360?", "No. Cada uno paga por su cuenta, como siempre, y PayList360 lleva el control de quién ha pagado, quién falta y los justificantes."),
+        ],
+    },
+    "series-y-peliculas": {
+        "cat": "series-y-pelis",
+        "ico": "🛋️",
+        "banner": ("¿Media hora eligiendo qué ver y nadie se pone de acuerdo?", "Series, pelis y deporte en la tele, decididos entre todos.", "Ver apps para el sofá"),
+        "papeles": "Para cada plan de sofá",
+        "titulo": "Apps para series, pelis y tele",
+        "seo": "Qué ver esta noche: apps para series, películas y tele | Appsis360",
+        "desc": "Apps gratuitas para decidir qué ver: lista de series y películas compartida con la familia o los amigos, y qué deporte hay hoy en la tele. Sin cuentas y en español.",
+        "h1": "Qué ver esta noche, <em>decidido entre todos</em>.",
+        "intro": "Dos apps gratuitas para el sofá: una lista compartida de series y películas, con la nota de cada uno y una propuesta que no haya visto nadie, y una guía del deporte que dan hoy, con la hora y el canal. Se abren en el navegador, en español y sin crear cuenta.",
+        "color": "#8f1d46",
+        "apps": ["sofaclub360", "sporttext360"],
+        "perfiles": [
+            ("🎄", "Familias en vacaciones", "En Navidad, en Semana Santa o un domingo de lluvia. Cada uno apunta lo que le apetece ver y, cuando toca sofá, la app propone un título de esa lista que nadie haya visto todavía.", "sofaclub360"),
+            ("💛", "Parejas", "Una lista para los dos, con lo pendiente y por qué capítulo va cada uno. Se acabó adelantarse sin querer.", "sofaclub360"),
+            ("🍿", "Amigos y compañeros de piso", "Las recomendaciones dejan de perderse en el chat: quedan apuntadas con quién las hizo, y cada uno pone su nota al acabar.", "sofaclub360"),
+            ("📺", "Quien quiere ver el partido", "Qué deporte hay hoy, a qué hora y en qué canal, con lo que se puede ver gratis marcado.", "sporttext360"),
+        ],
+        "faq": [
+            ("¿Son gratis?", "Sí. SofaClub360 y SportText360 son gratuitas, sin anuncios y sin registro."),
+            ("¿Se ven las series y las películas en la app?", "No. SofaClub360 sirve para apuntar, valorar y elegir. Te dice en qué plataformas de España está cada título, según JustWatch."),
+            ("¿Los demás tienen que instalar algo?", "No. Mandas el enlace de la lista por WhatsApp, cada uno lo abre en su navegador, escribe su nombre y ya está dentro."),
+            ("¿Sirve para elegir una película con niños?", "Sí, para apuntar entre todos y decidir. La app no indica la edad recomendada de cada título: compruébala en la plataforma antes de darle al play."),
+            ("¿Quién puede ver nuestra lista?", "Solo quien tiene su enlace, que también puede cambiarla. Mándalo solo a tu gente; si se escapa, puedes cambiarlo y el antiguo deja de funcionar."),
         ],
     },
 }
@@ -321,6 +348,214 @@ BLOG = [
 
 <h2>Una app para hacerlo</h2>
 <p><b>PayList360</b> está pensada para quien organiza y acaba persiguiendo pagos. Pones a la gente, cuánto paga cada uno y los plazos. Cada persona recibe un enlace por WhatsApp, ve solo lo suyo y apunta su pago con el justificante, y tú lo confirmas. Ves de un vistazo quién está al día y puedes reclamar a quien falta con el mensaje ya escrito. Los participantes no instalan nada y es gratis.</p>
+""",
+    },
+    {
+        "slug": "que-pelicula-ver-en-familia-navidad",
+        "fecha": "2027-01-01",
+        "tema": "series-y-pelis",
+        "apps": ["sofaclub360"],
+        "titulo": "Qué película ver en familia en Navidad: cómo elegir sin discutir",
+        "desc": "Vacaciones, sofá lleno y gustos de todas las edades. Un método sencillo para elegir peli en familia en Navidad y Reyes, con niños, adolescentes y abuelos.",
+        "emoji": "🎄",
+        "cuerpo": """
+<p>En vacaciones de Navidad se junta todo: la casa llena, el frío fuera y cada uno con su idea de lo que es una buena película. La pequeña quiere la de siempre, el adolescente pone cara de nada y los abuelos preguntan si es muy larga. Con un poco de orden, elegir puede ser parte del plan.</p>
+
+<h2>Haz la lista antes de sentaros</h2>
+<p>El peor momento para buscar una película es cuando ya estáis todos en el sofá. Empieza unos días antes y que cada persona apunte dos o tres títulos que le apetezcan. Así, cuando llegue la noche, no elegís entre todo un catálogo, sino entre diez ideas que ya le gustan a alguien.</p>
+<ul>
+<li><b>Que apunten todos</b>, también los pequeños. Si no escriben, que te lo dicten.</li>
+<li><b>Mezcla</b> algo navideño, algo de risa y algún clásico que los mayores quieran enseñar.</li>
+<li><b>Anota quién lo propone.</b> Gusta más una película cuando sabes que es «la de la abuela».</li>
+</ul>
+
+<h2>Tres preguntas que descartan la mitad</h2>
+<ol>
+<li><b>¿Quién está hoy en el sofá?</b> No es lo mismo con los primos pequeños que cuando ya se han acostado.</li>
+<li><b>¿Cuánto tiempo tenemos?</b> Con niños, o después de una cena larga, una película de menos de dos horas suele funcionar mejor.</li>
+<li><b>¿Dónde está?</b> Comprueba que la tenéis en alguna de vuestras plataformas antes de ilusionar a nadie.</li>
+</ol>
+
+<h2>Con niños, mira la edad recomendada</h2>
+<p>Una película de animación no siempre es para los más pequeños. Mira la edad recomendada en la ficha de la plataforma y, si tienes dudas, ve el tráiler antes sin ellos. Ten pensada una segunda opción por si a los diez minutos alguien se asusta o se aburre.</p>
+
+<h2>Turnos para que todos ganen</h2>
+<ul>
+<li><b>Cada noche elige uno.</b> Por orden de edad, empezando por el menor, o por sorteo.</li>
+<li><b>Un veto por persona</b> para todas las vacaciones. Si lo gastas el primer día, ya no te queda.</li>
+<li><b>Doble sesión.</b> Una corta para los pequeños y, cuando se acuesten, otra para los mayores.</li>
+</ul>
+
+<h2>Un plan para cada día de vacaciones</h2>
+<ul>
+<li><b>Tarde de Reyes:</b> algo corto y tranquilo antes de la cabalgata, que esa noche hay que acostarse pronto.</li>
+<li><b>Día de Reyes:</b> un clásico de los que se pueden ver mientras se estrenan los regalos.</li>
+<li><b>Tarde de lluvia:</b> maratón de dos capítulos por persona.</li>
+<li><b>Última noche de vacaciones:</b> votad la mejor película de la Navidad.</li>
+</ul>
+
+<h2>Guarda lo que habéis visto</h2>
+<p>Poned nota al terminar, aunque sea del 1 al 5. En las próximas vacaciones sabréis qué gustó de verdad, qué se quedó a medias y qué quedó pendiente.</p>
+
+<h2>Una app para hacerlo</h2>
+<p><b>SofaClub360</b> es una lista de series y películas para toda la familia. Mandas un enlace al grupo de WhatsApp y cada uno añade lo que quiere ver, sin instalar nada ni crear cuenta. Por la noche le dices quién está en el sofá, si queréis película o serie y si tiene que durar menos de dos horas, y te propone algo de vuestra lista que no haya visto nadie de los que estáis. Después, cada uno pone su nota. La app no indica la edad recomendada, así que compruébala en la plataforma. Es gratis y sin anuncios.</p>
+""",
+    },
+    {
+        "slug": "que-ver-esta-noche-elegir-en-grupo",
+        "fecha": "2027-01-01",
+        "tema": "series-y-pelis",
+        "apps": ["sofaclub360"],
+        "titulo": "Qué ver esta noche: cómo elegir serie o película en grupo en cinco minutos",
+        "desc": "Por qué cuesta tanto decidir qué ver en pareja o con amigos, y un método de cinco minutos para elegir sin repasar el catálogo entero.",
+        "emoji": "🌙",
+        "cuerpo": """
+<p>Abrís la plataforma, pasáis carátulas, veis tres tráileres y, cuando por fin hay acuerdo, ya es tarde para empezar. El problema no es que falten cosas que ver: es decidir entre demasiadas y a última hora.</p>
+
+<h2>Por qué se hace tan largo</h2>
+<ul>
+<li><b>Hay demasiado donde elegir.</b> Con miles de títulos, siempre parece que puede haber uno mejor.</li>
+<li><b>Nadie quiere imponer.</b> «Lo que tú quieras» alarga la noche más que cualquier desacuerdo.</li>
+<li><b>Las recomendaciones se pierden.</b> Aquella serie de la que os hablaron está en un chat de hace dos meses.</li>
+</ul>
+
+<h2>El método de los cinco minutos</h2>
+<ol>
+<li><b>Partid de una lista vuestra</b>, no del catálogo. Con diez o quince títulos pendientes basta.</li>
+<li><b>Quitad lo que alguien ya haya visto</b>, salvo que le apetezca repetir.</li>
+<li><b>Elegid película o serie.</b> Es la pregunta que más acorta la lista.</li>
+<li><b>Poned un límite de tiempo.</b> Si mañana se madruga, nada de más de dos horas.</li>
+<li><b>Que salga una propuesta y se acepte.</b> Como mucho, un cambio. El segundo «no» se queda con el mando.</li>
+</ol>
+
+<h2>Si os gustan cosas distintas</h2>
+<p>No busquéis el título perfecto para todos: repartid. Una noche elige uno y la siguiente, otro. Y probad la regla de los veinte minutos: se ve ese rato sin móviles y, si no convence, se cambia sin reproches.</p>
+
+<h2>La lista se llena entre semana</h2>
+<p>El truco está en apuntar en el momento. Te recomiendan algo en el trabajo: a la lista, con el nombre de quien lo dijo. Ves un tráiler que promete: a la lista. El viernes ya no buscáis, solo elegís.</p>
+
+<h2>Una app para hacerlo</h2>
+<p><b>SofaClub360</b> tiene un botón que se llama justo así: «¿Qué vemos esta noche?». Le dices quién está, si queréis serie o película, cuánto tiempo tenéis y en qué plataforma, y propone algo de vuestra lista que no haya visto nadie. Si no os convence, «Propón otra». La lista se comparte con un enlace y los demás entran sin instalar nada. También enseña novedades y títulos parecidos a los que más te han gustado. Es gratis y sin anuncios.</p>
+""",
+    },
+    {
+        "slug": "alternativas-tv-time-apuntar-series-espanol",
+        "fecha": "2027-01-01",
+        "tema": "series-y-pelis",
+        "apps": ["sofaclub360"],
+        "titulo": "Alternativas a TV Time para seguir tus series: cuál elegir según lo que buscas",
+        "desc": "TV Time cerró en julio de 2026. Repasamos las alternativas para llevar tus series y películas, qué hace bien cada una y cuál encaja contigo.",
+        "emoji": "📺",
+        "cuerpo": """
+<p>TV Time dejó de funcionar el 15 de julio de 2026 y mucha gente se quedó sin el sitio donde marcaba sus capítulos. Si todavía no has encontrado sustituta, esta guía te ayuda a elegir según cómo ves las series. Un aviso antes de empezar: SofaClub360, que aparece al final, es nuestra, y te decimos también lo que no hace.</p>
+
+<h2>¿Se puede recuperar el historial?</h2>
+<p>Solo si descargaste tu archivo de datos antes del cierre. Con ese archivo, algunas apps reconstruyen lo que habías visto. Si no lo guardaste, los datos se borraron y toca empezar de nuevo. En ese caso, no intentes recordarlo todo: apunta lo que estás viendo ahora y lo que tienes pendiente.</p>
+
+<h2>Cuál elegir según lo que buscas</h2>
+<ul>
+<li><b>Tengo el archivo de TV Time y quiero mi historial:</b> Simkl, Trakt y Next Episode permiten importarlo. Trakt tiene una versión de pago con más funciones.</li>
+<li><b>Solo tengo iPhone o iPad y me importa el diseño:</b> Sofa Time está hecha para ellos.</li>
+<li><b>Me interesa leer opiniones de otra gente:</b> Serializd es una comunidad centrada en las series, y Letterboxd, en las películas.</li>
+<li><b>Lo que quiero es saber dónde se ve cada cosa:</b> JustWatch es, sobre todo, un buscador de plataformas.</li>
+<li><b>Busco una web de cine en español:</b> FilmAffinity reúne notas y críticas de películas y series, pensada para el público en español.</li>
+<li><b>Quiero una lista con mi pareja, mi familia o mis amigos, sin que nadie se registre:</b> para eso hicimos SofaClub360.</li>
+</ul>
+<p class="tip">Las apps cambian a menudo. Antes de decidirte, comprueba en su web los precios y si admiten tu archivo.</p>
+
+<h2>Qué mirar antes de mudarte</h2>
+<ol>
+<li><b>Si pide cuenta</b>, y qué hace con tus datos.</li>
+<li><b>Si funciona en todos tus dispositivos.</b> Algunas solo están en una plataforma.</li>
+<li><b>Si puedes sacar tus datos.</b> El cierre de TV Time ha enseñado que conviene poder llevártelos.</li>
+<li><b>Si la usarás solo o con alguien.</b> Seguir una serie en pareja no es lo mismo que llevar un diario.</li>
+</ol>
+
+<h2>Qué hace SofaClub360 y qué no</h2>
+<p><b>SofaClub360</b> es una lista compartida de series y películas, en español y sin cuentas. Mandas un enlace y cada persona marca sus capítulos, pone su nota y ve por dónde van los demás. Cuando nadie se decide, propone qué ver esta noche. También hace un ranking con tus notas, que puedes compartir, y, si enciendes los avisos, te dice cuándo sale una temporada nueva de las series que sigues.</p>
+<p>Lo que no hace: no importa el archivo de TV Time, no avisa de cada capítulo y no tiene comunidad pública. Si buscas eso, te irá mejor alguna de las anteriores. Está en beta abierta, es gratis y no tiene anuncios.</p>
+""",
+    },
+    {
+        "slug": "goya-oscar-2027-fechas-porra-con-amigos",
+        "fecha": "2027-01-01",
+        "tema": "series-y-pelis",
+        "apps": ["sofaclub360"],
+        "titulo": "Goya y Óscar 2027: fechas y cómo organizar una porra con amigos",
+        "desc": "Cuándo son los Goya y los Óscar de 2027, cómo ver a tiempo las nominadas y las reglas de una porra sencilla para hacer en casa.",
+        "emoji": "🏆",
+        "cuerpo": """
+<p>Entre enero y marzo se juntan las dos grandes noches del cine para quien lo ve desde España. Es la excusa perfecta para ponerse al día y para picarse un poco con los amigos.</p>
+
+<h2>Las fechas de 2027</h2>
+<ul>
+<li><b>Jueves 21 de enero:</b> se anuncian las nominaciones a los Óscar.</li>
+<li><b>Sábado 6 de febrero:</b> gala de los 41 Premios Goya, en el Navarra Arena de Pamplona.</li>
+<li><b>Domingo 14 de marzo:</b> gala de la 99 edición de los Óscar, en Los Ángeles. Por la diferencia horaria, en España empieza a medianoche, ya lunes 15.</li>
+</ul>
+<p>Las nominaciones de los Goya ya se conocen: «La bola negra», de Javier Ambrossi y Javier Calvo, parte con 20, seguida de «El ser querido», de Rodrigo Sorogoyen, con 14, y de «Amarga Navidad», de Pedro Almodóvar, con 9.</p>
+
+<h2>Cómo llegar a la gala con las películas vistas</h2>
+<ol>
+<li><b>No intentes verlas todas.</b> Elige las nominadas a mejor película y dos o tres que te llamen.</li>
+<li><b>Mira cuáles siguen en cines y cuáles están ya en plataformas.</b> Empieza por las del cine, que se van antes.</li>
+<li><b>Una por semana.</b> Hasta los Goya quedan cinco fines de semana, y otros cinco más hasta los Óscar.</li>
+<li><b>Pon nota al salir.</b> En marzo ya no recordarás qué te pareció la de enero.</li>
+</ol>
+
+<h2>Las reglas de la porra</h2>
+<ul>
+<li><b>Pocas categorías.</b> Con ocho basta: película, dirección, los cuatro premios de interpretación, guion original y canción.</li>
+<li><b>Un punto por acierto</b> y tres si aciertas la mejor película.</li>
+<li><b>Dos respuestas por persona</b> en mejor película: la que crees que gana y la que debería ganar.</li>
+<li><b>Cierre antes de la alfombra roja.</b> Las respuestas, por escrito en el grupo, para que nadie las cambie.</li>
+<li><b>Un premio tonto.</b> Quien gana elige la película de la próxima noche. Quien queda último pone la cena.</li>
+</ul>
+
+<h2>La noche de la gala</h2>
+<p>Los Goya se prestan a cena con amigos. Los Óscar caen de domingo a lunes y de madrugada: si se madruga, mejor quedar el lunes para repasar los aciertos sin mirar antes las noticias.</p>
+
+<h2>Una app para llevar la cuenta</h2>
+<p>Con <b>SofaClub360</b> puedes crear una lista solo para la temporada de premios, añadir las nominadas y compartirla con el grupo. Se ve quién ha visto cada una, qué nota le pone y cuáles faltan. En «Descubrir» tienes además las premiadas de la edición anterior. La porra no la lleva la app: para eso, el grupo de WhatsApp. Es gratis y sin cuentas.</p>
+""",
+    },
+    {
+        "slug": "lista-series-pendientes-por-que-capitulo-voy",
+        "fecha": "2027-01-01",
+        "tema": "series-y-pelis",
+        "apps": ["sofaclub360"],
+        "titulo": "Cómo llevar la lista de series pendientes y no olvidar por qué capítulo ibas",
+        "desc": "Un sistema sencillo para tener a raya las series a medias, las pendientes y las recomendaciones, también cuando las ves con otra persona.",
+        "emoji": "📝",
+        "cuerpo": """
+<p>Tres series a medias en dos plataformas, otra que dejaste en verano y una lista de recomendaciones repartida entre notas, chats y capturas de pantalla. Si te suena, no necesitas más memoria: necesitas un solo sitio.</p>
+
+<h2>Tres cajones y ninguno más</h2>
+<ul>
+<li><b>Pendiente:</b> lo que quieres ver algún día.</li>
+<li><b>Viendo:</b> lo que tienes empezado. Procura que no pase de tres o cuatro.</li>
+<li><b>Vista:</b> lo que has acabado, con tu nota.</li>
+</ul>
+<p>Con más categorías acabas ordenando en lugar de viendo.</p>
+
+<h2>Marca el capítulo al terminar, no al volver</h2>
+<p>Las plataformas recuerdan por dónde ibas, pero cada una lo suyo, y se lían cuando alguien sigue viendo con tu perfil o cuando te quedas dormido. Marcar el capítulo en tu lista cuando salen los créditos cuesta un segundo y no depende de dónde la veas.</p>
+
+<h2>Si la ves con alguien</h2>
+<p>Seguir una serie entre dos tiene una regla de oro: no adelantarse. Ayuda que los dos podáis ver por dónde va el otro. Y si uno se adelanta, que al menos conste.</p>
+<ul>
+<li>Separad las series «de los dos» de las que cada uno ve por su cuenta.</li>
+<li>Si hay meses entre temporadas, leed un resumen antes de volver.</li>
+</ul>
+
+<h2>Dejar una serie también vale</h2>
+<p>Si llevas tres semanas sin que te apetezca el siguiente capítulo, sácala de «Viendo». Apunta en una frase por qué la dejaste: te evitará empezarla otra vez dentro de un año.</p>
+
+<h2>Apunta quién te la recomendó</h2>
+<p>Cuando la acabes, tendrás a quién contárselo. Y con el tiempo sabrás de quién te puedes fiar.</p>
+
+<h2>Una app para hacerlo</h2>
+<p><b>SofaClub360</b> funciona con esos tres cajones. Marcas los capítulos con un toque, ves por dónde va cada persona y, si sigues una serie al día, te enseña cuándo ha salido temporada nueva. Puedes encender los avisos para que te llegue al móvil. Sirve para ti solo o para compartirla con un enlace, funciona sin conexión y es gratis, sin anuncios ni cuentas.</p>
 """,
     },
 ]

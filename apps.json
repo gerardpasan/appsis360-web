@@ -569,7 +569,7 @@
     "color": "#8F1D46",
     "url": "https://sofaclub360.appsis360.com/",
     "tagline": "Las series y pelis de tu gente, en una sola lista: lo pendiente, lo visto y qué nota le pone cada uno.",
-    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu pareja, tu familia o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. También te descubre títulos nuevos según lo que más te ha gustado. Sin cuentas y en español.",
+    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu familia, tu pareja o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. También te descubre títulos nuevos según lo que más te ha gustado. Sin cuentas y en español.",
     "features": [
       "Listas compartidas con un enlace: los demás entran sin instalar ni registrarse",
       "Pendiente, Viendo y Vista, con series y películas en el mismo sitio",
@@ -584,7 +584,7 @@
       "Gratis y sin anuncios"
     ],
     "seo_title": "Lista de series y películas compartida, gratis y sin registro",
-    "keywords": "lista de series y películas, series pendientes, apuntar películas vistas, lista compartida de series, qué ver esta noche, seguimiento de capítulos, ranking de películas, alternativa a TV Time en español",
+    "keywords": "lista de series y películas, series pendientes, apuntar películas vistas, lista compartida de series, qué ver esta noche, qué película ver en familia, seguimiento de capítulos, ranking de películas, alternativa a TV Time en español",
     "shots": [
       {
         "src": "img/capturas/sofaclub360-1.webp",
@@ -619,6 +619,10 @@
         "a": "Solo quien tiene el enlace. Ten en cuenta que también puede cambiarla y borrarla, así que mándalo solo a tu gente. Si se escapa, puedes cambiar el enlace y el antiguo deja de funcionar."
       },
       {
+    "q": "¿Sirve para elegir qué ver en familia?",
+    "a": "Sí, y en vacaciones se nota: cada uno añade lo que le apetece y la app propone algo de la lista que no haya visto nadie de los que estáis. Puedes pedir que dure menos de dos horas. No indica la edad recomendada de cada título, así que compruébala en la plataforma si hay niños."
+   },
+   {
         "q": "¿Puedo enseñar mis notas sin dejar que toquen la lista?",
         "a": "Sí. En «Mi ranking» creas un enlace aparte que solo deja mirar tus notas y, si tú quieres, tus comentarios. Quien lo abre no ve tus listas ni lo que opinan los demás, y puedes dejar de compartirlo cuando quieras."
       },
