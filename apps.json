@@ -511,8 +511,8 @@
       "Botón para abrir la plataforma y buscar allí el evento",
       "Botón Actualizar para descargar la última agenda cuando quieras",
       "Comparte un evento por WhatsApp con la hora, el canal y un enlace que lo abre directo",
-      "Guarda los eventos que no te quieres perder",
-      "Sin cuentas: tus deportes, tu país y tus eventos se quedan en tu móvil",
+      "Avisos en el móvil con la app instalada: antes de tus eventos guardados y de las grandes citas",
+      "Sin cuentas: tus datos se quedan en tu móvil, salvo lo justo para enviarte avisos si los activas",
       "Funciona sin conexión con la última agenda descargada"
     ],
     "seo_title": "Qué deporte hay hoy en la tele y en qué canal verlo, gratis",
@@ -552,7 +552,7 @@
       },
       {
         "q": "¿Tengo que registrarme?",
-        "a": "No. No hay cuentas. Tus deportes favoritos, tu país y los eventos que guardas se quedan en tu móvil."
+        "a": "No. No hay cuentas. Tus deportes favoritos, tu país y los eventos que guardas se quedan en tu móvil. Solo si activas los avisos guardamos lo necesario para enviártelos, sin nombre ni correo."
       },
       {
         "q": "¿Cuesta algo?",

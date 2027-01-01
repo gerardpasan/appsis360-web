@@ -1010,8 +1010,21 @@ M["sporttext360"] = {
 <li>Ves la hora, cuánto falta o si está <b>en directo</b>, y la competición.</li>
 <li><b>Dónde verlo:</b> cada plataforma con la etiqueta <b>GRATIS</b> o <b>DE PAGO</b> y su botón <b>Ver en…</b>, que abre su portada.</li>
 <li><b>Canal por confirmar:</b> si no hemos encontrado una fuente fiable, la app lo dice en vez de inventárselo.</li>
-<li><b>Mis eventos:</b> guarda el evento para tenerlo marcado y elige con cuánta antelación (10 min, 30 min o 1 hora). De momento el aviso no suena: solo queda guardado.</li>
+<li><b>Mis eventos:</b> guarda el evento y elige con cuánta antelación te avisamos: 10 minutos, 30 minutos o 1 hora. Para que suene, activa los <b>avisos</b>.</li>
 </ul>"""),
+("avisos", "Avisos en el móvil", """
+<p>Los avisos llegan a la <b>app instalada</b>. En iPhone hace falta iOS 16.4 o posterior.</p>
+<ol class="howto">
+<li>Instala la app y ábrela desde su icono.</li>
+<li>En el inicio, pulsa <b>Avisos</b> y después <b>Activar avisos</b>.</li>
+<li>Acepta el permiso. En un minuto te llegará uno de prueba.</li>
+</ol>
+<ul>
+<li><b>Tus eventos:</b> toca la campana de un partido y te avisamos antes de que empiece. La antelación se elige en la ficha del evento y vale para todos.</li>
+<li><b>Grandes citas:</b> finales y grandes partidos, uno al día como mucho, a las 10 de la mañana. Puedes recibir todas, solo las de tus deportes con estrella o ninguna.</li>
+<li><b>Desactivarlos:</b> en el mismo panel. Al hacerlo se borran tus datos de avisos.</li>
+</ul>
+<p class="tip">Si cambias de móvil, actívalos en el nuevo.</p>"""),
 ("deportes", "Todos los deportes y favoritos", """
 <ul>
 <li>La tecla verde <b>Deportes</b> abre los 72 deportes, ordenados por familias: balón, raqueta, motor, combate, agua, nieve…</li>
@@ -1036,11 +1049,12 @@ M["sporttext360"] = {
 <li><b>«No se ha podido cargar la agenda»:</b> revisa la conexión y pulsa <b>Probar otra vez</b>. Sin conexión verás la última agenda descargada.</li>
 <li><b>El botón me lleva a la portada:</b> es así a propósito. Las plataformas no tienen enlaces fijos para cada partido; busca allí el evento.</li>
 <li><b>«La página no existe» o «El evento ya ha terminado»:</b> abre <b>P Guía</b> para ver los números. Los de los eventos (801 en adelante) dependen del día que tengas elegido.</li>
+<li><b>No me llegan los avisos:</b> abre la app desde su icono y mira en <b>Avisos</b> que estén activados. Revisa también los ajustes de notificaciones del móvil y que no tengas puesto «No molestar». Si una hora cambia a última hora, el aviso puede llegar tarde.</li>
 <li><b>Los horarios no cuadran:</b> mira en <b>País</b> que esté elegido el tuyo.</li>
 <li><b>¿Falta un deporte o un canal?</b> Propónlo en <a href="/ideas?app=sporttext360">Ideas</a>.</li>
 </ul>"""),
 ("privacidad", "Tus datos", """
-<p>Sin cuentas ni datos en ningún servidor: tu país, tus deportes y tus eventos guardados se quedan en tu móvil. Más detalles en la <a href="/privacidad#sporttext360">política de privacidad</a>.</p>"""),
+<p>Sin cuentas: tu país, tus deportes y tus eventos guardados se quedan en tu móvil. Solo si activas los avisos guardamos lo justo para enviártelos, sin nombre ni correo, y se borra al desactivarlos. Más detalles en la <a href="/privacidad#sporttext360">política de privacidad</a>.</p>"""),
 ("actualizaciones", "Actualizaciones", """
 <p>La app se actualiza sola y te avisa cuando hay una versión nueva, con sus novedades. La agenda se renueva sin que tengas que hacer nada.</p>"""),
 ]}
