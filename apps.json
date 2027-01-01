@@ -569,16 +569,17 @@
     "color": "#8F1D46",
     "url": "https://sofaclub360.appsis360.com/",
     "tagline": "Las series y pelis de tu gente, en una sola lista: lo pendiente, lo visto y qué nota le pone cada uno.",
-    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu pareja, tu familia o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. Sin cuentas y en español.",
+    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu pareja, tu familia o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. También te descubre títulos nuevos según lo que más te ha gustado. Sin cuentas y en español.",
     "features": [
       "Listas compartidas con un enlace: los demás entran sin instalar ni registrarse",
       "Pendiente, Viendo y Vista, con series y películas en el mismo sitio",
       "Nota de 1 a 5, comentario, fecha y dónde la visteis, de cada persona",
       "Temporadas y capítulos: se ve por dónde va cada uno",
       "«¿Qué vemos esta noche?»: propone algo que no haya visto nadie de los que estáis",
+      "Propuestas para ti según tus notas, novedades en cines y plataformas, y las premiadas del año",
       "Tu ranking, de mejor a peor, para compartirlo con o sin comentarios",
       "Plataformas en España donde se puede ver cada título",
-      "Funciona sin conexión y se instala en el móvil",
+      "Funciona sin conexión, se instala en el móvil y tiene cuatro paletas de colores",
       "Gratis y sin anuncios"
     ],
     "seo_title": "Lista de series y películas compartida, gratis y sin registro",
@@ -587,6 +588,10 @@
       {
         "src": "img/capturas/sofaclub360-1.webp",
         "caption": "La lista de casa: lo pendiente, quién lo recomienda y quién ya lo ha visto."
+      },
+      {
+        "src": "img/capturas/sofaclub360-5.webp",
+        "caption": "Propuestas para ti, con el motivo de cada una."
       },
       {
         "src": "img/capturas/sofaclub360-2.webp",
@@ -615,6 +620,10 @@
       {
         "q": "¿Puedo enseñar mis notas sin dejar que toquen la lista?",
         "a": "Sí. En «Mi ranking» creas un enlace aparte que solo deja mirar tus notas y, si tú quieres, tus comentarios. Quien lo abre no ve tus listas ni lo que opinan los demás, y puedes dejar de compartirlo cuando quieras."
+      },
+      {
+        "q": "¿De dónde salen las propuestas?",
+        "a": "De tus notas altas y de las series que sigues. La app busca títulos parecidos, quita los que ya tienes y te dice por qué te propone cada uno. El cálculo se hace en tu móvil: tus notas no se envían a TMDB."
       },
       {
         "q": "¿Se pueden ver las series y películas en la app?",

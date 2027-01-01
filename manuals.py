@@ -1091,7 +1091,7 @@ M["sofaclub360"] = {
 <p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
 ("compartir", "Compartir la lista", """
 <ul>
-<li><b>Invitar:</b> manda el enlace por WhatsApp o como quieras. Quien lo abre escribe su nombre y pulsa <b>Sentarme en el sofá</b>.</li>
+<li><b>Invitar:</b> manda el enlace por WhatsApp, cópialo o enseña el código QR para que lo escaneen. Quien lo abre escribe su nombre y pulsa <b>Sentarme en el sofá</b>.</li>
 <li><b>En otro dispositivo tuyo:</b> abre el mismo enlace y elige tu cojín en <b>¿Ya estás en esta lista?</b></li>
 <li><b>Varias listas:</b> toca el nombre de la lista, arriba, para cambiar de una a otra o crear más.</li>
 <li><b>Ajustes:</b> en Invitar cambias el nombre de la lista, tu nombre y el color de tu cojín.</li>
@@ -1127,6 +1127,14 @@ M["sofaclub360"] = {
 <li>Filtra por película o serie, menos de 2 horas o plataforma.</li>
 <li>Pulsa <b>La vemos</b> o <b>Propón otra</b>.</li>
 </ol>"""),
+("descubrir", "Descubrir algo nuevo", """
+<p>En <b>Pendiente</b>, toca <b>Descubrir algo nuevo</b>. Hay tres apartados:</p>
+<ul>
+<li><b>Para ti:</b> títulos parecidos a los que has puntuado con 4 o 5 y a las series que sigues, con el motivo de cada uno. Cuantas más notas pongas, mejor acierta. Con <b>No me interesa</b> no vuelve a salir.</li>
+<li><b>Novedades:</b> lo que hay en los cines de España, lo reciente en plataformas y lo mejor valorado por el público de TMDB en los dos últimos años.</li>
+<li><b>Premios:</b> las series y películas premiadas en los últimos Goya, Óscar y Emmy.</li>
+</ul>
+<p>Con <b>Añadir</b>, el título va directo a Pendiente.</p>"""),
 ("ranking", "Mi ranking", """
 <p>Reúne lo que has valorado en todas tus listas, de mejor a peor. Lo abres desde <b>Vista</b> o desde <b>Mis listas</b>. Con la misma nota, va primero lo último que viste.</p>
 <ol class="howto">
@@ -1135,6 +1143,11 @@ M["sofaclub360"] = {
 <li>Pulsa <b>Crear el enlace</b> y envíalo.</li>
 </ol>
 <p>Quien lo abre solo puede mirar: no ve tus listas ni lo que opinan los demás. Con <b>Quiero verla</b> se guarda un título en su propia lista. Se actualiza solo, y con <b>Dejar de compartir</b> el enlace deja de funcionar.</p>"""),
+("colores", "Colores y compartir la app", """
+<ul>
+<li><b>Colores:</b> toca la paleta de la cabecera y elige entre Terciopelo, Bosque, Mar y Noche, que es oscura. Se guarda en ese dispositivo.</li>
+<li><b>Compartir la app:</b> el botón de la cabecera enseña un código QR y la manda por WhatsApp. Sirve para recomendarla: no da acceso a tus listas.</li>
+</ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
 <li><b>«Sin conexión»:</b> puedes seguir. Tus cambios se envían al volver la conexión.</li>
