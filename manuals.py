@@ -951,7 +951,7 @@ M["paylist360"] = {
 }
 
 M["sporttext360"] = {
-"intro": "Cómo saber qué deporte hay hoy, a qué hora y en qué plataforma verlo: buscar, filtrar, guardar eventos y enviarlos por WhatsApp.",
+"intro": "Cómo saber qué deporte hay hoy, a qué hora y en qué plataforma verlo: buscar, ir por número de página, filtrar, guardar eventos y enviarlos por WhatsApp.",
 "sections": [
 ("empezar", "Primeros pasos", """
 <ol class="howto">
@@ -981,14 +981,29 @@ M["sporttext360"] = {
 <p class="tip">Tienes estos pasos en la propia app: pulsa «Instalar» al pie de cualquier pantalla.</p>"""),
 ("inicio", "El inicio: buscar y filtrar", """
 <ul>
-<li><b>¿Qué quieres ver?</b> Escribe un equipo, una competición o un canal: «Barça», «Liga Endesa», «DAZN»… Al buscar se mira toda la semana.</li>
+<li><b>¿Qué quieres ver?</b> Escribe un equipo, una competición o un canal: «Barça», «Liga Endesa», «DAZN»… Al buscar se mira toda la semana. También puedes escribir un <b>número de página</b>.</li>
 <li><b>Días:</b> la fila de días elige qué día ves. La rayita verde indica que ese día hay eventos.</li>
 <li><b>Deportes:</b> toca un deporte para ver solo ese. Tus favoritos salen primero.</li>
 <li><b>Solo gratis:</b> deja solo lo que se ve en abierto o gratis en alguna plataforma.</li>
 <li><b>Quitar:</b> borra todos los filtros de una vez.</li>
 <li><b>Actualizar:</b> el botón de arriba descarga la última agenda publicada y te dice si ha cambiado algo.</li>
-<li>Arriba ves el número de página, como en el teletexto: 100 es el inicio, 200 todos los deportes y 700 el país.</li>
 </ul>"""),
+("numeros", "Ir por número de página", """
+<p>Como en el teletexto, cada pantalla tiene su número. Lo ves arriba a la izquierda.</p>
+<ol class="howto">
+<li>En el inicio, escribe el número en <b>¿Qué quieres ver?</b> Por ejemplo, <b>301</b>.</li>
+<li>Con la tercera cifra, la página se abre sola: en este caso, Fútbol.</li>
+<li>Si solo recuerdas el principio, escribe una o dos cifras y elige en la lista.</li>
+</ol>
+<ul>
+<li><b>100:</b> el inicio.</li>
+<li><b>200:</b> todos los deportes.</li>
+<li><b>301 a 372:</b> un número para cada deporte, siempre el mismo.</li>
+<li><b>700:</b> cambiar de país.</li>
+<li><b>801 en adelante:</b> los eventos del día que tengas elegido. El número sale debajo de la hora.</li>
+</ul>
+<p>¿No sabes el número? Pulsa <b>P Guía</b> en el inicio. Verás las páginas generales, tus favoritos y los deportes con eventos esta semana. Los 72 están en la tecla verde <b>Deportes</b>.</p>
+<p class="tip">El número de un evento solo vale para ese día y puede cambiar si se corrige la agenda. Para mandárselo a alguien, usa <b>Compartir</b>.</p>"""),
 ("evento", "La ficha de cada evento", """
 <ul>
 <li>Ves la hora, cuánto falta o si está <b>en directo</b>, y la competición.</li>
@@ -1016,9 +1031,10 @@ M["sporttext360"] = {
 </ul>"""),
 ("problemas", "Si algo no va bien", """
 <ul>
-<li><b>No sale un partido o ha cambiado la hora:</b> pulsa <b>Actualizar</b>, arriba en el inicio. La agenda se revisa a mano. Al pie ves cuándo se revisó; si pone «Agenda antigua», confírmalo en la plataforma.</li>
+<li><b>No sale un partido o ha cambiado la hora:</b> pulsa <b>Actualizar</b>, arriba en el inicio. La agenda se revisa cada mañana, y puede haber cambios de última hora. Al pie ves cuándo se revisó; si pone «Agenda antigua», confírmalo en la plataforma.</li>
 <li><b>«No se ha podido cargar la agenda»:</b> revisa la conexión y pulsa <b>Probar otra vez</b>. Sin conexión verás la última agenda descargada.</li>
 <li><b>El botón me lleva a la portada:</b> es así a propósito. Las plataformas no tienen enlaces fijos para cada partido; busca allí el evento.</li>
+<li><b>«La página no existe» o «El evento ya ha terminado»:</b> abre <b>P Guía</b> para ver los números. Los de los eventos (801 en adelante) dependen del día que tengas elegido.</li>
 <li><b>Los horarios no cuadran:</b> mira en <b>País</b> que esté elegido el tuyo.</li>
 <li><b>¿Falta un deporte o un canal?</b> Propónlo en <a href="/ideas?app=sporttext360">Ideas</a>.</li>
 </ul>"""),
