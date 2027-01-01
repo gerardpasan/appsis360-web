@@ -1105,6 +1105,7 @@ M["sofaclub360"] = {
 <li>Pulsa <b>Añadir</b> y elige: <b>Pendiente</b>, <b>Viendo</b> o <b>Vista</b>.</li>
 <li>Si quieres, apunta quién la recomendó.</li>
 </ol>
+<p><b>Dónde se ve:</b> debajo de cada título salen las plataformas de España, también las gratuitas. Si pone «Solo alquiler o compra», no está en ninguna suscripción. Lo verás en la búsqueda, en Descubrir y en tus listas, menos en Vista. Los datos son de JustWatch y pueden tardar unos días en cambiar.</p>
 <p>Si no aparece, prueba con el título original o pulsa <b>apúntala a mano</b>. Para cambiarla de sitio, abre su ficha y toca otro estado: cambia para toda la lista.</p>"""),
 ("opinar", "Notas y comentarios", """
 <ul>
