@@ -1108,11 +1108,11 @@ M["sofaclub360"] = {
 <p><b>Dónde se ve:</b> debajo de cada título salen las plataformas de España, también las gratuitas. Si pone «Solo alquiler o compra», no está en ninguna suscripción. Lo verás en la búsqueda, en Descubrir y en tus listas, menos en Vista. Los datos son de JustWatch y pueden tardar unos días en cambiar.</p>
 <p>Si no aparece, prueba con el título original o pulsa <b>apúntala a mano</b>. Para cambiarla de sitio, abre su ficha y toca otro estado: cambia para toda la lista.</p>"""),
 ("filtros", "Filtros y edad recomendada", """
-<p>El botón de las tres rayas está en tu lista, en la búsqueda y en <b>Descubrir</b>. El número amarillo dice cuántos filtros hay puestos.</p>
+<p>El botón de las tres rayas está en tu lista, en la búsqueda, en <b>Descubrir</b> y en <b>¿Qué vemos esta noche?</b> El número amarillo dice cuántos filtros hay puestos.</p>
 <ul>
 <li><b>En todas partes:</b> series o películas, temática, edad y país.</li>
 <li><b>Actor o actriz:</b> en tu lista y en la búsqueda. Si hay varias personas con ese nombre, sale la más conocida.</li>
-<li><b>Plataforma:</b> en tu lista.</li>
+<li><b>Plataforma:</b> en tu lista y en <b>¿Qué vemos esta noche?</b></li>
 <li><b>Solo lo de una persona:</b> toca su cojín en el sofá. Tócalo otra vez y vuelve todo.</li>
 </ul>
 <p><b>Edad recomendada:</b> sale en cada título, como <b>+7</b> o <b>+12</b>. Es la oficial de España o, si falta, la de Alemania. Los títulos sin edad no aparecen al filtrar por ella.</p>
@@ -1135,9 +1135,10 @@ M["sofaclub360"] = {
 <ol class="howto">
 <li>En <b>Pendiente</b>, toca el botón azul <b>¿Qué vemos esta noche?</b></li>
 <li>Di quién está en el sofá. La app descarta lo que ya ha visto alguno.</li>
-<li>Filtra por película o serie, menos de 2 horas o plataforma.</li>
-<li>Pulsa <b>La vemos</b> o <b>Propón otra</b>.</li>
-</ol>"""),
+<li>Elige película o serie y si tiene que durar menos de 2 horas. Con el botón de filtros añades temática, edad, país o plataforma.</li>
+<li>Pulsa <b>La vemos</b> o <b>Propón otra</b>. En la propuesta ves la edad recomendada y las plataformas.</li>
+</ol>
+<p class="tip">¿Hay niños? Filtra por edad: solo propondrá títulos con una edad conocida y que no la pasen.</p>"""),
 ("descubrir", "Descubrir algo nuevo", """
 <p>En <b>Pendiente</b>, toca <b>Descubrir algo nuevo</b>. Hay tres apartados:</p>
 <ul>

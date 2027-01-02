@@ -435,7 +435,7 @@ BLOG = [
 <p>El truco está en apuntar en el momento. Te recomiendan algo en el trabajo: a la lista, con el nombre de quien lo dijo. Ves un tráiler que promete: a la lista. El viernes ya no buscáis, solo elegís.</p>
 
 <h2>Una app para hacerlo</h2>
-<p><b>SofaClub360</b> tiene un botón que se llama justo así: «¿Qué vemos esta noche?». Le dices quién está, si queréis serie o película, cuánto tiempo tenéis y en qué plataforma, y propone algo de vuestra lista que no haya visto nadie. Si no os convence, «Propón otra». La lista se comparte con un enlace y los demás entran sin instalar nada. También enseña novedades y títulos parecidos a los que más te han gustado. Es gratis y sin anuncios.</p>
+<p><b>SofaClub360</b> tiene un botón que se llama justo así: «¿Qué vemos esta noche?». Le dices quién está, si queréis serie o película, cuánto tiempo tenéis y, si queréis, la temática, la edad y la plataforma, y propone algo de vuestra lista que no haya visto nadie. Si no os convence, «Propón otra». La lista se comparte con un enlace y los demás entran sin instalar nada. También enseña novedades y títulos parecidos a los que más te han gustado. Es gratis y sin anuncios.</p>
 """,
     },
     {
