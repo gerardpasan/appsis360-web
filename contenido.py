@@ -79,13 +79,13 @@ TEMAS = {
         "seo": "Qué ver esta noche: apps para series, películas y tele | Appsis360",
         "desc": "Apps gratuitas para decidir qué ver: lista de series y películas compartida con la familia o los amigos, y qué deporte hay hoy en la tele. Sin cuentas y en español.",
         "h1": "Qué ver esta noche, <em>decidido entre todos</em>.",
-        "intro": "Dos apps gratuitas para el sofá: una lista compartida de series y películas, con la nota de cada uno y una propuesta que no haya visto nadie, y una guía del deporte que dan hoy, con la hora y el canal. Se abren en el navegador, en español y sin crear cuenta.",
+        "intro": "Dos apps gratuitas para el sofá: una lista compartida de series y películas, con la nota de cada uno, un ranking de quién ve más y propuestas según vuestros gustos, y una guía del deporte que dan hoy, con la hora y el canal. Se abren en el navegador, en español y sin crear cuenta.",
         "color": "#8f1d46",
         "apps": ["sofaclub360", "sporttext360"],
         "perfiles": [
-            ("🎄", "Familias en vacaciones", "En Navidad, en Semana Santa o un domingo de lluvia. Cada uno apunta lo que le apetece ver y, cuando toca sofá, la app propone un título de esa lista que nadie haya visto todavía.", "sofaclub360"),
+            ("🎄", "Familias en vacaciones", "En Navidad, en Semana Santa o un domingo de lluvia. Cada uno apunta lo que le apetece ver y, cuando toca sofá, la app propone un título de esa lista que nadie haya visto todavía. El ranking del sofá dice quién lleva más pelis y capítulos.", "sofaclub360"),
             ("💛", "Parejas", "Una lista para los dos, con lo pendiente y por qué capítulo va cada uno. Se acabó adelantarse sin querer.", "sofaclub360"),
-            ("🍿", "Amigos y compañeros de piso", "Las recomendaciones dejan de perderse en el chat: quedan apuntadas con quién las hizo, y cada uno pone su nota al acabar.", "sofaclub360"),
+            ("🍿", "Amigos y compañeros de piso", "Las recomendaciones dejan de perderse en el chat: quedan apuntadas con quién las hizo, cada uno pone su nota y el ranking dice quién va ganando.", "sofaclub360"),
             ("📺", "Quien quiere ver el partido", "Qué deporte hay hoy, a qué hora y en qué canal, con lo que se puede ver gratis marcado.", "sporttext360"),
         ],
         "faq": [

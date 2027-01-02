@@ -568,15 +568,17 @@
     "category": "Ocio",
     "color": "#8F1D46",
     "url": "https://sofaclub360.appsis360.com/",
-    "tagline": "Las series y pelis de tu gente, en una sola lista: lo pendiente, lo visto y qué nota le pone cada uno.",
-    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu familia, tu pareja o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. También te descubre títulos nuevos según lo que más te ha gustado. Sin cuentas y en español.",
+    "tagline": "Las series y pelis de tu gente en una sola lista, con ranking de quién ve más y propuestas a vuestro gusto.",
+    "description": "Apunta las series y películas que queréis ver y las que ya habéis visto, en listas compartidas con tu familia, tu pareja o tus amigos. Cada uno pone su nota y su comentario, marca por qué capítulo va y, cuando nadie se decide, la app propone qué ver esta noche. El ranking del sofá dice quién ha visto más en casa o en el grupo. Y para no quedarte sin ideas, te propone títulos según tus gustos y te enseña las novedades, las premiadas y las mejor valoradas por el público. Sin cuentas y en español.",
     "features": [
       "Listas compartidas con un enlace: los demás entran sin instalar ni registrarse",
       "Pendiente, Viendo y Vista, con series y películas en el mismo sitio",
       "Nota de 1 a 5, comentario, fecha y dónde la visteis, de cada persona",
       "Temporadas y capítulos: se ve por dónde va cada uno",
       "«¿Qué vemos esta noche?»: propone algo que no haya visto nadie de los que estáis",
-      "Propuestas para ti según tus notas, novedades en cines y plataformas, y las premiadas del año",
+      "Ranking del sofá: puntos por pelis, capítulos y notas, para picaros en familia o con los amigos",
+      "Propuestas para ti según tus gustos, con el motivo de cada una",
+      "Al día: novedades en cines y plataformas, las mejor valoradas por el público y las premiadas en los Goya, los Óscar y los Emmy",
       "Tu ranking, de mejor a peor, para compartirlo con o sin comentarios",
       "Avisos en el móvil, si los enciendes: temporada nueva de tus series y una propuesta cada viernes",
    "Filtros por temática, edad recomendada, país, plataforma y actor o actriz",
@@ -585,7 +587,7 @@
       "Gratis y sin anuncios"
     ],
     "seo_title": "Lista de series y películas compartida, gratis y sin registro",
-    "keywords": "lista de series y películas, series pendientes, apuntar películas vistas, lista compartida de series, qué ver esta noche, qué película ver en familia, seguimiento de capítulos, ranking de películas, alternativa a TV Time en español",
+    "keywords": "lista de series y películas, series pendientes, apuntar películas vistas, lista compartida de series, qué ver esta noche, qué película ver en familia, seguimiento de capítulos, ranking de películas, ranking de series entre amigos, recomendaciones de series según tus gustos, alternativa a TV Time en español",
     "shots": [
       {
         "src": "img/capturas/sofaclub360-1.webp",
@@ -626,6 +628,10 @@
    {
         "q": "¿Puedo enseñar mis notas sin dejar que toquen la lista?",
         "a": "Sí. En «Mi ranking» creas un enlace aparte que solo deja mirar tus notas y, si tú quieres, tus comentarios. Quien lo abre no ve tus listas ni lo que opinan los demás, y puedes dejar de compartirlo cuando quieras."
+      },
+      {
+        "q": "¿Cómo funciona el ranking del sofá?",
+        "a": "Cada película vista da 10 puntos, cada capítulo 3 y cada nota que pones 5 más. La app dice quién va ganando y quién ha visto más pelis, más series y más capítulos. Solo lo ve quien está en la lista."
       },
       {
         "q": "¿De dónde salen las propuestas?",
