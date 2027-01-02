@@ -1114,7 +1114,7 @@ M["sofaclub360"] = {
 <li><b>En todas partes:</b> series o películas, temática, edad y país.</li>
 <li><b>Actor o actriz:</b> en tu lista y en la búsqueda. Si hay varias personas con ese nombre, sale la más conocida.</li>
 <li><b>Plataforma:</b> en tu lista y en <b>¿Qué vemos esta noche?</b></li>
-<li><b>Solo lo de una persona:</b> toca su cojín en el sofá. Tócalo otra vez y vuelve todo.</li>
+<li><b>Solo lo de una persona:</b> toca su cojín en el sofá y su lista sale justo debajo: lo que añadió o recomendó, lo que está viendo y lo que ha visto. Con <b>Ver todo</b>, o tocándolo otra vez, vuelve entera.</li>
 </ul>
 <p><b>Edad recomendada:</b> sale en cada título, como <b>+7</b> o <b>+12</b>. Es la oficial de España o, si falta, la de Alemania. Los títulos sin edad no aparecen al filtrar por ella.</p>
 <p class="tip">Terror, romance y música solo filtran películas, porque TMDB no clasifica así las series.</p>"""),
@@ -1148,14 +1148,21 @@ M["sofaclub360"] = {
 <li><b>Premios:</b> las series y películas premiadas en los últimos Goya, Óscar y Emmy.</li>
 </ul>
 <p>Con <b>Añadir</b> eliges dónde va: Pendiente, Viendo o Vista.</p>"""),
-("ranking", "Mi ranking", """
-<p>Reúne lo que has valorado en todas tus listas, de mejor a peor. Lo abres desde <b>Vista</b> o desde <b>Mis listas</b>. Con la misma nota, va primero lo último que viste.</p>
+("ranking", "Rankings", """
+<p><b>Mis notas</b> reúne lo que has valorado en todas tus listas, de mejor a peor. Lo abres desde <b>Vista</b> o desde <b>Mis listas</b>. Con la misma nota, va primero lo último que viste.</p>
 <ol class="howto">
 <li>Pulsa <b>Compartir mi ranking</b>.</li>
 <li>Elige si incluyes tus comentarios y de qué listas sale.</li>
 <li>Pulsa <b>Crear el enlace</b> y envíalo.</li>
 </ol>
-<p>Quien lo abre solo puede mirar: no ve tus listas ni lo que opinan los demás. Con <b>Quiero verla</b> se guarda un título en su propia lista. Se actualiza solo, y con <b>Dejar de compartir</b> el enlace deja de funcionar.</p>"""),
+<p>Quien lo abre solo puede mirar: no ve tus listas ni lo que opinan los demás. Con <b>Quiero verla</b> se guarda un título en su propia lista. Se actualiza solo, y con <b>Dejar de compartir</b> el enlace deja de funcionar.</p>
+<p><b>El sofá</b> dice quién ha visto más en la lista que tienes abierta. Sale cuando sois dos o más.</p>
+<ul>
+<li><b>10 puntos</b> por cada película vista.</li>
+<li><b>3 puntos</b> por cada capítulo. Una serie marcada como vista sin capítulos vale 10.</li>
+<li><b>5 puntos más</b> por cada nota que pones.</li>
+</ul>
+<p class="tip">Toca a alguien del ranking para ver lo que ha visto. Este ranking solo lo ve quien está en la lista: no sale en el enlace de tu ranking.</p>"""),
 ("avisos", "Avisos en el móvil", """
 <p>Están apagados hasta que tú los enciendas, y nunca llega más de uno al día.</p>
 <ol class="howto">
