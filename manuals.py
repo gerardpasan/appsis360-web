@@ -1101,17 +1101,27 @@ M["sofaclub360"] = {
 <p class="tip">Quien tiene el enlace puede ver, cambiar y borrar la lista. Mándalo solo a tu gente.</p>"""),
 ("anadir", "Buscar y añadir", """
 <ol class="howto">
-<li>Pulsa <b>Añadir serie o película</b>, escribe el título y pulsa <b>Buscar</b>. Puedes ver solo series o solo películas.</li>
-<li>Pulsa <b>Añadir</b> y elige: <b>Pendiente</b>, <b>Viendo</b> o <b>Vista</b>.</li>
-<li>Si quieres, apunta quién la recomendó.</li>
+<li>Pulsa <b>Añadir serie o película</b>, escribe el título y pulsa <b>Buscar</b>. Sin título también puedes: toca el botón de filtros.</li>
+<li>Pulsa <b>Añadir</b>. Si quieres, apunta quién la recomendó.</li>
+<li>Elige <b>Pendiente</b>, <b>La estoy viendo</b> o <b>Ya la he visto</b>. Sigues en la misma pantalla, para añadir más.</li>
 </ol>
 <p><b>Dónde se ve:</b> debajo de cada título salen las plataformas de España, también las gratuitas. Si pone «Solo alquiler o compra», no está en ninguna suscripción. Lo verás en la búsqueda, en Descubrir y en tus listas, menos en Vista. Los datos son de JustWatch y pueden tardar unos días en cambiar.</p>
 <p>Si no aparece, prueba con el título original o pulsa <b>apúntala a mano</b>. Para cambiarla de sitio, abre su ficha y toca otro estado: cambia para toda la lista.</p>"""),
+("filtros", "Filtros y edad recomendada", """
+<p>El botón de las tres rayas está en tu lista, en la búsqueda y en <b>Descubrir</b>. El número amarillo dice cuántos filtros hay puestos.</p>
+<ul>
+<li><b>En todas partes:</b> series o películas, temática, edad y país.</li>
+<li><b>Actor o actriz:</b> en tu lista y en la búsqueda. Si hay varias personas con ese nombre, sale la más conocida.</li>
+<li><b>Plataforma:</b> en tu lista.</li>
+<li><b>Solo lo de una persona:</b> toca su cojín en el sofá. Tócalo otra vez y vuelve todo.</li>
+</ul>
+<p><b>Edad recomendada:</b> sale en cada título, como <b>+7</b> o <b>+12</b>. Es la oficial de España o, si falta, la de Alemania. Los títulos sin edad no aparecen al filtrar por ella.</p>
+<p class="tip">Terror, romance y música solo filtran películas, porque TMDB no clasifica así las series.</p>"""),
 ("opinar", "Notas y comentarios", """
 <ul>
 <li>Abre la ficha y pulsa <b>La he visto</b>, o <b>Valorar la serie</b>. Pon de 1 a 5 estrellas y, si quieres, la fecha, dónde la viste y un comentario.</li>
 <li>Marca <b>Pasarla a Vista</b> cuando ya la hayáis visto todos.</li>
-<li>La <b>media del sofá</b> se calcula con las notas de todos.</li>
+<li>La <b>media del sofá</b> se calcula con las notas de todos. En la lista sale con una estrella y el número de votos.</li>
 <li><b>Cambiar mi opinión</b> la corrige, y dentro tienes <b>Borrar mi opinión</b>.</li>
 </ul>"""),
 ("series", "Series y capítulos", """
@@ -1135,7 +1145,7 @@ M["sofaclub360"] = {
 <li><b>Novedades:</b> lo que hay en los cines de España, lo reciente en plataformas y lo mejor valorado por el público de TMDB en los dos últimos años.</li>
 <li><b>Premios:</b> las series y películas premiadas en los últimos Goya, Óscar y Emmy.</li>
 </ul>
-<p>Con <b>Añadir</b>, el título va directo a Pendiente.</p>"""),
+<p>Con <b>Añadir</b> eliges dónde va: Pendiente, Viendo o Vista.</p>"""),
 ("ranking", "Mi ranking", """
 <p>Reúne lo que has valorado en todas tus listas, de mejor a peor. Lo abres desde <b>Vista</b> o desde <b>Mis listas</b>. Con la misma nota, va primero lo último que viste.</p>
 <ol class="howto">

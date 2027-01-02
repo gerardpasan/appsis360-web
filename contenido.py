@@ -92,7 +92,7 @@ TEMAS = {
             ("¿Son gratis?", "Sí. SofaClub360 y SportText360 son gratuitas, sin anuncios y sin registro."),
             ("¿Se ven las series y las películas en la app?", "No. SofaClub360 sirve para apuntar, valorar y elegir. Te dice en qué plataformas de España está cada título, según JustWatch."),
             ("¿Los demás tienen que instalar algo?", "No. Mandas el enlace de la lista por WhatsApp, cada uno lo abre en su navegador, escribe su nombre y ya está dentro."),
-            ("¿Sirve para elegir una película con niños?", "Sí, para apuntar entre todos y decidir. La app no indica la edad recomendada de cada título: compruébala en la plataforma antes de darle al play."),
+            ("¿Sirve para elegir una película con niños?", "Sí, para apuntar entre todos y decidir. Cada título lleva su edad recomendada y puedes filtrar por ella. Es la oficial de España o, si falta, la de Alemania; si un título no la tiene, compruébala en la plataforma."),
             ("¿Quién puede ver nuestra lista?", "Solo quien tiene su enlace, que también puede cambiarla. Mándalo solo a tu gente; si se escapa, puedes cambiarlo y el antiguo deja de funcionar."),
         ],
     },
@@ -398,7 +398,7 @@ BLOG = [
 <p>Poned nota al terminar, aunque sea del 1 al 5. En las próximas vacaciones sabréis qué gustó de verdad, qué se quedó a medias y qué quedó pendiente.</p>
 
 <h2>Una app para hacerlo</h2>
-<p><b>SofaClub360</b> es una lista de series y películas para toda la familia. Mandas un enlace al grupo de WhatsApp y cada uno añade lo que quiere ver, sin instalar nada ni crear cuenta. Por la noche le dices quién está en el sofá, si queréis película o serie y si tiene que durar menos de dos horas, y te propone algo de vuestra lista que no haya visto nadie de los que estáis. Después, cada uno pone su nota. La app no indica la edad recomendada, así que compruébala en la plataforma. Es gratis y sin anuncios.</p>
+<p><b>SofaClub360</b> es una lista de series y películas para toda la familia. Mandas un enlace al grupo de WhatsApp y cada uno añade lo que quiere ver, sin instalar nada ni crear cuenta. Por la noche le dices quién está en el sofá, si queréis película o serie y si tiene que durar menos de dos horas, y te propone algo de vuestra lista que no haya visto nadie de los que estáis. Después, cada uno pone su nota. Con niños, puedes filtrar por edad recomendada, y por temática si buscáis algo de risa. Es gratis y sin anuncios.</p>
 """,
     },
     {

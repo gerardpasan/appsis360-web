@@ -579,6 +579,7 @@
       "Propuestas para ti según tus notas, novedades en cines y plataformas, y las premiadas del año",
       "Tu ranking, de mejor a peor, para compartirlo con o sin comentarios",
       "Avisos en el móvil, si los enciendes: temporada nueva de tus series y una propuesta cada viernes",
+   "Filtros por temática, edad recomendada, país, plataforma y actor o actriz",
    "En las listas ves en qué plataformas de España está cada título, también las gratuitas",
       "Funciona sin conexión, se instala en el móvil y tiene cuatro paletas de colores",
       "Gratis y sin anuncios"
@@ -620,7 +621,7 @@
       },
       {
     "q": "¿Sirve para elegir qué ver en familia?",
-    "a": "Sí, y en vacaciones se nota: cada uno añade lo que le apetece y la app propone algo de la lista que no haya visto nadie de los que estáis. Puedes pedir que dure menos de dos horas. No indica la edad recomendada de cada título, así que compruébala en la plataforma si hay niños."
+    "a": "Sí, y en vacaciones se nota: cada uno añade lo que le apetece y la app propone algo de la lista que no haya visto nadie de los que estáis. Puedes pedir que dure menos de dos horas. Con niños, filtra por edad recomendada: la app usa la calificación oficial de España o, si falta, la de Alemania. Algunos títulos no la tienen."
    },
    {
         "q": "¿Puedo enseñar mis notas sin dejar que toquen la lista?",
